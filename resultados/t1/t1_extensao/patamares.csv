@@ -1,0 +1,6 @@
+n_nos,veredito,motivo,subida_ok,subida_s,t_todos_sincronizados_s,amostras,pct_sincronia,pct_hardware,api_falhou,nao_saudavel,dessinc,peers,ms_parado,cpu,memoria,swap,latencia,cpu_host_media,cpu_host_max,load1_max,mem_usada_media_mb,mem_tangle_media_mb,mem_por_no_mb,cpu_tangle_media_pct,cpu_por_no_pct,latencia_mediana_ms,swap_max_mb,containers_externos_max,inicio,fim
+64,estavel,,1,235,238,32,0.0,0.0,0,0,0,0,0,0,0,0,0,6.2,6.7,0.75,5423.7,3134.4,48.2,49.4,0.76,9.0,380,0,2026-12-03T20:23:16,2026-12-03T20:37:15
+80,estavel,,1,290,293,32,0.0,0.0,0,0,0,0,0,0,0,0,0,8.7,9.7,0.83,6530.9,4234.4,52.3,71.8,0.89,10.0,381,0,2026-12-03T20:37:45,2026-12-03T20:52:39
+96,estavel,,1,355,358,32,0.0,0.0,0,0,0,0,0,0,0,0,0,11.6,12.6,2.26,7726.5,5367.1,55.3,103.7,1.07,11.0,382,0,2026-12-03T20:53:09,2026-12-03T21:09:09
+128,estavel,,1,466,469,32,0.0,0.0,0,0,0,0,0,0,0,0,0,18.8,20.7,5.47,10303.2,7836.7,60.7,309.3,2.4,14.0,382,0,2026-12-03T21:09:39,2026-12-03T21:27:33
+160,instavel,"0.0% sincronia, 100.0% hardware",1,576,580,32,0.0,100.0,0,0,0,0,0,0,0,32,0,28.7,31.8,2.62,13033.9,10764.0,66.9,451.2,2.8,16.0,1181,0,2026-12-03T21:28:03,2026-12-03T21:47:50

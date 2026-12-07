@@ -1,0 +1,271 @@
+==> Verificando pré-requisitos...
+==> Limpando execução anterior (se houver)...
+==> Criando rede t2-net...
+==> Subindo 48 nó(s) + coordenador (parados, como o Fogbed faz)...
+    t2-node0: 172.20.0.2
+    t2-node1: 172.20.0.3
+    t2-node2: 172.20.0.4
+    t2-node3: 172.20.0.5
+    t2-node4: 172.20.0.6
+    t2-node5: 172.20.0.7
+    t2-node6: 172.20.0.8
+    t2-node7: 172.20.0.9
+    t2-node8: 172.20.0.10
+    t2-node9: 172.20.0.11
+    t2-node10: 172.20.0.12
+    t2-node11: 172.20.0.13
+    t2-node12: 172.20.0.14
+    t2-node13: 172.20.0.15
+    t2-node14: 172.20.0.16
+    t2-node15: 172.20.0.17
+    t2-node16: 172.20.0.18
+    t2-node17: 172.20.0.19
+    t2-node18: 172.20.0.20
+    t2-node19: 172.20.0.21
+    t2-node20: 172.20.0.22
+    t2-node21: 172.20.0.23
+    t2-node22: 172.20.0.24
+    t2-node23: 172.20.0.25
+    t2-node24: 172.20.0.26
+    t2-node25: 172.20.0.27
+    t2-node26: 172.20.0.28
+    t2-node27: 172.20.0.29
+    t2-node28: 172.20.0.30
+    t2-node29: 172.20.0.31
+    t2-node30: 172.20.0.32
+    t2-node31: 172.20.0.33
+    t2-node32: 172.20.0.34
+    t2-node33: 172.20.0.35
+    t2-node34: 172.20.0.36
+    t2-node35: 172.20.0.37
+    t2-node36: 172.20.0.38
+    t2-node37: 172.20.0.39
+    t2-node38: 172.20.0.40
+    t2-node39: 172.20.0.41
+    t2-node40: 172.20.0.42
+    t2-node41: 172.20.0.43
+    t2-node42: 172.20.0.44
+    t2-node43: 172.20.0.45
+    t2-node44: 172.20.0.46
+    t2-node45: 172.20.0.47
+    t2-node46: 172.20.0.48
+    t2-node47: 172.20.0.49
+    t2-coo: 172.20.0.50
+==> [setupCoordinator] Gerando a chave do coordenador...
+    chave pública: 58f3a4c5f9e34913b7550e57b3b3fea369df52d8c0d25883082d4d337e30fbe9
+==> [configureNodes] Gerando config.json de cada container...
+    minPoWScore=100, maxResults=50000, snapshots.depth=500, pruning (maxMilestonesToKeep=5000), coordenador a cada 10s
+==> [setupIdentities] Gerando identidades P2P...
+    t2-node0: 12D3KooWL7H7KZXH38H7GMfmqdyaMCXy7LDqxw86LCNGNX2T4wPa
+    t2-node1: 12D3KooWQ4L2VauFrDydFBz3a2nwmwpib838HfhzHNjPFSDN6V3z
+    t2-node2: 12D3KooWPrCzMZvUAoVcmBUXKn4pkg1De6V6MYXJQtBWJaxQ6SL7
+    t2-node3: 12D3KooWAQzZktWxDrWaJpySbSDwJgx9yxVCqBuC4uWscbY45ThM
+    t2-node4: 12D3KooWHR8PbCtjFMwxNmjo25urETXVqaEBARM8aY2MDueDMRAz
+    t2-node5: 12D3KooWAbaSCPDbxguCYKitCcBANM14om6vqDEeoMa7fBEQaZPr
+    t2-node6: 12D3KooWEvWE2uT4BQKyBMuSNKMjnu7EVDL8oTjZb7VyWRq9EjQ1
+    t2-node7: 12D3KooWPjNnig4geobMNvKSSnVmxAQmM1WgNjRFVnfWpA3xzXsj
+    t2-node8: 12D3KooWNqtbcJWNBTBCHwTVqbtSgrR91XXytqhQBqkMkGJQjci8
+    t2-node9: 12D3KooWG5bf3HS92qQ2SVEEoCEkjQNnxVGNxxmD2VCjVYe4hbzC
+    t2-node10: 12D3KooWMoG9AmJFQAeyRAUeXw1ygfJhGtocDLtvmakEfrr7j9mr
+    t2-node11: 12D3KooWSgLLQocdit6LkfRweGTzGq58K4CWY71XnUwBQpzomSrL
+    t2-node12: 12D3KooWHddZwvH7v5PrMS8k7eXq3BXLSNMcckfV7dUGKznFiiiW
+    t2-node13: 12D3KooWN7sHqJAmzKRi4EqiW2gtWtrqKHBe4p7yZ6HoYWtWzDV7
+    t2-node14: 12D3KooWLHnmfyueYuUzB82fMe3pPQ1h7NJ7jdTUe9WGTGWSowRA
+    t2-node15: 12D3KooWAk1zugCGfX4wDUvFzvRJsgNaXdqJGAGxR7wmRmJRXokV
+    t2-node16: 12D3KooWPRJDxvbe1dbzmMo7tpxxZhecKbC6JTRD6EMswqgcz5of
+    t2-node17: 12D3KooWSLFNXhjkyq3J6o9XsdqbhhRTzMLy7pKFLTsbKxmBBuWq
+    t2-node18: 12D3KooWJdnuyoPY2BQuyuonxpUKrJMqbFhUFFkJhr5RbPv3CAMY
+    t2-node19: 12D3KooWH9MZPREZ9M8R9B4LwGBNBtPW9enpRtbnGAK17XnXrzCP
+    t2-node20: 12D3KooWNkKVSf7ffxCFfFKEaGKMyXTkZkbSVmjzhAUrnwvPcwWU
+    t2-node21: 12D3KooWPVt6fwGW8hGDRU9PRgvL9sT5Rq2rSC5Q2vrYpsbiqkNb
+    t2-node22: 12D3KooWMdxZ7CRpZRNcxjL6j4Nm6YoMPqCKmXqx3i9vjnjxTZL5
+    t2-node23: 12D3KooWFG1HdkA93WpPj7D5FMLD6bHpgjkyCN7fqnYSNFUVdn3V
+    t2-node24: 12D3KooWPZvTSR1tBLeQs2AD4hrmBD9rYq6qpKXD815ZaAGGoAMt
+    t2-node25: 12D3KooWEmRGwFr6T76AMUTxRbYB8QEyUU5uWZF9dqgHCm35jKXX
+    t2-node26: 12D3KooWHLSmikyL5uicoWYv9M1aQJ5TQt7DPUKNg4bNk3Cr1dhe
+    t2-node27: 12D3KooWPm1v6XXtnqTNEc6XHuy3DMFFeJ2qqFnh2R5h8DZf7gfq
+    t2-node28: 12D3KooWPw7Y4YWCU7mW83R5HocC3WiB64hi7R1x3QZYQ3w3RVud
+    t2-node29: 12D3KooWL99nSWf4yPvd4YjJfzJCqPGupkuTf7JKm84rVPeYD34W
+    t2-node30: 12D3KooWNfc3wLg8gw3mxCxfr9JxuAUXGsaQY4aGceDJ5QdNQmyX
+    t2-node31: 12D3KooWEo4jy4PrmjaEJXXSFDonRcRxfdqcpKWAsV2V1icNWt3f
+    t2-node32: 12D3KooWBxVKGtRLCa5gAsMFKWQx54AXvXNddAgFGDT1y2osFVjZ
+    t2-node33: 12D3KooWRsTbLvdgcGQZkhTau9CQ4GspEDmejQxv3K5SJhDqbhe5
+    t2-node34: 12D3KooWKnuznch9KTpj3aiaB6rpmxYwaCkAtNvJBd8f5R1oam2d
+    t2-node35: 12D3KooWScmx41xpM5UaUAszkMQJbKJM4qx9mjL2QytZLkeHcD6U
+    t2-node36: 12D3KooWNoYhNLTQKxdRjBvjpZbTe6UDGqbdfBQccECXVCTTxWc5
+    t2-node37: 12D3KooWFNXTsJLEDLqTqxUm687SRWfMhEashVJ6dVV5hFML3HwG
+    t2-node38: 12D3KooWGgEaPeM472n6dXbxkfyg7AFVjn1SFegREgfrXTKiosm8
+    t2-node39: 12D3KooWP2BL9PADM8G8d7EB1k5BrYjKPp1sVuLV2qVh3T87wYPv
+    t2-node40: 12D3KooWMV4sdtMcB1yGdC32iv3HXWe5EyszxwNjaPZs5JTorVNc
+    t2-node41: 12D3KooWQnzVY12qXhUmCofHnDJsiYWVv3aj18VKQHoT2x56Tywp
+    t2-node42: 12D3KooWFxRgJN795CALgFqrnp7eEdFYknnpD3eaVjqYexp3L5Ju
+    t2-node43: 12D3KooWLgUZrwB7oYDwb3sNEE6SPWpb14Vgo7Lf2LfCNUCtEecq
+    t2-node44: 12D3KooWCgtJeMKPVxWCyLuueEetNTKea4zzTZ56bU3k6v5DRutG
+    t2-node45: 12D3KooWNRFptGtGoBA1oCZxcgXEmAAi1Bq5y5JDUPyYst2NK3q3
+    t2-node46: 12D3KooWNY2dvNK23ACq8s9Tdgiq6fJPgKGL3Gxr5yJZn45JHH2w
+    t2-node47: 12D3KooWEWTmyA3k1msHuKeqLZvxWsRozjHLuffVsxUE2yB5vBiZ
+    t2-coo: 12D3KooWF8BnPDfBgF5dg47EH3pKcugru9VZHMYtpqvN9LNM4BjG
+==> [extractPeerID] Ligando cada nó a todos os outros...
+==> [copySnapshotToNodes] Gerando o snapshot inicial e copiando para todos...
+==> [bootstrapCoordinator] Fazendo o bootstrap do coordenador...
+    Coordenador bootstrapado ✅
+==> [startContainers] Iniciando os nós e o coordenador...
+    t2-node0 iniciado
+    t2-node1 iniciado
+    t2-node2 iniciado
+    t2-node3 iniciado
+    t2-node4 iniciado
+    t2-node5 iniciado
+    t2-node6 iniciado
+    t2-node7 iniciado
+    t2-node8 iniciado
+    t2-node9 iniciado
+    t2-node10 iniciado
+    t2-node11 iniciado
+    t2-node12 iniciado
+    t2-node13 iniciado
+    t2-node14 iniciado
+    t2-node15 iniciado
+    t2-node16 iniciado
+    t2-node17 iniciado
+    t2-node18 iniciado
+    t2-node19 iniciado
+    t2-node20 iniciado
+    t2-node21 iniciado
+    t2-node22 iniciado
+    t2-node23 iniciado
+    t2-node24 iniciado
+    t2-node25 iniciado
+    t2-node26 iniciado
+    t2-node27 iniciado
+    t2-node28 iniciado
+    t2-node29 iniciado
+    t2-node30 iniciado
+    t2-node31 iniciado
+    t2-node32 iniciado
+    t2-node33 iniciado
+    t2-node34 iniciado
+    t2-node35 iniciado
+    t2-node36 iniciado
+    t2-node37 iniciado
+    t2-node38 iniciado
+    t2-node39 iniciado
+    t2-node40 iniciado
+    t2-node41 iniciado
+    t2-node42 iniciado
+    t2-node43 iniciado
+    t2-node44 iniciado
+    t2-node45 iniciado
+    t2-node46 iniciado
+    t2-node47 iniciado
+    t2-coo iniciado
+==> Aguardando os nós sincronizarem com o coordenador (até ~3 min)...
+    t2-node0: saudável ✅
+    t2-node1: saudável ✅
+    t2-node2: saudável ✅
+    t2-node3: saudável ✅
+    t2-node4: saudável ✅
+    t2-node5: saudável ✅
+    t2-node6: saudável ✅
+    t2-node7: saudável ✅
+    t2-node8: saudável ✅
+    t2-node9: saudável ✅
+    t2-node10: saudável ✅
+    t2-node11: saudável ✅
+    t2-node12: saudável ✅
+    t2-node13: saudável ✅
+    t2-node14: saudável ✅
+    t2-node15: saudável ✅
+    t2-node16: saudável ✅
+    t2-node17: saudável ✅
+    t2-node18: saudável ✅
+    t2-node19: saudável ✅
+    t2-node20: saudável ✅
+    t2-node21: saudável ✅
+    t2-node22: saudável ✅
+    t2-node23: saudável ✅
+    t2-node24: saudável ✅
+    t2-node25: saudável ✅
+    t2-node26: saudável ✅
+    t2-node27: saudável ✅
+    t2-node28: saudável ✅
+    t2-node29: saudável ✅
+    t2-node30: saudável ✅
+    t2-node31: saudável ✅
+    t2-node32: saudável ✅
+    t2-node33: saudável ✅
+    t2-node34: saudável ✅
+    t2-node35: saudável ✅
+    t2-node36: saudável ✅
+    t2-node37: saudável ✅
+    t2-node38: saudável ✅
+    t2-node39: saudável ✅
+    t2-node40: saudável ✅
+    t2-node41: saudável ✅
+    t2-node42: saudável ✅
+    t2-node43: saudável ✅
+    t2-node44: saudável ✅
+    t2-node45: saudável ✅
+    t2-node46: saudável ✅
+    t2-node47: saudável ✅
+
+===========================================================
+Tangle sem Fogbed: 48 nó(s) + coordenador (rede t2-net)
+  t2-node0: 172.20.0.2  (saudável)
+  t2-node1: 172.20.0.3  (saudável)
+  t2-node2: 172.20.0.4  (saudável)
+  t2-node3: 172.20.0.5  (saudável)
+  t2-node4: 172.20.0.6  (saudável)
+  t2-node5: 172.20.0.7  (saudável)
+  t2-node6: 172.20.0.8  (saudável)
+  t2-node7: 172.20.0.9  (saudável)
+  t2-node8: 172.20.0.10  (saudável)
+  t2-node9: 172.20.0.11  (saudável)
+  t2-node10: 172.20.0.12  (saudável)
+  t2-node11: 172.20.0.13  (saudável)
+  t2-node12: 172.20.0.14  (saudável)
+  t2-node13: 172.20.0.15  (saudável)
+  t2-node14: 172.20.0.16  (saudável)
+  t2-node15: 172.20.0.17  (saudável)
+  t2-node16: 172.20.0.18  (saudável)
+  t2-node17: 172.20.0.19  (saudável)
+  t2-node18: 172.20.0.20  (saudável)
+  t2-node19: 172.20.0.21  (saudável)
+  t2-node20: 172.20.0.22  (saudável)
+  t2-node21: 172.20.0.23  (saudável)
+  t2-node22: 172.20.0.24  (saudável)
+  t2-node23: 172.20.0.25  (saudável)
+  t2-node24: 172.20.0.26  (saudável)
+  t2-node25: 172.20.0.27  (saudável)
+  t2-node26: 172.20.0.28  (saudável)
+  t2-node27: 172.20.0.29  (saudável)
+  t2-node28: 172.20.0.30  (saudável)
+  t2-node29: 172.20.0.31  (saudável)
+  t2-node30: 172.20.0.32  (saudável)
+  t2-node31: 172.20.0.33  (saudável)
+  t2-node32: 172.20.0.34  (saudável)
+  t2-node33: 172.20.0.35  (saudável)
+  t2-node34: 172.20.0.36  (saudável)
+  t2-node35: 172.20.0.37  (saudável)
+  t2-node36: 172.20.0.38  (saudável)
+  t2-node37: 172.20.0.39  (saudável)
+  t2-node38: 172.20.0.40  (saudável)
+  t2-node39: 172.20.0.41  (saudável)
+  t2-node40: 172.20.0.42  (saudável)
+  t2-node41: 172.20.0.43  (saudável)
+  t2-node42: 172.20.0.44  (saudável)
+  t2-node43: 172.20.0.45  (saudável)
+  t2-node44: 172.20.0.46  (saudável)
+  t2-node45: 172.20.0.47  (saudável)
+  t2-node46: 172.20.0.48  (saudável)
+  t2-node47: 172.20.0.49  (saudável)
+  t2-coo: 172.20.0.50
+
+Use o IP de um nó como HORNET_IP no exec_architecture_local_continuous.py.
+
+Logs:
+  docker exec t2-node0 tail -f t2-node0.log
+  docker exec t2-coo tail -f coo.log
+Para derrubar tudo:
+  /home/pesquisa/estagio_larsid/t2/hornet_sem_fogbed.sh parar
+===========================================================

@@ -1,0 +1,403 @@
+[05/12 17:56:31] T2 iniciado em larsid01 | N = [4, 16, 48, 96] | taxas = [5.0, 20.0, 50.0, 80.0, 100.0, 120.0, 150.0, 200.0] | /home/pesquisa/estagio_larsid/t2/resultados/t2_t3
+[05/12 17:56:43] Linha de base: CPU 0.0% | mem usada 1704.6 MB | swap 681 MB
+[05/12 17:56:43] === N=4: subindo 4 nó(s) + coordenador ===
+[05/12 17:57:12]   Tangle no ar em 29 s (4 nós). Esperando 30 s antes da carga...
+[05/12 17:57:42] --- N=4 | taxa 5.0 msg/s por 5.0 min ---
+[05/12 17:57:49]   N=4 5.0/s t=5s | aceitas 5.2/s falhas 0.0% | POST p95 75.6 ms | conf p95 None s | CPU 1.0% | mem disp 12971 MB
+[05/12 17:58:04]   N=4 5.0/s t=20s | aceitas 5.0/s falhas 0.0% | POST p95 102.7 ms | conf p95 9.8 s | CPU 2.6% | mem disp 12962 MB
+[05/12 17:58:19]   N=4 5.0/s t=35s | aceitas 5.0/s falhas 0.0% | POST p95 146.6 ms | conf p95 12.2 s | CPU 3.2% | mem disp 12958 MB
+[05/12 17:58:34]   N=4 5.0/s t=50s | aceitas 5.0/s falhas 0.0% | POST p95 152.3 ms | conf p95 10.6 s | CPU 3.8% | mem disp 12951 MB
+[05/12 17:58:49]   N=4 5.0/s t=65s | aceitas 5.0/s falhas 0.0% | POST p95 124.0 ms | conf p95 10.8 s | CPU 3.1% | mem disp 12938 MB
+[05/12 17:59:04]   N=4 5.0/s t=80s | aceitas 5.0/s falhas 0.0% | POST p95 112.5 ms | conf p95 11.0 s | CPU 2.7% | mem disp 12936 MB
+[05/12 17:59:19]   N=4 5.0/s t=95s | aceitas 5.0/s falhas 0.0% | POST p95 130.8 ms | conf p95 10.7 s | CPU 2.7% | mem disp 12937 MB
+[05/12 17:59:34]   N=4 5.0/s t=110s | aceitas 5.0/s falhas 0.0% | POST p95 144.5 ms | conf p95 11.8 s | CPU 3.0% | mem disp 12928 MB
+[05/12 17:59:49]   N=4 5.0/s t=125s | aceitas 5.0/s falhas 0.0% | POST p95 133.0 ms | conf p95 11.1 s | CPU 3.1% | mem disp 12924 MB
+[05/12 18:00:04]   N=4 5.0/s t=140s | aceitas 4.93/s falhas 0.0% | POST p95 125.5 ms | conf p95 11.2 s | CPU 2.9% | mem disp 12933 MB
+[05/12 18:00:19]   N=4 5.0/s t=155s | aceitas 5.07/s falhas 0.0% | POST p95 158.5 ms | conf p95 13.4 s | CPU 4.5% | mem disp 12884 MB
+[05/12 18:00:34]   N=4 5.0/s t=170s | aceitas 5.0/s falhas 0.0% | POST p95 141.1 ms | conf p95 11.1 s | CPU 3.4% | mem disp 12916 MB
+[05/12 18:00:49]   N=4 5.0/s t=185s | aceitas 4.94/s falhas 0.0% | POST p95 134.1 ms | conf p95 11.8 s | CPU 3.1% | mem disp 12920 MB
+[05/12 18:01:04]   N=4 5.0/s t=200s | aceitas 5.06/s falhas 0.0% | POST p95 154.8 ms | conf p95 11.4 s | CPU 3.3% | mem disp 12927 MB
+[05/12 18:01:19]   N=4 5.0/s t=215s | aceitas 5.0/s falhas 0.0% | POST p95 120.6 ms | conf p95 11.5 s | CPU 3.0% | mem disp 12939 MB
+[05/12 18:01:34]   N=4 5.0/s t=230s | aceitas 5.0/s falhas 0.0% | POST p95 151.0 ms | conf p95 10.8 s | CPU 3.3% | mem disp 12933 MB
+[05/12 18:01:49]   N=4 5.0/s t=245s | aceitas 5.0/s falhas 0.0% | POST p95 135.7 ms | conf p95 10.1 s | CPU 3.1% | mem disp 12919 MB
+[05/12 18:02:04]   N=4 5.0/s t=260s | aceitas 5.0/s falhas 0.0% | POST p95 187.2 ms | conf p95 10.2 s | CPU 3.4% | mem disp 12923 MB
+[05/12 18:02:19]   N=4 5.0/s t=275s | aceitas 5.0/s falhas 0.0% | POST p95 133.1 ms | conf p95 11.1 s | CPU 3.1% | mem disp 12931 MB
+[05/12 18:02:34]   N=4 5.0/s t=290s | aceitas 5.0/s falhas 0.0% | POST p95 183.2 ms | conf p95 10.4 s | CPU 3.7% | mem disp 12939 MB
+[05/12 18:02:53]   N=4 5.0/s: ESTAVEL  | aceitas 5.0/s | POST p95 141.8 ms | conf p50 6.5 s | não confirmadas 0 (+0 pendentes ao parar a carga)
+[05/12 18:03:23] --- N=4 | taxa 20.0 msg/s por 5.0 min ---
+[05/12 18:03:30]   N=4 20.0/s t=5s | aceitas 20.35/s falhas 0.0% | POST p95 125.9 ms | conf p95 None s | CPU 2.0% | mem disp 12932 MB
+[05/12 18:03:45]   N=4 20.0/s t=20s | aceitas 20.0/s falhas 0.0% | POST p95 150.7 ms | conf p95 12.1 s | CPU 9.6% | mem disp 12931 MB
+[05/12 18:04:00]   N=4 20.0/s t=35s | aceitas 20.0/s falhas 0.0% | POST p95 156.0 ms | conf p95 14.6 s | CPU 9.9% | mem disp 12911 MB
+[05/12 18:04:15]   N=4 20.0/s t=50s | aceitas 20.0/s falhas 0.0% | POST p95 140.1 ms | conf p95 13.4 s | CPU 10.0% | mem disp 12905 MB
+[05/12 18:04:30]   N=4 20.0/s t=65s | aceitas 19.87/s falhas 0.0% | POST p95 136.7 ms | conf p95 14.5 s | CPU 10.0% | mem disp 12897 MB
+[05/12 18:04:45]   N=4 20.0/s t=80s | aceitas 20.13/s falhas 0.0% | POST p95 145.7 ms | conf p95 14.1 s | CPU 10.5% | mem disp 12884 MB
+[05/12 18:05:00]   N=4 20.0/s t=95s | aceitas 19.94/s falhas 0.0% | POST p95 152.0 ms | conf p95 11.3 s | CPU 10.2% | mem disp 12886 MB
+[05/12 18:05:15]   N=4 20.0/s t=110s | aceitas 20.0/s falhas 0.0% | POST p95 141.3 ms | conf p95 12.9 s | CPU 10.6% | mem disp 12878 MB
+[05/12 18:05:30]   N=4 20.0/s t=125s | aceitas 20.06/s falhas 0.0% | POST p95 148.0 ms | conf p95 13.3 s | CPU 10.3% | mem disp 12876 MB
+[05/12 18:05:45]   N=4 20.0/s t=140s | aceitas 20.0/s falhas 0.0% | POST p95 130.0 ms | conf p95 12.1 s | CPU 9.9% | mem disp 12871 MB
+[05/12 18:06:00]   N=4 20.0/s t=155s | aceitas 20.0/s falhas 0.0% | POST p95 129.6 ms | conf p95 13.6 s | CPU 9.2% | mem disp 12866 MB
+[05/12 18:06:15]   N=4 20.0/s t=170s | aceitas 20.07/s falhas 0.0% | POST p95 130.3 ms | conf p95 14.2 s | CPU 9.4% | mem disp 12872 MB
+[05/12 18:06:30]   N=4 20.0/s t=185s | aceitas 19.94/s falhas 0.0% | POST p95 138.0 ms | conf p95 12.8 s | CPU 9.4% | mem disp 12883 MB
+[05/12 18:06:45]   N=4 20.0/s t=200s | aceitas 19.86/s falhas 0.0% | POST p95 147.1 ms | conf p95 12.5 s | CPU 10.4% | mem disp 12885 MB
+[05/12 18:07:00]   N=4 20.0/s t=215s | aceitas 20.14/s falhas 0.0% | POST p95 158.7 ms | conf p95 12.2 s | CPU 10.1% | mem disp 12874 MB
+[05/12 18:07:15]   N=4 20.0/s t=230s | aceitas 20.06/s falhas 0.0% | POST p95 157.2 ms | conf p95 13.9 s | CPU 10.6% | mem disp 12868 MB
+[05/12 18:07:30]   N=4 20.0/s t=245s | aceitas 19.87/s falhas 0.0% | POST p95 160.6 ms | conf p95 14.6 s | CPU 10.4% | mem disp 12867 MB
+[05/12 18:07:45]   N=4 20.0/s t=260s | aceitas 19.99/s falhas 0.0% | POST p95 133.1 ms | conf p95 16.4 s | CPU 9.6% | mem disp 12859 MB
+[05/12 18:08:00]   N=4 20.0/s t=275s | aceitas 20.07/s falhas 0.0% | POST p95 153.8 ms | conf p95 16.1 s | CPU 10.6% | mem disp 12858 MB
+[05/12 18:08:15]   N=4 20.0/s t=290s | aceitas 20.0/s falhas 0.0% | POST p95 137.5 ms | conf p95 14.6 s | CPU 9.4% | mem disp 12858 MB
+[05/12 18:09:08]   N=4 20.0/s: ESTAVEL  | aceitas 20.0/s | POST p95 143.7 ms | conf p50 7.8 s | não confirmadas 0 (+10 pendentes ao parar a carga)
+[05/12 18:09:38] --- N=4 | taxa 50.0 msg/s por 5.0 min ---
+[05/12 18:09:45]   N=4 50.0/s t=5s | aceitas 50.41/s falhas 0.0% | POST p95 136.5 ms | conf p95 None s | CPU 3.6% | mem disp 12860 MB
+[05/12 18:10:00]   N=4 50.0/s t=20s | aceitas 50.14/s falhas 0.0% | POST p95 133.6 ms | conf p95 11.5 s | CPU 22.9% | mem disp 12847 MB
+[05/12 18:10:15]   N=4 50.0/s t=35s | aceitas 49.81/s falhas 0.0% | POST p95 143.5 ms | conf p95 12.0 s | CPU 23.1% | mem disp 12818 MB
+[05/12 18:10:30]   N=4 50.0/s t=50s | aceitas 50.15/s falhas 0.0% | POST p95 140.6 ms | conf p95 11.3 s | CPU 23.4% | mem disp 12798 MB
+[05/12 18:10:45]   N=4 50.0/s t=65s | aceitas 49.99/s falhas 0.0% | POST p95 157.2 ms | conf p95 11.6 s | CPU 24.7% | mem disp 12789 MB
+[05/12 18:11:00]   N=4 50.0/s t=80s | aceitas 50.06/s falhas 0.0% | POST p95 154.2 ms | conf p95 10.9 s | CPU 23.3% | mem disp 12781 MB
+[05/12 18:11:15]   N=4 50.0/s t=95s | aceitas 49.85/s falhas 0.0% | POST p95 153.0 ms | conf p95 12.0 s | CPU 24.1% | mem disp 12769 MB
+[05/12 18:11:30]   N=4 50.0/s t=110s | aceitas 49.95/s falhas 0.0% | POST p95 145.9 ms | conf p95 12.3 s | CPU 22.2% | mem disp 12766 MB
+[05/12 18:11:45]   N=4 50.0/s t=125s | aceitas 49.93/s falhas 0.0% | POST p95 154.8 ms | conf p95 11.6 s | CPU 24.7% | mem disp 12761 MB
+[05/12 18:12:00]   N=4 50.0/s t=140s | aceitas 50.06/s falhas 0.0% | POST p95 136.9 ms | conf p95 12.3 s | CPU 23.8% | mem disp 12751 MB
+[05/12 18:12:15]   N=4 50.0/s t=155s | aceitas 50.13/s falhas 0.0% | POST p95 147.6 ms | conf p95 12.9 s | CPU 24.8% | mem disp 12753 MB
+[05/12 18:12:30]   N=4 50.0/s t=170s | aceitas 50.01/s falhas 0.0% | POST p95 147.8 ms | conf p95 11.8 s | CPU 24.2% | mem disp 12742 MB
+[05/12 18:12:45]   N=4 50.0/s t=185s | aceitas 49.94/s falhas 0.0% | POST p95 155.8 ms | conf p95 12.8 s | CPU 24.6% | mem disp 12738 MB
+[05/12 18:13:00]   N=4 50.0/s t=200s | aceitas 50.07/s falhas 0.0% | POST p95 148.9 ms | conf p95 13.2 s | CPU 24.6% | mem disp 12731 MB
+[05/12 18:13:15]   N=4 50.0/s t=215s | aceitas 49.93/s falhas 0.0% | POST p95 144.0 ms | conf p95 13.5 s | CPU 23.6% | mem disp 12725 MB
+[05/12 18:13:30]   N=4 50.0/s t=230s | aceitas 49.93/s falhas 0.0% | POST p95 144.5 ms | conf p95 13.3 s | CPU 23.1% | mem disp 12722 MB
+[05/12 18:13:45]   N=4 50.0/s t=245s | aceitas 50.13/s falhas 0.0% | POST p95 154.7 ms | conf p95 11.4 s | CPU 25.5% | mem disp 12710 MB
+[05/12 18:14:00]   N=4 50.0/s t=260s | aceitas 49.88/s falhas 0.0% | POST p95 143.1 ms | conf p95 11.3 s | CPU 24.3% | mem disp 12704 MB
+[05/12 18:14:15]   N=4 50.0/s t=275s | aceitas 50.12/s falhas 0.0% | POST p95 140.4 ms | conf p95 11.5 s | CPU 24.5% | mem disp 12698 MB
+[05/12 18:14:30]   N=4 50.0/s t=290s | aceitas 50.07/s falhas 0.0% | POST p95 141.7 ms | conf p95 11.7 s | CPU 23.9% | mem disp 12699 MB
+[05/12 18:15:23]   N=4 50.0/s: ESTAVEL  | aceitas 50.0/s | POST p95 148.2 ms | conf p50 7.3 s | não confirmadas 0 (+7 pendentes ao parar a carga)
+[05/12 18:15:53] --- N=4 | taxa 80.0 msg/s por 5.0 min ---
+[05/12 18:16:00]   N=4 80.0/s t=5s | aceitas 80.35/s falhas 0.0% | POST p95 186.8 ms | conf p95 None s | CPU 6.2% | mem disp 12732 MB
+[05/12 18:16:15]   N=4 80.0/s t=20s | aceitas 80.01/s falhas 0.0% | POST p95 142.7 ms | conf p95 11.1 s | CPU 37.5% | mem disp 12705 MB
+[05/12 18:16:30]   N=4 80.0/s t=35s | aceitas 80.03/s falhas 0.0% | POST p95 159.5 ms | conf p95 11.8 s | CPU 38.3% | mem disp 12649 MB
+[05/12 18:16:45]   N=4 80.0/s t=50s | aceitas 80.04/s falhas 0.0% | POST p95 143.3 ms | conf p95 12.1 s | CPU 38.7% | mem disp 12627 MB
+[05/12 18:17:00]   N=4 80.0/s t=65s | aceitas 80.01/s falhas 0.0% | POST p95 149.9 ms | conf p95 11.8 s | CPU 39.9% | mem disp 12614 MB
+[05/12 18:17:15]   N=4 80.0/s t=80s | aceitas 79.93/s falhas 0.0% | POST p95 144.0 ms | conf p95 12.3 s | CPU 37.9% | mem disp 12596 MB
+[05/12 18:17:30]   N=4 80.0/s t=95s | aceitas 80.01/s falhas 0.0% | POST p95 166.9 ms | conf p95 10.3 s | CPU 41.9% | mem disp 12590 MB
+[05/12 18:17:45]   N=4 80.0/s t=110s | aceitas 79.99/s falhas 0.0% | POST p95 158.7 ms | conf p95 10.9 s | CPU 38.9% | mem disp 12573 MB
+[05/12 18:18:00]   N=4 80.0/s t=125s | aceitas 80.01/s falhas 0.0% | POST p95 140.7 ms | conf p95 11.3 s | CPU 37.0% | mem disp 12572 MB
+[05/12 18:18:15]   N=4 80.0/s t=140s | aceitas 80.0/s falhas 0.0% | POST p95 173.4 ms | conf p95 11.0 s | CPU 40.2% | mem disp 12560 MB
+[05/12 18:18:30]   N=4 80.0/s t=155s | aceitas 80.07/s falhas 0.1% | POST p95 150.8 ms | conf p95 11.7 s | CPU 39.6% | mem disp 12553 MB
+[05/12 18:18:45]   N=4 80.0/s t=170s | aceitas 79.92/s falhas 0.0% | POST p95 144.3 ms | conf p95 11.4 s | CPU 37.8% | mem disp 12546 MB
+[05/12 18:19:00]   N=4 80.0/s t=185s | aceitas 79.86/s falhas 0.0% | POST p95 156.6 ms | conf p95 11.1 s | CPU 39.5% | mem disp 12535 MB
+[05/12 18:19:15]   N=4 80.0/s t=200s | aceitas 80.11/s falhas 0.0% | POST p95 148.5 ms | conf p95 11.2 s | CPU 38.3% | mem disp 12533 MB
+[05/12 18:19:30]   N=4 80.0/s t=215s | aceitas 79.94/s falhas 0.0% | POST p95 159.2 ms | conf p95 11.5 s | CPU 39.5% | mem disp 12526 MB
+[05/12 18:19:45]   N=4 80.0/s t=230s | aceitas 80.09/s falhas 0.0% | POST p95 159.8 ms | conf p95 11.7 s | CPU 41.6% | mem disp 12512 MB
+[05/12 18:20:00]   N=4 80.0/s t=245s | aceitas 80.04/s falhas 0.0% | POST p95 146.3 ms | conf p95 11.6 s | CPU 37.8% | mem disp 12504 MB
+[05/12 18:20:15]   N=4 80.0/s t=260s | aceitas 79.82/s falhas 0.0% | POST p95 159.3 ms | conf p95 11.7 s | CPU 39.4% | mem disp 12497 MB
+[05/12 18:20:30]   N=4 80.0/s t=275s | aceitas 80.17/s falhas 0.0% | POST p95 149.8 ms | conf p95 11.4 s | CPU 37.9% | mem disp 12490 MB
+[05/12 18:20:45]   N=4 80.0/s t=290s | aceitas 79.93/s falhas 0.0% | POST p95 161.8 ms | conf p95 11.9 s | CPU 40.5% | mem disp 12478 MB
+[05/12 18:21:38]   N=4 80.0/s: ESTAVEL  | aceitas 80.0/s | POST p95 154.4 ms | conf p50 6.9 s | não confirmadas 0 (+4 pendentes ao parar a carga)
+[05/12 18:22:08] --- N=4 | taxa 100.0 msg/s por 5.0 min ---
+[05/12 18:22:15]   N=4 100.0/s t=5s | aceitas 99.79/s falhas 0.0% | POST p95 165.8 ms | conf p95 None s | CPU 10.1% | mem disp 12546 MB
+[05/12 18:22:30]   N=4 100.0/s t=20s | aceitas 99.93/s falhas 0.0% | POST p95 176.9 ms | conf p95 10.9 s | CPU 52.4% | mem disp 12506 MB
+[05/12 18:22:45]   N=4 100.0/s t=35s | aceitas 100.11/s falhas 0.0% | POST p95 200.9 ms | conf p95 10.8 s | CPU 53.6% | mem disp 12713 MB
+[05/12 18:23:00]   N=4 100.0/s t=50s | aceitas 100.08/s falhas 0.0% | POST p95 169.7 ms | conf p95 11.3 s | CPU 54.5% | mem disp 12719 MB
+[05/12 18:23:15]   N=4 100.0/s t=65s | aceitas 99.98/s falhas 0.0% | POST p95 177.9 ms | conf p95 11.5 s | CPU 51.7% | mem disp 12707 MB
+[05/12 18:23:30]   N=4 100.0/s t=80s | aceitas 99.66/s falhas 0.0% | POST p95 169.0 ms | conf p95 11.1 s | CPU 55.5% | mem disp 12697 MB
+[05/12 18:23:45]   N=4 100.0/s t=95s | aceitas 100.19/s falhas 0.0% | POST p95 161.4 ms | conf p95 11.2 s | CPU 50.3% | mem disp 12686 MB
+[05/12 18:24:00]   N=4 100.0/s t=110s | aceitas 99.78/s falhas 0.0% | POST p95 193.9 ms | conf p95 11.4 s | CPU 53.5% | mem disp 12679 MB
+[05/12 18:24:15]   N=4 100.0/s t=125s | aceitas 100.33/s falhas 0.0% | POST p95 168.7 ms | conf p95 11.7 s | CPU 53.2% | mem disp 12666 MB
+[05/12 18:24:30]   N=4 100.0/s t=140s | aceitas 100.02/s falhas 0.0% | POST p95 185.7 ms | conf p95 11.6 s | CPU 55.6% | mem disp 12654 MB
+[05/12 18:24:45]   N=4 100.0/s t=155s | aceitas 99.94/s falhas 0.0% | POST p95 167.5 ms | conf p95 12.1 s | CPU 51.3% | mem disp 12661 MB
+[05/12 18:25:00]   N=4 100.0/s t=170s | aceitas 99.69/s falhas 0.0% | POST p95 186.9 ms | conf p95 12.5 s | CPU 59.8% | mem disp 12640 MB
+[05/12 18:25:15]   N=4 100.0/s t=185s | aceitas 100.27/s falhas 0.0% | POST p95 173.9 ms | conf p95 12.4 s | CPU 54.6% | mem disp 12629 MB
+[05/12 18:25:30]   N=4 100.0/s t=200s | aceitas 99.95/s falhas 0.0% | POST p95 181.3 ms | conf p95 12.6 s | CPU 54.2% | mem disp 12612 MB
+[05/12 18:25:45]   N=4 100.0/s t=215s | aceitas 100.21/s falhas 0.0% | POST p95 197.0 ms | conf p95 10.3 s | CPU 56.1% | mem disp 12599 MB
+[05/12 18:26:00]   N=4 100.0/s t=230s | aceitas 99.69/s falhas 0.0% | POST p95 163.2 ms | conf p95 10.6 s | CPU 50.7% | mem disp 12602 MB
+[05/12 18:26:15]   N=4 100.0/s t=245s | aceitas 99.97/s falhas 0.0% | POST p95 171.2 ms | conf p95 10.7 s | CPU 52.0% | mem disp 12586 MB
+[05/12 18:26:30]   N=4 100.0/s t=260s | aceitas 100.0/s falhas 0.0% | POST p95 188.3 ms | conf p95 10.6 s | CPU 57.7% | mem disp 12576 MB
+[05/12 18:26:45]   N=4 100.0/s t=275s | aceitas 100.24/s falhas 0.0% | POST p95 169.9 ms | conf p95 10.9 s | CPU 53.2% | mem disp 12579 MB
+[05/12 18:27:00]   N=4 100.0/s t=290s | aceitas 99.93/s falhas 0.0% | POST p95 171.1 ms | conf p95 11.0 s | CPU 53.2% | mem disp 12567 MB
+[05/12 18:27:23]   N=4 100.0/s: ESTAVEL  | aceitas 100.0/s | POST p95 176.7 ms | conf p50 6.9 s | não confirmadas 0 (+0 pendentes ao parar a carga)
+[05/12 18:27:53] --- N=4 | taxa 120.0 msg/s por 5.0 min ---
+[05/12 18:28:00]   N=4 120.0/s t=5s | aceitas 125.71/s falhas 0.0% | POST p95 360.9 ms | conf p95 None s | CPU 20.6% | mem disp 12647 MB
+[05/12 18:28:15]   N=4 120.0/s t=20s | aceitas 119.87/s falhas 0.0% | POST p95 254.1 ms | conf p95 11.8 s | CPU 79.4% | mem disp 12598 MB
+[05/12 18:28:30]   N=4 120.0/s t=35s | aceitas 119.57/s falhas 0.0% | POST p95 248.4 ms | conf p95 12.5 s | CPU 77.9% | mem disp 12515 MB
+[05/12 18:28:45]   N=4 120.0/s t=50s | aceitas 120.71/s falhas 0.0% | POST p95 265.5 ms | conf p95 12.4 s | CPU 79.1% | mem disp 12491 MB
+[05/12 18:29:00]   N=4 120.0/s t=65s | aceitas 119.71/s falhas 0.0% | POST p95 272.0 ms | conf p95 10.7 s | CPU 77.8% | mem disp 12464 MB
+[05/12 18:29:15]   N=4 120.0/s t=80s | aceitas 120.35/s falhas 0.0% | POST p95 268.6 ms | conf p95 10.8 s | CPU 77.7% | mem disp 12440 MB
+[05/12 18:29:30]   N=4 120.0/s t=95s | aceitas 118.84/s falhas 0.0% | POST p95 313.9 ms | conf p95 10.9 s | CPU 80.5% | mem disp 12434 MB
+[05/12 18:29:45]   N=4 120.0/s t=110s | aceitas 121.12/s falhas 0.1% | POST p95 333.2 ms | conf p95 11.0 s | CPU 82.1% | mem disp 12427 MB
+[05/12 18:30:00]   N=4 120.0/s t=125s | aceitas 119.75/s falhas 0.0% | POST p95 239.5 ms | conf p95 11.3 s | CPU 76.0% | mem disp 12412 MB
+[05/12 18:30:15]   N=4 120.0/s t=140s | aceitas 120.06/s falhas 0.0% | POST p95 287.0 ms | conf p95 11.1 s | CPU 79.6% | mem disp 12405 MB
+[05/12 18:30:30]   N=4 120.0/s t=155s | aceitas 120.12/s falhas 0.0% | POST p95 300.9 ms | conf p95 11.3 s | CPU 85.5% | mem disp 12380 MB
+[05/12 18:30:45]   N=4 120.0/s t=170s | aceitas 119.53/s falhas 0.0% | POST p95 222.9 ms | conf p95 11.9 s | CPU 74.3% | mem disp 12373 MB
+[05/12 18:31:00]   N=4 120.0/s t=185s | aceitas 120.16/s falhas 0.0% | POST p95 278.3 ms | conf p95 12.5 s | CPU 79.4% | mem disp 12367 MB
+[05/12 18:31:15]   N=4 120.0/s t=200s | aceitas 119.57/s falhas 0.0% | POST p95 262.3 ms | conf p95 12.0 s | CPU 72.8% | mem disp 12643 MB
+[05/12 18:31:30]   N=4 120.0/s t=215s | aceitas 119.28/s falhas 0.0% | POST p95 351.7 ms | conf p95 10.8 s | CPU 84.1% | mem disp 12636 MB
+[05/12 18:31:45]   N=4 120.0/s t=230s | aceitas 121.3/s falhas 0.0% | POST p95 321.8 ms | conf p95 11.1 s | CPU 85.3% | mem disp 12628 MB
+[05/12 18:32:00]   N=4 120.0/s t=245s | aceitas 119.31/s falhas 0.0% | POST p95 463.3 ms | conf p95 11.2 s | CPU 82.4% | mem disp 12617 MB
+[05/12 18:32:15]   N=4 120.0/s t=260s | aceitas 120.31/s falhas 0.0% | POST p95 260.0 ms | conf p95 12.0 s | CPU 80.1% | mem disp 12600 MB
+[05/12 18:32:30]   N=4 120.0/s t=275s | aceitas 118.83/s falhas 0.0% | POST p95 335.0 ms | conf p95 12.4 s | CPU 83.2% | mem disp 12592 MB
+[05/12 18:32:45]   N=4 120.0/s t=290s | aceitas 121.8/s falhas 0.0% | POST p95 332.0 ms | conf p95 10.8 s | CPU 86.8% | mem disp 12572 MB
+[05/12 18:33:38]   N=4 120.0/s: ESTAVEL  | aceitas 120.0/s | POST p95 302.6 ms | conf p50 6.8 s | não confirmadas 0 (+3 pendentes ao parar a carga)
+[05/12 18:34:08] --- N=4 | taxa 150.0 msg/s por 5.0 min ---
+[05/12 18:34:16]   N=4 150.0/s t=5s | aceitas 128.01/s falhas 0.0% | POST p95 1951.4 ms | conf p95 None s | CPU 19.1% | mem disp 12692 MB | PROBLEMAS: carga_vazao
+[05/12 18:34:31]   N=4 150.0/s t=20s | aceitas 136.08/s falhas 0.1% | POST p95 4297.1 ms | conf p95 12.9 s | CPU 99.9% | mem disp 12558 MB | PROBLEMAS: cpu
+[05/12 18:34:46]   N=4 150.0/s t=35s | aceitas 130.04/s falhas 0.8% | POST p95 5757.0 ms | conf p95 16.1 s | CPU 100.0% | mem disp 12472 MB | PROBLEMAS: cpu carga_vazao
+[05/12 18:35:01]   N=4 150.0/s t=50s | aceitas 128.08/s falhas 1.1% | POST p95 5915.9 ms | conf p95 22.8 s | CPU 99.9% | mem disp 12433 MB | PROBLEMAS: cpu carga_vazao
+[05/12 18:35:16]   N=4 150.0/s t=65s | aceitas 127.82/s falhas 2.2% | POST p95 6222.3 ms | conf p95 16.5 s | CPU 99.9% | mem disp 12414 MB | PROBLEMAS: cpu carga_vazao carga_fila
+[05/12 18:35:31]   N=4 150.0/s t=80s | aceitas 124.98/s falhas 2.0% | POST p95 6118.5 ms | conf p95 17.0 s | CPU 99.9% | mem disp 12399 MB | PROBLEMAS: cpu carga_vazao carga_fila
+[05/12 18:35:46]   N=4 150.0/s t=95s | aceitas 130.4/s falhas 1.6% | POST p95 5893.8 ms | conf p95 19.5 s | CPU 99.9% | mem disp 12381 MB | PROBLEMAS: cpu carga_vazao carga_fila
+[05/12 18:36:01]   N=4 150.0/s t=110s | aceitas 126.78/s falhas 1.0% | POST p95 5666.4 ms | conf p95 17.6 s | CPU 99.9% | mem disp 12367 MB | PROBLEMAS: cpu carga_vazao carga_fila
+[05/12 18:36:16]   N=4 150.0/s t=125s | aceitas 127.28/s falhas 1.4% | POST p95 5856.9 ms | conf p95 17.8 s | CPU 99.9% | mem disp 12346 MB | PROBLEMAS: cpu carga_vazao carga_fila
+[05/12 18:36:31]   N=4 150.0/s t=140s | aceitas 128.59/s falhas 1.4% | POST p95 6073.9 ms | conf p95 19.8 s | CPU 99.9% | mem disp 12338 MB | PROBLEMAS: cpu carga_vazao carga_fila
+[05/12 18:36:46]   N=4 150.0/s t=155s | aceitas 127.2/s falhas 1.3% | POST p95 6329.1 ms | conf p95 20.1 s | CPU 99.9% | mem disp 12322 MB | PROBLEMAS: cpu carga_vazao carga_fila
+[05/12 18:37:01]   N=4 150.0/s t=170s | aceitas 132.82/s falhas 0.7% | POST p95 5721.2 ms | conf p95 19.4 s | CPU 100.0% | mem disp 12314 MB | PROBLEMAS: cpu carga_vazao carga_fila
+[05/12 18:37:16]   N=4 150.0/s t=185s | aceitas 129.98/s falhas 0.5% | POST p95 5660.5 ms | conf p95 16.6 s | CPU 100.0% | mem disp 12299 MB | PROBLEMAS: cpu carga_vazao carga_fila
+[05/12 18:37:31]   N=4 150.0/s t=200s | aceitas 131.31/s falhas 1.0% | POST p95 6204.4 ms | conf p95 20.7 s | CPU 100.0% | mem disp 12279 MB | PROBLEMAS: cpu carga_vazao carga_fila
+[05/12 18:37:46]   N=4 150.0/s t=215s | aceitas 127.56/s falhas 0.8% | POST p95 5547.6 ms | conf p95 18.1 s | CPU 99.9% | mem disp 12257 MB | PROBLEMAS: cpu carga_vazao carga_fila
+[05/12 18:38:01]   N=4 150.0/s t=230s | aceitas 131.53/s falhas 0.9% | POST p95 5752.7 ms | conf p95 16.2 s | CPU 100.0% | mem disp 12251 MB | PROBLEMAS: cpu carga_vazao carga_fila
+[05/12 18:38:16]   N=4 150.0/s t=245s | aceitas 127.26/s falhas 1.7% | POST p95 6348.6 ms | conf p95 17.5 s | CPU 99.9% | mem disp 12342 MB | PROBLEMAS: cpu carga_vazao carga_fila
+[05/12 18:38:31]   N=4 150.0/s t=260s | aceitas 132.43/s falhas 2.2% | POST p95 6413.8 ms | conf p95 20.9 s | CPU 99.9% | mem disp 12452 MB | PROBLEMAS: cpu carga_vazao carga_fila
+[05/12 18:38:46]   N=4 150.0/s t=275s | aceitas 127.87/s falhas 1.6% | POST p95 6216.2 ms | conf p95 22.0 s | CPU 99.9% | mem disp 12435 MB | PROBLEMAS: cpu carga_vazao carga_fila
+[05/12 18:39:01]   N=4 150.0/s t=290s | aceitas 129.12/s falhas 1.4% | POST p95 5927.8 ms | conf p95 20.1 s | CPU 99.9% | mem disp 12483 MB | PROBLEMAS: cpu carga_vazao carga_fila
+[05/12 18:39:53]   N=4 150.0/s: SATURADO (100.0% das amostras com problema: carga_vazao (16), carga_fila (16)) | aceitas 128.9/s | POST p95 5997.1 ms | conf p50 12.2 s | não confirmadas 0 (+12 pendentes ao parar a carga)
+[05/12 18:39:53]   N=4: 1 taxa(s) saturada(s) seguida(s); próximo N.
+[05/12 18:40:24] === N=16: subindo 16 nó(s) + coordenador ===
+[05/12 18:41:34]   Tangle no ar em 70 s (16 nós). Esperando 30 s antes da carga...
+[05/12 18:42:04] --- N=16 | taxa 5.0 msg/s por 5.0 min ---
+[05/12 18:42:11]   N=16 5.0/s t=5s | aceitas 5.01/s falhas 0.0% | POST p95 179.8 ms | conf p95 None s | CPU 10.3% | mem disp 12448 MB
+[05/12 18:42:26]   N=16 5.0/s t=20s | aceitas 5.0/s falhas 0.0% | POST p95 137.8 ms | conf p95 10.1 s | CPU 5.4% | mem disp 12425 MB
+[05/12 18:42:41]   N=16 5.0/s t=35s | aceitas 5.0/s falhas 0.0% | POST p95 140.5 ms | conf p95 10.6 s | CPU 5.8% | mem disp 12404 MB
+[05/12 18:42:56]   N=16 5.0/s t=50s | aceitas 5.0/s falhas 0.0% | POST p95 210.7 ms | conf p95 10.4 s | CPU 6.3% | mem disp 12402 MB
+[05/12 18:43:11]   N=16 5.0/s t=65s | aceitas 5.0/s falhas 0.0% | POST p95 137.8 ms | conf p95 10.7 s | CPU 5.8% | mem disp 12392 MB
+[05/12 18:43:26]   N=16 5.0/s t=80s | aceitas 5.0/s falhas 0.0% | POST p95 157.4 ms | conf p95 10.8 s | CPU 5.9% | mem disp 12386 MB
+[05/12 18:43:41]   N=16 5.0/s t=95s | aceitas 4.94/s falhas 0.0% | POST p95 149.5 ms | conf p95 10.7 s | CPU 5.5% | mem disp 12371 MB
+[05/12 18:43:56]   N=16 5.0/s t=110s | aceitas 5.06/s falhas 0.0% | POST p95 174.6 ms | conf p95 10.8 s | CPU 6.2% | mem disp 12368 MB
+[05/12 18:44:11]   N=16 5.0/s t=125s | aceitas 5.0/s falhas 0.0% | POST p95 140.4 ms | conf p95 12.8 s | CPU 5.8% | mem disp 12363 MB
+[05/12 18:44:26]   N=16 5.0/s t=140s | aceitas 5.0/s falhas 0.0% | POST p95 100.7 ms | conf p95 12.8 s | CPU 5.8% | mem disp 12361 MB
+[05/12 18:44:41]   N=16 5.0/s t=155s | aceitas 5.0/s falhas 0.0% | POST p95 134.4 ms | conf p95 12.9 s | CPU 5.7% | mem disp 12363 MB
+[05/12 18:44:56]   N=16 5.0/s t=170s | aceitas 5.0/s falhas 0.0% | POST p95 170.7 ms | conf p95 11.2 s | CPU 5.9% | mem disp 12358 MB
+[05/12 18:45:11]   N=16 5.0/s t=185s | aceitas 5.0/s falhas 0.0% | POST p95 144.1 ms | conf p95 11.5 s | CPU 5.7% | mem disp 12357 MB
+[05/12 18:45:26]   N=16 5.0/s t=200s | aceitas 5.0/s falhas 0.0% | POST p95 128.4 ms | conf p95 11.6 s | CPU 5.9% | mem disp 12355 MB
+[05/12 18:45:41]   N=16 5.0/s t=215s | aceitas 5.0/s falhas 0.0% | POST p95 180.6 ms | conf p95 12.6 s | CPU 6.2% | mem disp 12353 MB
+[05/12 18:45:56]   N=16 5.0/s t=230s | aceitas 5.0/s falhas 0.0% | POST p95 133.8 ms | conf p95 10.0 s | CPU 5.8% | mem disp 12341 MB
+[05/12 18:46:11]   N=16 5.0/s t=245s | aceitas 5.0/s falhas 0.0% | POST p95 165.8 ms | conf p95 10.3 s | CPU 5.9% | mem disp 12338 MB
+[05/12 18:46:26]   N=16 5.0/s t=260s | aceitas 5.0/s falhas 0.0% | POST p95 143.1 ms | conf p95 10.2 s | CPU 5.7% | mem disp 12332 MB
+[05/12 18:46:41]   N=16 5.0/s t=275s | aceitas 5.0/s falhas 0.0% | POST p95 172.7 ms | conf p95 10.3 s | CPU 5.9% | mem disp 12329 MB
+[05/12 18:46:56]   N=16 5.0/s t=290s | aceitas 5.0/s falhas 0.0% | POST p95 136.0 ms | conf p95 10.4 s | CPU 6.0% | mem disp 12320 MB
+[05/12 18:47:49]   N=16 5.0/s: ESTAVEL  | aceitas 5.0/s | POST p95 148.1 ms | conf p50 6.5 s | não confirmadas 0 (+3 pendentes ao parar a carga)
+[05/12 18:48:19] --- N=16 | taxa 20.0 msg/s por 5.0 min ---
+[05/12 18:48:26]   N=16 20.0/s t=5s | aceitas 20.05/s falhas 0.0% | POST p95 133.0 ms | conf p95 6.0 s | CPU 2.8% | mem disp 12318 MB
+[05/12 18:48:41]   N=16 20.0/s t=20s | aceitas 20.08/s falhas 0.0% | POST p95 148.4 ms | conf p95 11.9 s | CPU 18.1% | mem disp 12296 MB
+[05/12 18:48:56]   N=16 20.0/s t=35s | aceitas 19.93/s falhas 0.0% | POST p95 152.3 ms | conf p95 13.4 s | CPU 18.7% | mem disp 12254 MB
+[05/12 18:49:11]   N=16 20.0/s t=50s | aceitas 20.03/s falhas 0.0% | POST p95 132.4 ms | conf p95 14.0 s | CPU 18.0% | mem disp 12232 MB
+[05/12 18:49:26]   N=16 20.0/s t=65s | aceitas 19.94/s falhas 0.0% | POST p95 144.1 ms | conf p95 15.2 s | CPU 18.8% | mem disp 12207 MB
+[05/12 18:49:41]   N=16 20.0/s t=80s | aceitas 20.13/s falhas 0.0% | POST p95 137.9 ms | conf p95 14.1 s | CPU 18.4% | mem disp 12200 MB
+[05/12 18:49:56]   N=16 20.0/s t=95s | aceitas 19.97/s falhas 0.0% | POST p95 148.7 ms | conf p95 14.6 s | CPU 18.8% | mem disp 12191 MB
+[05/12 18:50:11]   N=16 20.0/s t=110s | aceitas 19.94/s falhas 0.0% | POST p95 162.8 ms | conf p95 13.0 s | CPU 18.0% | mem disp 12175 MB
+[05/12 18:50:26]   N=16 20.0/s t=125s | aceitas 20.05/s falhas 0.0% | POST p95 134.3 ms | conf p95 12.7 s | CPU 18.0% | mem disp 12165 MB
+[05/12 18:50:41]   N=16 20.0/s t=140s | aceitas 19.94/s falhas 0.0% | POST p95 140.7 ms | conf p95 13.4 s | CPU 18.5% | mem disp 12159 MB
+[05/12 18:50:56]   N=16 20.0/s t=155s | aceitas 20.07/s falhas 0.0% | POST p95 175.3 ms | conf p95 13.9 s | CPU 19.2% | mem disp 12150 MB
+[05/12 18:51:11]   N=16 20.0/s t=170s | aceitas 19.98/s falhas 0.0% | POST p95 132.0 ms | conf p95 14.1 s | CPU 18.5% | mem disp 12139 MB
+[05/12 18:51:26]   N=16 20.0/s t=185s | aceitas 19.95/s falhas 0.0% | POST p95 145.7 ms | conf p95 13.5 s | CPU 17.8% | mem disp 12133 MB
+[05/12 18:51:41]   N=16 20.0/s t=200s | aceitas 19.99/s falhas 0.0% | POST p95 140.4 ms | conf p95 14.8 s | CPU 18.3% | mem disp 12120 MB
+[05/12 18:51:56]   N=16 20.0/s t=215s | aceitas 20.08/s falhas 0.0% | POST p95 145.0 ms | conf p95 14.0 s | CPU 18.3% | mem disp 12112 MB
+[05/12 18:52:11]   N=16 20.0/s t=230s | aceitas 20.0/s falhas 0.0% | POST p95 133.2 ms | conf p95 13.2 s | CPU 17.6% | mem disp 12095 MB
+[05/12 18:52:26]   N=16 20.0/s t=245s | aceitas 19.99/s falhas 0.0% | POST p95 145.6 ms | conf p95 13.7 s | CPU 19.1% | mem disp 12093 MB
+[05/12 18:52:41]   N=16 20.0/s t=260s | aceitas 20.01/s falhas 0.0% | POST p95 147.2 ms | conf p95 13.5 s | CPU 18.0% | mem disp 12086 MB
+[05/12 18:52:56]   N=16 20.0/s t=275s | aceitas 19.93/s falhas 0.0% | POST p95 148.4 ms | conf p95 15.5 s | CPU 19.1% | mem disp 12081 MB
+[05/12 18:53:11]   N=16 20.0/s t=290s | aceitas 20.0/s falhas 0.0% | POST p95 143.5 ms | conf p95 15.2 s | CPU 18.1% | mem disp 12077 MB
+[05/12 18:54:04]   N=16 20.0/s: ESTAVEL  | aceitas 20.0/s | POST p95 145.3 ms | conf p50 8.2 s | não confirmadas 0 (+11 pendentes ao parar a carga)
+[05/12 18:54:34] --- N=16 | taxa 50.0 msg/s por 5.0 min ---
+[05/12 18:54:41]   N=16 50.0/s t=5s | aceitas 48.93/s falhas 0.0% | POST p95 148.4 ms | conf p95 None s | CPU 6.6% | mem disp 12115 MB
+[05/12 18:54:56]   N=16 50.0/s t=20s | aceitas 50.04/s falhas 0.0% | POST p95 146.9 ms | conf p95 10.5 s | CPU 41.0% | mem disp 11985 MB
+[05/12 18:55:11]   N=16 50.0/s t=35s | aceitas 50.03/s falhas 0.0% | POST p95 161.1 ms | conf p95 11.4 s | CPU 41.9% | mem disp 11850 MB
+[05/12 18:55:26]   N=16 50.0/s t=50s | aceitas 49.87/s falhas 0.0% | POST p95 185.0 ms | conf p95 11.4 s | CPU 46.1% | mem disp 11829 MB
+[05/12 18:55:41]   N=16 50.0/s t=65s | aceitas 50.17/s falhas 0.0% | POST p95 161.9 ms | conf p95 10.9 s | CPU 44.2% | mem disp 11809 MB
+[05/12 18:55:56]   N=16 50.0/s t=80s | aceitas 50.0/s falhas 0.0% | POST p95 155.6 ms | conf p95 11.7 s | CPU 43.1% | mem disp 11785 MB
+[05/12 18:56:11]   N=16 50.0/s t=95s | aceitas 49.95/s falhas 0.0% | POST p95 170.6 ms | conf p95 11.6 s | CPU 43.6% | mem disp 11760 MB
+[05/12 18:56:26]   N=16 50.0/s t=110s | aceitas 49.89/s falhas 0.0% | POST p95 153.3 ms | conf p95 12.7 s | CPU 43.9% | mem disp 11738 MB
+[05/12 18:56:41]   N=16 50.0/s t=125s | aceitas 50.17/s falhas 0.0% | POST p95 169.2 ms | conf p95 13.3 s | CPU 43.9% | mem disp 11724 MB
+[05/12 18:56:56]   N=16 50.0/s t=140s | aceitas 50.01/s falhas 0.0% | POST p95 168.8 ms | conf p95 12.2 s | CPU 44.5% | mem disp 11696 MB
+[05/12 18:57:11]   N=16 50.0/s t=155s | aceitas 49.78/s falhas 0.0% | POST p95 163.5 ms | conf p95 12.2 s | CPU 44.1% | mem disp 11678 MB
+[05/12 18:57:26]   N=16 50.0/s t=170s | aceitas 50.06/s falhas 0.0% | POST p95 157.9 ms | conf p95 13.1 s | CPU 43.7% | mem disp 11653 MB
+[05/12 18:57:41]   N=16 50.0/s t=185s | aceitas 50.08/s falhas 0.0% | POST p95 154.1 ms | conf p95 13.4 s | CPU 42.2% | mem disp 11643 MB
+[05/12 18:57:56]   N=16 50.0/s t=200s | aceitas 49.94/s falhas 0.0% | POST p95 155.7 ms | conf p95 12.3 s | CPU 43.3% | mem disp 11623 MB
+[05/12 18:58:11]   N=16 50.0/s t=215s | aceitas 49.96/s falhas 0.0% | POST p95 164.4 ms | conf p95 11.9 s | CPU 44.0% | mem disp 11613 MB
+[05/12 18:58:26]   N=16 50.0/s t=230s | aceitas 50.09/s falhas 0.0% | POST p95 153.7 ms | conf p95 12.5 s | CPU 44.7% | mem disp 11590 MB
+[05/12 18:58:41]   N=16 50.0/s t=245s | aceitas 49.94/s falhas 0.0% | POST p95 175.1 ms | conf p95 12.2 s | CPU 43.8% | mem disp 11581 MB
+[05/12 18:58:56]   N=16 50.0/s t=260s | aceitas 50.14/s falhas 0.0% | POST p95 159.8 ms | conf p95 11.7 s | CPU 44.4% | mem disp 11551 MB
+[05/12 18:59:11]   N=16 50.0/s t=275s | aceitas 49.84/s falhas 0.0% | POST p95 159.2 ms | conf p95 11.9 s | CPU 44.2% | mem disp 11534 MB
+[05/12 18:59:26]   N=16 50.0/s t=290s | aceitas 50.15/s falhas 0.0% | POST p95 151.1 ms | conf p95 12.2 s | CPU 43.8% | mem disp 11507 MB
+[05/12 19:00:19]   N=16 50.0/s: ESTAVEL  | aceitas 50.0/s | POST p95 160.9 ms | conf p50 7.2 s | não confirmadas 0 (+2 pendentes ao parar a carga)
+[05/12 19:00:49] --- N=16 | taxa 80.0 msg/s por 5.0 min ---
+[05/12 19:00:56]   N=16 80.0/s t=5s | aceitas 82.02/s falhas 0.0% | POST p95 236.2 ms | conf p95 5.8 s | CPU 12.6% | mem disp 11677 MB
+[05/12 19:01:11]   N=16 80.0/s t=20s | aceitas 80.01/s falhas 0.0% | POST p95 192.1 ms | conf p95 11.1 s | CPU 68.7% | mem disp 11474 MB
+[05/12 19:01:26]   N=16 80.0/s t=35s | aceitas 79.97/s falhas 0.0% | POST p95 205.9 ms | conf p95 11.5 s | CPU 68.3% | mem disp 11312 MB
+[05/12 19:01:41]   N=16 80.0/s t=50s | aceitas 80.06/s falhas 0.0% | POST p95 212.4 ms | conf p95 11.6 s | CPU 74.3% | mem disp 11259 MB
+[05/12 19:01:56]   N=16 80.0/s t=65s | aceitas 79.86/s falhas 0.0% | POST p95 221.5 ms | conf p95 12.7 s | CPU 71.8% | mem disp 11208 MB
+[05/12 19:02:11]   N=16 80.0/s t=80s | aceitas 79.91/s falhas 0.1% | POST p95 224.6 ms | conf p95 12.6 s | CPU 73.4% | mem disp 11178 MB
+[05/12 19:02:26]   N=16 80.0/s t=95s | aceitas 79.78/s falhas 0.1% | POST p95 230.3 ms | conf p95 10.3 s | CPU 73.3% | mem disp 11161 MB
+[05/12 19:02:41]   N=16 80.0/s t=110s | aceitas 80.09/s falhas 0.0% | POST p95 223.7 ms | conf p95 11.2 s | CPU 73.9% | mem disp 11129 MB
+[05/12 19:02:56]   N=16 80.0/s t=125s | aceitas 80.04/s falhas 0.1% | POST p95 218.5 ms | conf p95 10.9 s | CPU 73.9% | mem disp 11110 MB
+[05/12 19:03:11]   N=16 80.0/s t=140s | aceitas 79.85/s falhas 0.0% | POST p95 212.5 ms | conf p95 11.3 s | CPU 73.0% | mem disp 11075 MB
+[05/12 19:03:26]   N=16 80.0/s t=155s | aceitas 80.39/s falhas 0.0% | POST p95 236.6 ms | conf p95 11.4 s | CPU 74.0% | mem disp 11054 MB
+[05/12 19:03:41]   N=16 80.0/s t=170s | aceitas 79.98/s falhas 0.0% | POST p95 206.0 ms | conf p95 10.9 s | CPU 73.6% | mem disp 11010 MB
+[05/12 19:03:56]   N=16 80.0/s t=185s | aceitas 79.88/s falhas 0.0% | POST p95 257.6 ms | conf p95 12.0 s | CPU 73.6% | mem disp 10997 MB
+[05/12 19:04:11]   N=16 80.0/s t=200s | aceitas 79.47/s falhas 0.0% | POST p95 203.4 ms | conf p95 12.1 s | CPU 74.2% | mem disp 10971 MB
+[05/12 19:04:26]   N=16 80.0/s t=215s | aceitas 80.32/s falhas 0.0% | POST p95 245.7 ms | conf p95 12.6 s | CPU 74.6% | mem disp 10933 MB
+[05/12 19:04:41]   N=16 80.0/s t=230s | aceitas 79.95/s falhas 0.0% | POST p95 287.3 ms | conf p95 12.7 s | CPU 80.3% | mem disp 10909 MB
+[05/12 19:04:57]   N=16 80.0/s t=245s | aceitas 80.46/s falhas 0.0% | POST p95 254.4 ms | conf p95 10.7 s | CPU 72.8% | mem disp 10882 MB
+[05/12 19:05:11]   N=16 80.0/s t=260s | aceitas 79.74/s falhas 0.0% | POST p95 229.6 ms | conf p95 10.9 s | CPU 76.8% | mem disp 10858 MB
+[05/12 19:05:26]   N=16 80.0/s t=275s | aceitas 80.18/s falhas 0.0% | POST p95 196.5 ms | conf p95 10.6 s | CPU 69.7% | mem disp 10835 MB
+[05/12 19:05:41]   N=16 80.0/s t=290s | aceitas 79.79/s falhas 0.0% | POST p95 197.7 ms | conf p95 10.4 s | CPU 70.5% | mem disp 10808 MB
+[05/12 19:06:34]   N=16 80.0/s: ESTAVEL  | aceitas 80.0/s | POST p95 227.9 ms | conf p50 6.8 s | não confirmadas 0 (+6 pendentes ao parar a carga)
+[05/12 19:07:04] --- N=16 | taxa 100.0 msg/s por 5.0 min ---
+[05/12 19:07:12]   N=16 100.0/s t=5s | aceitas 99.65/s falhas 0.0% | POST p95 598.3 ms | conf p95 None s | CPU 19.7% | mem disp 11082 MB
+[05/12 19:07:27]   N=16 100.0/s t=20s | aceitas 98.51/s falhas 0.0% | POST p95 780.3 ms | conf p95 11.3 s | CPU 99.5% | mem disp 10846 MB | PROBLEMAS: cpu
+[05/12 19:07:42]   N=16 100.0/s t=35s | aceitas 100.15/s falhas 0.0% | POST p95 1440.4 ms | conf p95 12.0 s | CPU 99.9% | mem disp 11480 MB | PROBLEMAS: cpu
+[05/12 19:07:57]   N=16 100.0/s t=50s | aceitas 96.5/s falhas 0.0% | POST p95 2488.7 ms | conf p95 14.0 s | CPU 100.0% | mem disp 11489 MB | PROBLEMAS: cpu
+[05/12 19:08:12]   N=16 100.0/s t=65s | aceitas 103.04/s falhas 0.1% | POST p95 1706.9 ms | conf p95 14.7 s | CPU 99.9% | mem disp 11517 MB | PROBLEMAS: cpu
+[05/12 19:08:27]   N=16 100.0/s t=80s | aceitas 98.37/s falhas 0.0% | POST p95 2042.2 ms | conf p95 14.5 s | CPU 100.0% | mem disp 11483 MB | PROBLEMAS: cpu
+[05/12 19:08:42]   N=16 100.0/s t=95s | aceitas 99.81/s falhas 0.0% | POST p95 2313.8 ms | conf p95 12.9 s | CPU 100.0% | mem disp 11430 MB | PROBLEMAS: cpu
+[05/12 19:08:57]   N=16 100.0/s t=110s | aceitas 99.19/s falhas 0.3% | POST p95 2580.2 ms | conf p95 13.8 s | CPU 100.0% | mem disp 11377 MB | PROBLEMAS: cpu
+[05/12 19:09:12]   N=16 100.0/s t=125s | aceitas 100.53/s falhas 0.1% | POST p95 2054.7 ms | conf p95 13.2 s | CPU 100.0% | mem disp 11337 MB | PROBLEMAS: cpu
+[05/12 19:09:27]   N=16 100.0/s t=140s | aceitas 101.54/s falhas 0.1% | POST p95 1938.4 ms | conf p95 12.6 s | CPU 100.0% | mem disp 11320 MB | PROBLEMAS: cpu
+[05/12 19:09:42]   N=16 100.0/s t=155s | aceitas 98.45/s falhas 0.0% | POST p95 2010.7 ms | conf p95 12.2 s | CPU 100.0% | mem disp 11285 MB | PROBLEMAS: cpu
+[05/12 19:09:57]   N=16 100.0/s t=170s | aceitas 95.46/s falhas 0.1% | POST p95 3456.2 ms | conf p95 14.7 s | CPU 100.0% | mem disp 11211 MB | PROBLEMAS: cpu
+[05/12 19:10:12]   N=16 100.0/s t=185s | aceitas 97.94/s falhas 0.3% | POST p95 4505.9 ms | conf p95 16.7 s | CPU 100.0% | mem disp 11130 MB | PROBLEMAS: cpu
+[05/12 19:10:27]   N=16 100.0/s t=200s | aceitas 103.45/s falhas 0.1% | POST p95 3748.6 ms | conf p95 15.4 s | CPU 100.0% | mem disp 11084 MB | PROBLEMAS: cpu
+[05/12 19:10:42]   N=16 100.0/s t=215s | aceitas 100.38/s falhas 0.1% | POST p95 3478.2 ms | conf p95 17.5 s | CPU 100.0% | mem disp 11039 MB | PROBLEMAS: cpu
+[05/12 19:10:57]   N=16 100.0/s t=230s | aceitas 97.25/s falhas 0.1% | POST p95 3948.4 ms | conf p95 14.6 s | CPU 100.0% | mem disp 10996 MB | PROBLEMAS: cpu
+[05/12 19:11:12]   N=16 100.0/s t=245s | aceitas 101.24/s falhas 0.2% | POST p95 4381.7 ms | conf p95 17.0 s | CPU 100.0% | mem disp 10947 MB | PROBLEMAS: cpu
+[05/12 19:11:27]   N=16 100.0/s t=260s | aceitas 100.1/s falhas 0.5% | POST p95 3635.4 ms | conf p95 14.7 s | CPU 100.0% | mem disp 10905 MB | PROBLEMAS: cpu
+[05/12 19:11:42]   N=16 100.0/s t=275s | aceitas 98.85/s falhas 0.6% | POST p95 3431.3 ms | conf p95 16.0 s | CPU 100.0% | mem disp 10864 MB | PROBLEMAS: cpu
+[05/12 19:11:57]   N=16 100.0/s t=290s | aceitas 96.26/s falhas 0.7% | POST p95 4924.3 ms | conf p95 16.3 s | CPU 100.0% | mem disp 10817 MB | PROBLEMAS: cpu
+[05/12 19:12:49]   N=16 100.0/s: INSTAVEL (0.0% sincronia/carga, 100.0% hardware) | aceitas 99.5/s | POST p95 3134.8 ms | conf p50 9.5 s | não confirmadas 0 (+17 pendentes ao parar a carga)
+[05/12 19:13:19] --- N=16 | taxa 120.0 msg/s por 5.0 min ---
+[05/12 19:13:27]   N=16 120.0/s t=5s | aceitas 104.96/s falhas 0.0% | POST p95 2574.8 ms | conf p95 6.1 s | CPU 25.6% | mem disp 11256 MB | PROBLEMAS: carga_vazao
+[05/12 19:13:42]   N=16 120.0/s t=20s | aceitas 104.81/s falhas 1.0% | POST p95 5720.1 ms | conf p95 17.3 s | CPU 100.0% | mem disp 10889 MB | PROBLEMAS: cpu carga_vazao
+[05/12 19:13:57]   N=16 120.0/s t=35s | aceitas 100.22/s falhas 2.4% | POST p95 6828.8 ms | conf p95 19.5 s | CPU 100.0% | mem disp 10643 MB | PROBLEMAS: cpu carga_vazao
+[05/12 19:14:12]   N=16 120.0/s t=50s | aceitas 104.98/s falhas 3.1% | POST p95 6610.4 ms | conf p95 19.3 s | CPU 100.0% | mem disp 10526 MB | PROBLEMAS: cpu carga_vazao
+[05/12 19:14:27]   N=16 120.0/s t=65s | aceitas 99.13/s falhas 2.6% | POST p95 6474.3 ms | conf p95 13.5 s | CPU 100.0% | mem disp 10455 MB | PROBLEMAS: cpu carga_vazao carga_fila
+[05/12 19:14:42]   N=16 120.0/s t=80s | aceitas 103.59/s falhas 2.2% | POST p95 6634.2 ms | conf p95 19.7 s | CPU 100.0% | mem disp 10401 MB | PROBLEMAS: cpu carga_vazao carga_fila
+[05/12 19:14:57]   N=16 120.0/s t=95s | aceitas 102.15/s falhas 2.2% | POST p95 6490.8 ms | conf p95 18.4 s | CPU 100.0% | mem disp 10365 MB | PROBLEMAS: cpu carga_vazao carga_fila
+[05/12 19:15:12]   N=16 120.0/s t=110s | aceitas 102.74/s falhas 2.2% | POST p95 6642.0 ms | conf p95 22.3 s | CPU 100.0% | mem disp 10289 MB | PROBLEMAS: cpu carga_vazao carga_fila
+[05/12 19:15:27]   N=16 120.0/s t=125s | aceitas 97.99/s falhas 2.3% | POST p95 6384.1 ms | conf p95 25.2 s | CPU 100.0% | mem disp 10203 MB | PROBLEMAS: cpu carga_vazao carga_fila
+[05/12 19:15:42]   N=16 120.0/s t=140s | aceitas 101.1/s falhas 2.7% | POST p95 6755.6 ms | conf p95 21.0 s | CPU 100.0% | mem disp 10137 MB | PROBLEMAS: cpu carga_vazao carga_fila
+[05/12 19:15:57]   N=16 120.0/s t=155s | aceitas 98.27/s falhas 1.8% | POST p95 6555.0 ms | conf p95 18.0 s | CPU 100.0% | mem disp 10091 MB | PROBLEMAS: cpu carga_vazao carga_fila
+[05/12 19:16:12]   N=16 120.0/s t=170s | aceitas 100.26/s falhas 2.1% | POST p95 6600.7 ms | conf p95 19.5 s | CPU 100.0% | mem disp 10376 MB | PROBLEMAS: cpu carga_vazao carga_fila
+[05/12 19:16:27]   N=16 120.0/s t=185s | aceitas 101.38/s falhas 2.7% | POST p95 6230.2 ms | conf p95 18.2 s | CPU 100.0% | mem disp 10842 MB | PROBLEMAS: cpu carga_vazao carga_fila
+[05/12 19:16:42]   N=16 120.0/s t=200s | aceitas 100.53/s falhas 2.3% | POST p95 6960.5 ms | conf p95 16.1 s | CPU 100.0% | mem disp 10929 MB | PROBLEMAS: cpu carga_vazao carga_fila
+[05/12 19:16:57]   N=16 120.0/s t=215s | aceitas 102.82/s falhas 2.6% | POST p95 6492.2 ms | conf p95 16.5 s | CPU 100.0% | mem disp 10903 MB | PROBLEMAS: cpu carga_vazao carga_fila
+[05/12 19:17:13]   N=16 120.0/s t=230s | aceitas 102.89/s falhas 1.6% | POST p95 6793.8 ms | conf p95 17.5 s | CPU 100.0% | mem disp 10868 MB | PROBLEMAS: cpu carga_vazao carga_fila
+[05/12 19:17:27]   N=16 120.0/s t=245s | aceitas 101.01/s falhas 2.2% | POST p95 6568.6 ms | conf p95 19.9 s | CPU 100.0% | mem disp 10805 MB | PROBLEMAS: cpu carga_vazao carga_fila
+[05/12 19:17:42]   N=16 120.0/s t=260s | aceitas 101.01/s falhas 2.7% | POST p95 6500.1 ms | conf p95 23.3 s | CPU 100.0% | mem disp 10797 MB | PROBLEMAS: cpu carga_vazao carga_fila
+[05/12 19:17:57]   N=16 120.0/s t=275s | aceitas 100.69/s falhas 2.0% | POST p95 6591.6 ms | conf p95 18.7 s | CPU 100.0% | mem disp 10702 MB | PROBLEMAS: cpu carga_vazao carga_fila
+[05/12 19:18:12]   N=16 120.0/s t=290s | aceitas 100.53/s falhas 2.5% | POST p95 7010.0 ms | conf p95 17.1 s | CPU 100.0% | mem disp 10682 MB | PROBLEMAS: cpu carga_vazao carga_fila
+[05/12 19:19:04]   N=16 120.0/s: SATURADO (100.0% das amostras com problema: carga_vazao (16), carga_fila (16)) | aceitas 101.0/s | POST p95 6605.2 ms | conf p50 12.5 s | não confirmadas 0 (+10 pendentes ao parar a carga)
+[05/12 19:19:04]   N=16: 1 taxa(s) saturada(s) seguida(s); próximo N.
+[05/12 19:19:35] === N=48: subindo 48 nó(s) + coordenador ===
+[05/12 19:22:35]   Tangle no ar em 180 s (48 nós). Esperando 30 s antes da carga...
+[05/12 19:23:05] --- N=48 | taxa 5.0 msg/s por 5.0 min ---
+[05/12 19:23:13]   N=48 5.0/s t=5s | aceitas 5.2/s falhas 0.0% | POST p95 143.3 ms | conf p95 None s | CPU 9.1% | mem disp 10792 MB
+[05/12 19:23:28]   N=48 5.0/s t=20s | aceitas 4.97/s falhas 0.0% | POST p95 139.8 ms | conf p95 10.1 s | CPU 22.1% | mem disp 10732 MB
+[05/12 19:23:43]   N=48 5.0/s t=35s | aceitas 4.98/s falhas 0.0% | POST p95 149.5 ms | conf p95 14.0 s | CPU 22.6% | mem disp 10715 MB
+[05/12 19:23:58]   N=48 5.0/s t=50s | aceitas 5.06/s falhas 0.0% | POST p95 150.7 ms | conf p95 11.0 s | CPU 23.4% | mem disp 10665 MB
+[05/12 19:24:13]   N=48 5.0/s t=65s | aceitas 4.94/s falhas 0.0% | POST p95 136.2 ms | conf p95 11.2 s | CPU 22.7% | mem disp 10647 MB
+[05/12 19:24:28]   N=48 5.0/s t=80s | aceitas 4.99/s falhas 1.3% | POST p95 142.7 ms | conf p95 12.0 s | CPU 22.7% | mem disp 10645 MB
+[05/12 19:24:43]   N=48 5.0/s t=95s | aceitas 4.94/s falhas 0.0% | POST p95 162.4 ms | conf p95 11.3 s | CPU 22.1% | mem disp 10631 MB
+[05/12 19:24:58]   N=48 5.0/s t=110s | aceitas 5.05/s falhas 0.0% | POST p95 204.6 ms | conf p95 12.2 s | CPU 23.5% | mem disp 10588 MB
+[05/12 19:25:13]   N=48 5.0/s t=125s | aceitas 4.94/s falhas 0.0% | POST p95 122.3 ms | conf p95 11.5 s | CPU 22.6% | mem disp 10532 MB
+[05/12 19:25:28]   N=48 5.0/s t=140s | aceitas 5.0/s falhas 0.0% | POST p95 157.7 ms | conf p95 11.2 s | CPU 23.0% | mem disp 10487 MB
+[05/12 19:25:43]   N=48 5.0/s t=155s | aceitas 5.0/s falhas 0.0% | POST p95 148.6 ms | conf p95 12.2 s | CPU 22.4% | mem disp 10480 MB
+[05/12 19:25:58]   N=48 5.0/s t=170s | aceitas 5.01/s falhas 0.0% | POST p95 147.0 ms | conf p95 10.7 s | CPU 23.1% | mem disp 10477 MB
+[05/12 19:26:13]   N=48 5.0/s t=185s | aceitas 5.06/s falhas 0.0% | POST p95 128.8 ms | conf p95 10.6 s | CPU 22.3% | mem disp 10468 MB
+[05/12 19:26:28]   N=48 5.0/s t=200s | aceitas 5.0/s falhas 0.0% | POST p95 193.0 ms | conf p95 11.1 s | CPU 23.0% | mem disp 10447 MB
+[05/12 19:26:43]   N=48 5.0/s t=215s | aceitas 4.93/s falhas 0.0% | POST p95 153.1 ms | conf p95 11.2 s | CPU 22.7% | mem disp 10444 MB
+[05/12 19:26:58]   N=48 5.0/s t=230s | aceitas 5.06/s falhas 0.0% | POST p95 160.6 ms | conf p95 11.3 s | CPU 22.8% | mem disp 10441 MB
+[05/12 19:27:13]   N=48 5.0/s t=245s | aceitas 4.96/s falhas 0.0% | POST p95 170.0 ms | conf p95 11.4 s | CPU 22.7% | mem disp 10422 MB
+[05/12 19:27:28]   N=48 5.0/s t=260s | aceitas 5.05/s falhas 0.0% | POST p95 123.2 ms | conf p95 11.5 s | CPU 23.2% | mem disp 10428 MB
+[05/12 19:27:43]   N=48 5.0/s t=275s | aceitas 5.01/s falhas 0.0% | POST p95 155.6 ms | conf p95 11.8 s | CPU 22.3% | mem disp 10410 MB
+[05/12 19:27:58]   N=48 5.0/s t=290s | aceitas 5.0/s falhas 0.0% | POST p95 116.6 ms | conf p95 10.8 s | CPU 22.8% | mem disp 10417 MB
+[05/12 19:28:50]   N=48 5.0/s: ESTAVEL  | aceitas 5.0/s | POST p95 151.4 ms | conf p50 6.7 s | não confirmadas 0 (+3 pendentes ao parar a carga)
+[05/12 19:29:20] --- N=48 | taxa 20.0 msg/s por 5.0 min ---
+[05/12 19:29:29]   N=48 20.0/s t=5s | aceitas 19.98/s falhas 0.0% | POST p95 381.7 ms | conf p95 6.0 s | CPU 11.0% | mem disp 10386 MB
+[05/12 19:29:44]   N=48 20.0/s t=20s | aceitas 19.97/s falhas 0.0% | POST p95 323.6 ms | conf p95 11.7 s | CPU 76.2% | mem disp 10278 MB
+[05/12 19:29:59]   N=48 20.0/s t=35s | aceitas 20.1/s falhas 0.0% | POST p95 301.9 ms | conf p95 13.9 s | CPU 76.2% | mem disp 10131 MB
+[05/12 19:30:14]   N=48 20.0/s t=50s | aceitas 20.0/s falhas 0.0% | POST p95 281.8 ms | conf p95 14.1 s | CPU 77.8% | mem disp 10052 MB
+[05/12 19:30:29]   N=48 20.0/s t=65s | aceitas 19.99/s falhas 0.0% | POST p95 324.0 ms | conf p95 14.1 s | CPU 78.4% | mem disp 9989 MB
+[05/12 19:30:43]   N=48 20.0/s t=80s | aceitas 19.91/s falhas 0.0% | POST p95 301.1 ms | conf p95 14.4 s | CPU 77.1% | mem disp 9968 MB
+[05/12 19:30:59]   N=48 20.0/s t=95s | aceitas 20.04/s falhas 0.0% | POST p95 306.1 ms | conf p95 14.2 s | CPU 78.6% | mem disp 9941 MB
+[05/12 19:31:14]   N=48 20.0/s t=110s | aceitas 19.98/s falhas 0.0% | POST p95 361.8 ms | conf p95 15.0 s | CPU 77.9% | mem disp 9918 MB
+[05/12 19:31:29]   N=48 20.0/s t=125s | aceitas 19.97/s falhas 0.0% | POST p95 322.0 ms | conf p95 13.9 s | CPU 78.4% | mem disp 9903 MB
+[05/12 19:31:44]   N=48 20.0/s t=140s | aceitas 20.06/s falhas 0.0% | POST p95 306.3 ms | conf p95 14.4 s | CPU 77.5% | mem disp 9862 MB
+[05/12 19:31:59]   N=48 20.0/s t=155s | aceitas 20.0/s falhas 0.0% | POST p95 313.5 ms | conf p95 12.5 s | CPU 78.6% | mem disp 9837 MB
+[05/12 19:32:13]   N=48 20.0/s t=170s | aceitas 19.97/s falhas 0.0% | POST p95 253.2 ms | conf p95 14.2 s | CPU 77.6% | mem disp 9816 MB
+[05/12 19:32:29]   N=48 20.0/s t=185s | aceitas 20.03/s falhas 0.0% | POST p95 263.8 ms | conf p95 14.8 s | CPU 78.2% | mem disp 9791 MB
+[05/12 19:32:44]   N=48 20.0/s t=200s | aceitas 19.98/s falhas 0.0% | POST p95 346.3 ms | conf p95 13.5 s | CPU 78.3% | mem disp 9771 MB
+[05/12 19:32:59]   N=48 20.0/s t=215s | aceitas 20.0/s falhas 0.0% | POST p95 345.7 ms | conf p95 13.2 s | CPU 78.0% | mem disp 9746 MB
+[05/12 19:33:14]   N=48 20.0/s t=230s | aceitas 20.03/s falhas 0.0% | POST p95 345.2 ms | conf p95 13.5 s | CPU 78.9% | mem disp 9723 MB
+[05/12 19:33:29]   N=48 20.0/s t=245s | aceitas 19.92/s falhas 0.0% | POST p95 389.3 ms | conf p95 14.3 s | CPU 79.5% | mem disp 9706 MB
+[05/12 19:33:44]   N=48 20.0/s t=260s | aceitas 20.09/s falhas 0.0% | POST p95 267.8 ms | conf p95 16.0 s | CPU 77.8% | mem disp 9680 MB
+[05/12 19:33:59]   N=48 20.0/s t=275s | aceitas 19.97/s falhas 0.0% | POST p95 310.2 ms | conf p95 13.2 s | CPU 77.8% | mem disp 9658 MB
+[05/12 19:34:14]   N=48 20.0/s t=290s | aceitas 20.02/s falhas 0.0% | POST p95 293.1 ms | conf p95 14.1 s | CPU 77.9% | mem disp 9633 MB
+[05/12 19:35:05]   N=48 20.0/s: ESTAVEL  | aceitas 20.0/s | POST p95 315.6 ms | conf p50 8.5 s | não confirmadas 0 (+5 pendentes ao parar a carga)
+[05/12 19:35:35] --- N=48 | taxa 50.0 msg/s por 5.0 min ---
+[05/12 19:35:49]   N=48 50.0/s t=5s | aceitas 35.09/s falhas 0.4% | POST p95 6462.8 ms | conf p95 9.4 s | CPU 22.6% | mem disp 9693 MB | PROBLEMAS: carga_vazao
+[05/12 19:36:02]   N=48 50.0/s t=20s | aceitas 32.91/s falhas 3.4% | POST p95 7469.1 ms | conf p95 21.3 s | CPU 100.0% | mem disp 9289 MB | PROBLEMAS: cpu carga_vazao carga_fila
+[05/12 19:36:18]   N=48 50.0/s t=35s | aceitas 32.84/s falhas 3.1% | POST p95 8014.1 ms | conf p95 23.3 s | CPU 100.0% | mem disp 9086 MB | PROBLEMAS: cpu carga_vazao carga_fila
+[05/12 19:36:33]   N=48 50.0/s t=50s | aceitas 34.09/s falhas 3.7% | POST p95 7388.8 ms | conf p95 22.2 s | CPU 100.0% | mem disp 8986 MB | PROBLEMAS: cpu carga_vazao carga_fila
+[05/12 19:36:48]   N=48 50.0/s t=65s | aceitas 32.28/s falhas 3.8% | POST p95 7427.9 ms | conf p95 25.8 s | CPU 100.0% | mem disp 8895 MB | PROBLEMAS: cpu carga_vazao carga_fila
+[05/12 19:37:02]   N=48 50.0/s t=80s | aceitas 33.3/s falhas 4.1% | POST p95 7108.5 ms | conf p95 26.1 s | CPU 100.0% | mem disp 8820 MB | PROBLEMAS: cpu carga_vazao carga_fila
+[05/12 19:37:18]   N=48 50.0/s t=95s | aceitas 32.43/s falhas 4.9% | POST p95 7896.1 ms | conf p95 24.0 s | CPU 100.0% | mem disp 8726 MB | PROBLEMAS: cpu carga_vazao carga_fila
+[05/12 19:37:33]   N=48 50.0/s t=110s | aceitas 33.77/s falhas 3.6% | POST p95 7247.8 ms | conf p95 26.1 s | CPU 100.0% | mem disp 8635 MB | PROBLEMAS: cpu carga_vazao carga_fila
+[05/12 19:37:47]   N=48 50.0/s t=125s | aceitas 32.26/s falhas 5.4% | POST p95 7194.5 ms | conf p95 22.3 s | CPU 100.0% | mem disp 8567 MB | PROBLEMAS: cpu carga_erros carga_vazao carga_fila
+[05/12 19:38:02]   N=48 50.0/s t=140s | aceitas 34.05/s falhas 4.1% | POST p95 6706.7 ms | conf p95 24.8 s | CPU 100.0% | mem disp 8528 MB | PROBLEMAS: cpu carga_vazao carga_fila
+[05/12 19:38:17]   N=48 50.0/s t=155s | aceitas 32.7/s falhas 4.2% | POST p95 7526.4 ms | conf p95 24.9 s | CPU 100.0% | mem disp 8467 MB | PROBLEMAS: cpu carga_vazao carga_fila
+[05/12 19:38:32]   N=48 50.0/s t=170s | aceitas 34.44/s falhas 2.9% | POST p95 7436.5 ms | conf p95 28.3 s | CPU 100.0% | mem disp 8420 MB | PROBLEMAS: cpu carga_vazao carga_fila
+[05/12 19:38:48]   N=48 50.0/s t=185s | aceitas 32.55/s falhas 4.1% | POST p95 7388.8 ms | conf p95 21.7 s | CPU 100.0% | mem disp 8378 MB | PROBLEMAS: cpu carga_vazao carga_fila
+[05/12 19:39:02]   N=48 50.0/s t=200s | aceitas 33.39/s falhas 4.3% | POST p95 7247.9 ms | conf p95 24.4 s | CPU 100.0% | mem disp 8336 MB | PROBLEMAS: cpu carga_vazao carga_fila
+[05/12 19:39:17]   N=48 50.0/s t=215s | aceitas 34.13/s falhas 3.5% | POST p95 7867.6 ms | conf p95 21.6 s | CPU 100.0% | mem disp 8274 MB | PROBLEMAS: cpu carga_vazao carga_fila
+[05/12 19:39:31]   N=48 50.0/s t=230s | aceitas 32.63/s falhas 4.2% | POST p95 8050.4 ms | conf p95 30.2 s | CPU 100.0% | mem disp 8227 MB | PROBLEMAS: cpu carga_vazao carga_fila
+[05/12 19:39:49]   N=48 50.0/s t=245s | aceitas 33.54/s falhas 3.7% | POST p95 7775.9 ms | conf p95 23.9 s | CPU 100.0% | mem disp 8190 MB | PROBLEMAS: cpu carga_vazao carga_fila
+[05/12 19:40:02]   N=48 50.0/s t=260s | aceitas 32.59/s falhas 5.4% | POST p95 7266.6 ms | conf p95 27.2 s | CPU 100.0% | mem disp 8156 MB | PROBLEMAS: cpu carga_erros carga_vazao carga_fila
+[05/12 19:40:19]   N=48 50.0/s t=275s | aceitas 33.89/s falhas 4.0% | POST p95 7350.6 ms | conf p95 19.0 s | CPU 100.0% | mem disp 8123 MB | PROBLEMAS: cpu carga_vazao carga_fila
+[05/12 19:40:33]   N=48 50.0/s t=290s | aceitas 33.04/s falhas 2.3% | POST p95 7290.0 ms | conf p95 25.6 s | CPU 100.0% | mem disp 8071 MB | PROBLEMAS: cpu carga_vazao carga_fila
+[05/12 19:41:21]   N=48 50.0/s: SATURADO (100.0% das amostras com problema: carga_vazao (16), carga_fila (16), carga_erros (2)) | aceitas 33.2/s | POST p95 7423.9 ms | conf p50 16.6 s | não confirmadas 0 (+18 pendentes ao parar a carga)
+[05/12 19:41:21]   N=48: 1 taxa(s) saturada(s) seguida(s); próximo N.
+[05/12 19:41:54] === N=96: subindo 96 nó(s) + coordenador ===
+[05/12 19:47:49]   Tangle no ar em 355 s (96 nós). Esperando 30 s antes da carga...
+[05/12 19:48:19] --- N=96 | taxa 5.0 msg/s por 5.0 min ---
+[05/12 19:48:29]   N=96 5.0/s t=5s | aceitas 4.75/s falhas 0.0% | POST p95 179.1 ms | conf p95 None s | CPU 10.3% | mem disp 7455 MB
+[05/12 19:48:44]   N=96 5.0/s t=20s | aceitas 5.06/s falhas 0.0% | POST p95 514.9 ms | conf p95 13.4 s | CPU 79.4% | mem disp 7343 MB
+[05/12 19:48:59]   N=96 5.0/s t=35s | aceitas 4.97/s falhas 0.0% | POST p95 296.3 ms | conf p95 11.6 s | CPU 78.3% | mem disp 7226 MB
+[05/12 19:49:13]   N=96 5.0/s t=50s | aceitas 5.05/s falhas 0.0% | POST p95 314.4 ms | conf p95 12.3 s | CPU 81.3% | mem disp 7102 MB
+[05/12 19:49:29]   N=96 5.0/s t=65s | aceitas 4.89/s falhas 0.0% | POST p95 639.5 ms | conf p95 10.4 s | CPU 79.5% | mem disp 7052 MB
+[05/12 19:49:43]   N=96 5.0/s t=80s | aceitas 5.11/s falhas 0.0% | POST p95 372.0 ms | conf p95 12.8 s | CPU 81.3% | mem disp 7032 MB
+[05/12 19:49:59]   N=96 5.0/s t=95s | aceitas 5.01/s falhas 0.0% | POST p95 235.7 ms | conf p95 11.7 s | CPU 79.3% | mem disp 7008 MB
+[05/12 19:50:13]   N=96 5.0/s t=110s | aceitas 4.97/s falhas 0.0% | POST p95 414.0 ms | conf p95 10.6 s | CPU 80.9% | mem disp 6991 MB
+[05/12 19:50:29]   N=96 5.0/s t=125s | aceitas 4.97/s falhas 0.0% | POST p95 342.4 ms | conf p95 11.4 s | CPU 79.3% | mem disp 6969 MB
+[05/12 19:50:44]   N=96 5.0/s t=140s | aceitas 5.03/s falhas 0.0% | POST p95 387.6 ms | conf p95 11.4 s | CPU 80.6% | mem disp 6946 MB
+[05/12 19:50:59]   N=96 5.0/s t=155s | aceitas 5.0/s falhas 0.0% | POST p95 171.9 ms | conf p95 11.0 s | CPU 79.6% | mem disp 6926 MB
+[05/12 19:51:13]   N=96 5.0/s t=170s | aceitas 5.03/s falhas 0.0% | POST p95 406.1 ms | conf p95 12.3 s | CPU 80.5% | mem disp 6912 MB
+[05/12 19:51:29]   N=96 5.0/s t=185s | aceitas 4.96/s falhas 0.0% | POST p95 376.0 ms | conf p95 11.6 s | CPU 79.3% | mem disp 6910 MB
+[05/12 19:51:43]   N=96 5.0/s t=200s | aceitas 5.02/s falhas 0.0% | POST p95 327.3 ms | conf p95 11.4 s | CPU 81.6% | mem disp 6896 MB
+[05/12 19:51:59]   N=96 5.0/s t=215s | aceitas 4.94/s falhas 0.0% | POST p95 361.6 ms | conf p95 10.8 s | CPU 79.3% | mem disp 6881 MB
+[05/12 19:52:13]   N=96 5.0/s t=230s | aceitas 5.08/s falhas 0.0% | POST p95 274.8 ms | conf p95 13.0 s | CPU 80.9% | mem disp 6865 MB
+[05/12 19:52:29]   N=96 5.0/s t=245s | aceitas 4.98/s falhas 0.0% | POST p95 395.9 ms | conf p95 12.9 s | CPU 80.0% | mem disp 6839 MB
+[05/12 19:52:43]   N=96 5.0/s t=260s | aceitas 5.01/s falhas 0.0% | POST p95 208.8 ms | conf p95 13.0 s | CPU 80.4% | mem disp 6837 MB
+[05/12 19:52:59]   N=96 5.0/s t=275s | aceitas 4.92/s falhas 0.0% | POST p95 398.1 ms | conf p95 12.7 s | CPU 79.3% | mem disp 6810 MB
+[05/12 19:53:14]   N=96 5.0/s t=290s | aceitas 5.08/s falhas 0.0% | POST p95 455.9 ms | conf p95 11.8 s | CPU 81.2% | mem disp 6797 MB
+[05/12 19:54:04]   N=96 5.0/s: ESTAVEL  | aceitas 5.0/s | POST p95 360.5 ms | conf p50 6.9 s | não confirmadas 0 (+5 pendentes ao parar a carga)
+[05/12 19:54:34] --- N=96 | taxa 20.0 msg/s por 5.0 min ---
+[05/12 19:55:05]   N=96 20.0/s t=5s | aceitas 8.41/s falhas 9.9% | POST p95 8046.1 ms | conf p95 26.9 s | CPU 28.0% | mem disp 6569 MB | PROBLEMAS: carga_erros carga_vazao carga_fila
+[05/12 19:55:32]   N=96 20.0/s t=31s | aceitas 8.28/s falhas 14.0% | POST p95 9038.7 ms | conf p95 34.4 s | CPU 100.0% | mem disp 6302 MB | PROBLEMAS: cpu carga_erros carga_vazao carga_fila
+[05/12 19:55:56]   N=96 20.0/s t=58s | aceitas 8.43/s falhas 11.7% | POST p95 8253.3 ms | conf p95 27.1 s | CPU 100.0% | mem disp 6137 MB | PROBLEMAS: cpu carga_erros carga_vazao carga_fila
+[05/12 19:56:23]   N=96 20.0/s t=82s | aceitas 8.43/s falhas 11.5% | POST p95 9038.4 ms | conf p95 26.7 s | CPU 100.0% | mem disp 6077 MB | PROBLEMAS: cpu carga_erros carga_vazao carga_fila
+[05/12 19:56:52]   N=96 20.0/s t=109s | aceitas 8.41/s falhas 11.6% | POST p95 8780.2 ms | conf p95 32.8 s | CPU 100.0% | mem disp 6007 MB | PROBLEMAS: cpu carga_erros carga_vazao carga_fila
+[05/12 19:57:17]   N=96 20.0/s t=138s | aceitas 8.17/s falhas 14.2% | POST p95 8147.8 ms | conf p95 29.7 s | CPU 100.0% | mem disp 5887 MB | PROBLEMAS: cpu carga_erros carga_vazao carga_fila
+[05/12 19:57:45]   N=96 20.0/s t=163s | aceitas 8.26/s falhas 11.8% | POST p95 9018.3 ms | conf p95 33.6 s | CPU 100.0% | mem disp 5821 MB | PROBLEMAS: cpu carga_erros carga_vazao carga_fila
+[05/12 19:58:09]   N=96 20.0/s t=191s | aceitas 8.17/s falhas 13.0% | POST p95 8760.7 ms | conf p95 31.0 s | CPU 100.0% | mem disp 5791 MB | PROBLEMAS: cpu carga_erros carga_vazao carga_fila
+[05/12 19:58:34]   N=96 20.0/s t=215s | aceitas 8.27/s falhas 12.4% | POST p95 8068.4 ms | conf p95 27.2 s | CPU 100.0% | mem disp 5735 MB | PROBLEMAS: cpu carga_erros carga_vazao carga_fila
+[05/12 19:58:57]   N=96 20.0/s t=240s | aceitas 8.28/s falhas 15.6% | POST p95 8909.4 ms | conf p95 29.6 s | CPU 100.0% | mem disp 5681 MB | PROBLEMAS: cpu carga_erros carga_vazao carga_fila
+[05/12 19:59:25]   N=96 20.0/s t=263s | aceitas 8.22/s falhas 11.5% | POST p95 8208.3 ms | conf p95 28.1 s | CPU 100.0% | mem disp 5627 MB | PROBLEMAS: cpu carga_erros carga_vazao carga_fila
+[05/12 19:59:51]   N=96 20.0/s t=291s | aceitas 8.16/s falhas 13.5% | POST p95 8744.9 ms | conf p95 30.1 s | CPU 100.0% | mem disp 5597 MB | PROBLEMAS: cpu carga_erros carga_vazao carga_fila
+[05/12 20:00:31]   N=96 20.0/s: SATURADO (100.0% das amostras com problema: carga_vazao (9), carga_fila (9), carga_erros (9)) | aceitas 8.3/s | POST p95 8630.7 ms | conf p50 19.9 s | não confirmadas 0 (+16 pendentes ao parar a carga)
+[05/12 20:00:31]   N=96: 1 taxa(s) saturada(s) seguida(s); próximo N.
+[05/12 20:01:06] T2 concluido. Maior taxa estável por N: {4: 120.0, 16: 80.0, 48: 20.0, 96: 5.0}. Resultados: /home/pesquisa/estagio_larsid/t2/resultados/t2_t3

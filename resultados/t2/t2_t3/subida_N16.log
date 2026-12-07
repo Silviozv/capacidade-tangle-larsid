@@ -1,0 +1,111 @@
+==> Verificando pré-requisitos...
+==> Limpando execução anterior (se houver)...
+==> Criando rede t2-net...
+==> Subindo 16 nó(s) + coordenador (parados, como o Fogbed faz)...
+    t2-node0: 172.20.0.2
+    t2-node1: 172.20.0.3
+    t2-node2: 172.20.0.4
+    t2-node3: 172.20.0.5
+    t2-node4: 172.20.0.6
+    t2-node5: 172.20.0.7
+    t2-node6: 172.20.0.8
+    t2-node7: 172.20.0.9
+    t2-node8: 172.20.0.10
+    t2-node9: 172.20.0.11
+    t2-node10: 172.20.0.12
+    t2-node11: 172.20.0.13
+    t2-node12: 172.20.0.14
+    t2-node13: 172.20.0.15
+    t2-node14: 172.20.0.16
+    t2-node15: 172.20.0.17
+    t2-coo: 172.20.0.18
+==> [setupCoordinator] Gerando a chave do coordenador...
+    chave pública: eb05801679a100a9525ceb33debbbb54154cb34bc51090cf4e8fe3bde0bf719c
+==> [configureNodes] Gerando config.json de cada container...
+    minPoWScore=100, maxResults=50000, snapshots.depth=500, pruning (maxMilestonesToKeep=5000), coordenador a cada 10s
+==> [setupIdentities] Gerando identidades P2P...
+    t2-node0: 12D3KooWN22SUL1kWU9SFZ9N7eWyV26PHTExg6c1yphHExRECBBL
+    t2-node1: 12D3KooWLzDBT5RNBaJxJmUWKmJjM1T42Tk5DV4gk5WLjXvKJQHX
+    t2-node2: 12D3KooWMuRDt2GkGXxNLXeaAYweXrF66t7suxGKwoYHa2P26X2h
+    t2-node3: 12D3KooWS8Dudfi55bVb5V5q7Z4B4chUZWx3zTyQRUrxM4qVDhUq
+    t2-node4: 12D3KooWC5E71zsC9w5RvoGDW36nN396KWToxRLN23WvhUC3DbCQ
+    t2-node5: 12D3KooWET5PubmMoaTKBQdBacSeRVn8Q5UTLfZaNxXCjvLTFHN2
+    t2-node6: 12D3KooWDfEfJMdDtctCRSh3vYjbqZniFKeXebqqSSwmNT9U59ot
+    t2-node7: 12D3KooWHZS6ZJcjHx22S3ttP6KyKkZRrVEeh82iVtmeGLaZUzW4
+    t2-node8: 12D3KooWEt2jq8vjDSZpvUExtT4gnCRupXuCXVbhciqhdrQhSeM6
+    t2-node9: 12D3KooWRdi8Rz5LJFxaH3fpPWn4ZWQYYZ4ZDSSMtpECYDx537WF
+    t2-node10: 12D3KooWLTpYZkwhL6ShCZkhP1pCoQqxmzc9fAvSqtDPXqtD1eQt
+    t2-node11: 12D3KooWPQjVw41vRNwbJTmtLvgGUYEftUSh9MivWBrGA3PcR6Kv
+    t2-node12: 12D3KooWLibnKmjCrGhz8Nd9tcVTPnHRmSGJuc7uh4bQEnsfwF3B
+    t2-node13: 12D3KooWRtM6hWe3xbb2VGZo4egYVhze5pSBgpVXE37NJ25HiJJT
+    t2-node14: 12D3KooWEw2AXVPWWYykGwHfQu4LdTM3xd4rXPCrFa5iXrSnaLv5
+    t2-node15: 12D3KooWKvCzitZBDPxz7nYYfrfdpMFc9fpoCgAfWA3P9tM6aoLx
+    t2-coo: 12D3KooWF6H8qMocxcBnoMrJ4Z9XsY9whZLo9nXzGAoeVzKF6Hsc
+==> [extractPeerID] Ligando cada nó a todos os outros...
+==> [copySnapshotToNodes] Gerando o snapshot inicial e copiando para todos...
+==> [bootstrapCoordinator] Fazendo o bootstrap do coordenador...
+    Coordenador bootstrapado ✅
+==> [startContainers] Iniciando os nós e o coordenador...
+    t2-node0 iniciado
+    t2-node1 iniciado
+    t2-node2 iniciado
+    t2-node3 iniciado
+    t2-node4 iniciado
+    t2-node5 iniciado
+    t2-node6 iniciado
+    t2-node7 iniciado
+    t2-node8 iniciado
+    t2-node9 iniciado
+    t2-node10 iniciado
+    t2-node11 iniciado
+    t2-node12 iniciado
+    t2-node13 iniciado
+    t2-node14 iniciado
+    t2-node15 iniciado
+    t2-coo iniciado
+==> Aguardando os nós sincronizarem com o coordenador (até ~3 min)...
+    t2-node0: saudável ✅
+    t2-node1: saudável ✅
+    t2-node2: saudável ✅
+    t2-node3: saudável ✅
+    t2-node4: saudável ✅
+    t2-node5: saudável ✅
+    t2-node6: saudável ✅
+    t2-node7: saudável ✅
+    t2-node8: saudável ✅
+    t2-node9: saudável ✅
+    t2-node10: saudável ✅
+    t2-node11: saudável ✅
+    t2-node12: saudável ✅
+    t2-node13: saudável ✅
+    t2-node14: saudável ✅
+    t2-node15: saudável ✅
+
+===========================================================
+Tangle sem Fogbed: 16 nó(s) + coordenador (rede t2-net)
+  t2-node0: 172.20.0.2  (saudável)
+  t2-node1: 172.20.0.3  (saudável)
+  t2-node2: 172.20.0.4  (saudável)
+  t2-node3: 172.20.0.5  (saudável)
+  t2-node4: 172.20.0.6  (saudável)
+  t2-node5: 172.20.0.7  (saudável)
+  t2-node6: 172.20.0.8  (saudável)
+  t2-node7: 172.20.0.9  (saudável)
+  t2-node8: 172.20.0.10  (saudável)
+  t2-node9: 172.20.0.11  (saudável)
+  t2-node10: 172.20.0.12  (saudável)
+  t2-node11: 172.20.0.13  (saudável)
+  t2-node12: 172.20.0.14  (saudável)
+  t2-node13: 172.20.0.15  (saudável)
+  t2-node14: 172.20.0.16  (saudável)
+  t2-node15: 172.20.0.17  (saudável)
+  t2-coo: 172.20.0.18
+
+Use o IP de um nó como HORNET_IP no exec_architecture_local_continuous.py.
+
+Logs:
+  docker exec t2-node0 tail -f t2-node0.log
+  docker exec t2-coo tail -f coo.log
+Para derrubar tudo:
+  /home/pesquisa/estagio_larsid/t2/hornet_sem_fogbed.sh parar
+===========================================================

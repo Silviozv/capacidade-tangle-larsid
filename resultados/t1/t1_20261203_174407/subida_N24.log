@@ -1,0 +1,151 @@
+==> Verificando pré-requisitos...
+==> Limpando execução anterior (se houver)...
+==> Criando rede t1-net...
+==> Subindo 24 nó(s) + coordenador (parados, como o Fogbed faz)...
+    t1-node0: 172.20.0.2
+    t1-node1: 172.20.0.3
+    t1-node2: 172.20.0.4
+    t1-node3: 172.20.0.5
+    t1-node4: 172.20.0.6
+    t1-node5: 172.20.0.7
+    t1-node6: 172.20.0.8
+    t1-node7: 172.20.0.9
+    t1-node8: 172.20.0.10
+    t1-node9: 172.20.0.11
+    t1-node10: 172.20.0.12
+    t1-node11: 172.20.0.13
+    t1-node12: 172.20.0.14
+    t1-node13: 172.20.0.15
+    t1-node14: 172.20.0.16
+    t1-node15: 172.20.0.17
+    t1-node16: 172.20.0.18
+    t1-node17: 172.20.0.19
+    t1-node18: 172.20.0.20
+    t1-node19: 172.20.0.21
+    t1-node20: 172.20.0.22
+    t1-node21: 172.20.0.23
+    t1-node22: 172.20.0.24
+    t1-node23: 172.20.0.25
+    t1-coo: 172.20.0.26
+==> [setupCoordinator] Gerando a chave do coordenador...
+    chave pública: cf50122274dd3172d53b9e72265b75d3549545c14333ffec415ecdd27db24ed1
+==> [configureNodes] Gerando config.json de cada container...
+    minPoWScore=100, maxResults=50000, snapshots.depth=500, pruning (maxMilestonesToKeep=5000), coordenador a cada 10s
+==> [setupIdentities] Gerando identidades P2P...
+    t1-node0: 12D3KooWQ8QZfpbCqfqK4VAHPiUyLS3iZWKa4RKeXW7gNKdQyFnR
+    t1-node1: 12D3KooWBAkGHxjRzcmafJRPMwN8FfKinaTyxD8t6pFoiTUW9fct
+    t1-node2: 12D3KooWAPHpvW3pWvujxDaCEaNSwpr6kRpHpJitFJhvkehUXDYj
+    t1-node3: 12D3KooWRivZc2ShiiMuhse3WysMU1feNxgL8DnpgFeZSvdqKQGv
+    t1-node4: 12D3KooWH5HCkbB8xL26U3Y3LgAyuUFsmxFpaZDMwyecaeVoKwAZ
+    t1-node5: 12D3KooWJmHyomdRUrjvwd1eMRsMebgH2FPFKmpdGKgzFmqJdidU
+    t1-node6: 12D3KooWG2pVtjrz4Fcn7m6Cfxdu7i6W3opGENgN44VVAkYSYvAk
+    t1-node7: 12D3KooWHq1ji5DVt7sMmVzZREuwYiyPmnHvkzZQmqJmRPRGYmz1
+    t1-node8: 12D3KooWEbtZtshjWeGddfJfgyXQWmYsQd6afX7gAMWf8sUmw6SC
+    t1-node9: 12D3KooWEMrNygfmudcguRDy4PfkLS6bL6trXu4UYryk13VPBWkU
+    t1-node10: 12D3KooWBC3UaPDCUTdrPMWYwkmMk9KcRAaGPF1seDrcV2muz7Fz
+    t1-node11: 12D3KooWFwztsbdQ8dTLTdHUjqxwnKgn91DWqLoAxr1B7buvJSKe
+    t1-node12: 12D3KooWC4nBtVNTV4WBcasoBWAqKPPM8vLs6sgkp8WsSWNYjJRw
+    t1-node13: 12D3KooWRKGfWauBBNHQz6uxE1Z8GDqQGFLxyhvewQejzkM97jrt
+    t1-node14: 12D3KooWCJGMZpH5zaLoiYHLevzv21m3V3xqi3RTcJikhyvUXB5v
+    t1-node15: 12D3KooWMDqoRydufWDHTUt8bEhuFidpAtMeFcf2NvEocou4qDc4
+    t1-node16: 12D3KooWD5gfMqouqAVqqMdaseRY28tQcGQm4F8atLYVNu5G2Ta9
+    t1-node17: 12D3KooWNxt7MYpibMXLeDvrUAk36UoS2f1yHGkphhAzms9Msj75
+    t1-node18: 12D3KooWSozQJShdxFiXZe5QyxGDon9SRkVngZBF1vsao1iCKNjF
+    t1-node19: 12D3KooWAq3nZwjE54NETjrEee7uMu3utBs3wQzPJMYofGfVSMXv
+    t1-node20: 12D3KooWQfZdRP4RwDUxh2JHCuatXAyrpgSmiUCAbeZ57FCSrsPx
+    t1-node21: 12D3KooWDEAvrWe1fQhwDiDYrwVFg4BnSwsxSoQpqTRY6q2SuVok
+    t1-node22: 12D3KooWLQUVjuZDB3Eacq3BxLCksj8FSFxXZMSHiqTN1BZS3Qqk
+    t1-node23: 12D3KooWEfc6WKpQXabQ18xXmdWWWyxUgA7KSFtdhfaCFdjoYfZG
+    t1-coo: 12D3KooWK57r3mEmDrDPQxZmJn1pzAS5Kq6pin92twE2mEf3zL2G
+==> [extractPeerID] Ligando cada nó a todos os outros...
+==> [copySnapshotToNodes] Gerando o snapshot inicial e copiando para todos...
+==> [bootstrapCoordinator] Fazendo o bootstrap do coordenador...
+    Coordenador bootstrapado ✅
+==> [startContainers] Iniciando os nós e o coordenador...
+    t1-node0 iniciado
+    t1-node1 iniciado
+    t1-node2 iniciado
+    t1-node3 iniciado
+    t1-node4 iniciado
+    t1-node5 iniciado
+    t1-node6 iniciado
+    t1-node7 iniciado
+    t1-node8 iniciado
+    t1-node9 iniciado
+    t1-node10 iniciado
+    t1-node11 iniciado
+    t1-node12 iniciado
+    t1-node13 iniciado
+    t1-node14 iniciado
+    t1-node15 iniciado
+    t1-node16 iniciado
+    t1-node17 iniciado
+    t1-node18 iniciado
+    t1-node19 iniciado
+    t1-node20 iniciado
+    t1-node21 iniciado
+    t1-node22 iniciado
+    t1-node23 iniciado
+    t1-coo iniciado
+==> Aguardando os nós sincronizarem com o coordenador (até ~3 min)...
+    t1-node0: saudável ✅
+    t1-node1: saudável ✅
+    t1-node2: saudável ✅
+    t1-node3: saudável ✅
+    t1-node4: saudável ✅
+    t1-node5: saudável ✅
+    t1-node6: saudável ✅
+    t1-node7: saudável ✅
+    t1-node8: saudável ✅
+    t1-node9: saudável ✅
+    t1-node10: saudável ✅
+    t1-node11: saudável ✅
+    t1-node12: saudável ✅
+    t1-node13: saudável ✅
+    t1-node14: saudável ✅
+    t1-node15: saudável ✅
+    t1-node16: saudável ✅
+    t1-node17: saudável ✅
+    t1-node18: saudável ✅
+    t1-node19: saudável ✅
+    t1-node20: saudável ✅
+    t1-node21: saudável ✅
+    t1-node22: saudável ✅
+    t1-node23: saudável ✅
+
+===========================================================
+Tangle sem Fogbed: 24 nó(s) + coordenador (rede t1-net)
+  t1-node0: 172.20.0.2  (saudável)
+  t1-node1: 172.20.0.3  (saudável)
+  t1-node2: 172.20.0.4  (saudável)
+  t1-node3: 172.20.0.5  (saudável)
+  t1-node4: 172.20.0.6  (saudável)
+  t1-node5: 172.20.0.7  (saudável)
+  t1-node6: 172.20.0.8  (saudável)
+  t1-node7: 172.20.0.9  (saudável)
+  t1-node8: 172.20.0.10  (saudável)
+  t1-node9: 172.20.0.11  (saudável)
+  t1-node10: 172.20.0.12  (saudável)
+  t1-node11: 172.20.0.13  (saudável)
+  t1-node12: 172.20.0.14  (saudável)
+  t1-node13: 172.20.0.15  (saudável)
+  t1-node14: 172.20.0.16  (saudável)
+  t1-node15: 172.20.0.17  (saudável)
+  t1-node16: 172.20.0.18  (saudável)
+  t1-node17: 172.20.0.19  (saudável)
+  t1-node18: 172.20.0.20  (saudável)
+  t1-node19: 172.20.0.21  (saudável)
+  t1-node20: 172.20.0.22  (saudável)
+  t1-node21: 172.20.0.23  (saudável)
+  t1-node22: 172.20.0.24  (saudável)
+  t1-node23: 172.20.0.25  (saudável)
+  t1-coo: 172.20.0.26
+
+Use o IP de um nó como HORNET_IP no exec_architecture_local_continuous.py.
+
+Logs:
+  docker exec t1-node0 tail -f t1-node0.log
+  docker exec t1-coo tail -f coo.log
+Para derrubar tudo:
+  /home/pesquisa/estagio_larsid/t1/hornet_sem_fogbed.sh parar
+===========================================================

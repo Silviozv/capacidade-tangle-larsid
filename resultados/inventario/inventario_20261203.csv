@@ -1,0 +1,23 @@
+maquina,hostname,cpu_modelo,sockets,nucleos_fisicos,threads,cpu_mhz_max,ram_mib,swap_mib,disco_raiz_total_gib,disco_raiz_livre_gib,disco_docker_livre_gib,docker_raiz,so,kernel,docker_versao,docker_cgroup,rede_iface,rede_mbps,imagem_hornet
+larsid01,larsid01,AMD Ryzen 5 PRO 5650G with Radeon Graphics,1,6,12,4465.9731,14820,4095,233,183,183,/var/lib/docker,Ubuntu 26.04 LTS,7.0.0-42-generic,29.7.2,systemd v2,enp3s0f0,1000,sim
+larsid02,larsid02,AMD Ryzen 5 PRO 5650G with Radeon Graphics,1,6,12,4465.9731,14820,4095,233,180,180,/var/lib/docker,Ubuntu 26.04 LTS,7.0.0-42-generic,29.7.2,systemd v2,enp3s0f0,1000,sim
+larsid03,larsid03,AMD Ryzen 5 PRO 5650G with Radeon Graphics,1,6,12,4465.9731,14820,4095,233,181,181,/var/lib/docker,Ubuntu 26.04 LTS,7.0.0-42-generic,29.7.2,systemd v2,enp3s0f0,1000,sim
+larsid04,larsid04,AMD Ryzen 5 PRO 5650G with Radeon Graphics,1,6,12,4465.9731,14820,4095,233,179,179,/var/lib/docker,Ubuntu 26.04 LTS,7.0.0-42-generic,29.7.2,systemd v2,enp3s0f0,1000,sim
+larsid05,larsid05,AMD Ryzen 5 PRO 5650G with Radeon Graphics,1,6,12,4465.9731,14820,4095,233,181,181,/var/lib/docker,Ubuntu 26.04 LTS,7.0.0-42-generic,29.7.2,systemd v2,enp3s0f0,1000,sim
+larsid06,larsid06,AMD Ryzen 5 PRO 5650G with Radeon Graphics,1,6,12,4465.9731,14820,4095,233,179,179,/var/lib/docker,Ubuntu 26.04 LTS,7.0.0-42-generic,29.7.2,systemd v2,enp3s0f0,100,sim
+larsid07,larsid07,AMD Ryzen 5 PRO 5650G with Radeon Graphics,1,6,12,4465.9731,14820,4095,233,177,177,/var/lib/docker,Ubuntu 26.04 LTS,7.0.0-42-generic,29.7.2,systemd v2,enp3s0f0,1000,sim
+larsid08,larsid08,AMD Ryzen 5 PRO 5650G with Radeon Graphics,1,6,12,4465.9731,14820,4095,233,172,172,/var/lib/docker,Ubuntu 26.04 LTS,7.0.0-42-generic,29.7.2,systemd v2,enp3s0f0,1000,sim
+larsid09,larsid09,AMD Ryzen 5 PRO 5650G with Radeon Graphics,1,6,12,4465.9731,14820,4095,233,173,173,/var/lib/docker,Ubuntu 26.04 LTS,7.0.0-42-generic,29.7.2,systemd v2,enp3s0f0,1000,sim
+larsid10,larsid10,AMD Ryzen 5 PRO 5650G with Radeon Graphics,1,6,12,4465.9731,14820,4095,233,175,175,/var/lib/docker,Ubuntu 26.04 LTS,7.0.0-42-generic,29.7.2,systemd v2,enp3s0f0,1000,sim
+larsid11,larsid11,AMD Ryzen 5 PRO 5650G with Radeon Graphics,1,6,12,4465.9731,14820,4095,233,170,170,/var/lib/docker,Ubuntu 26.04 LTS,7.0.0-42-generic,29.7.2,systemd v2,enp3s0f0,1000,sim
+larsid12,larsid12,AMD Ryzen 5 PRO 5650G with Radeon Graphics,1,6,12,4465.9731,14820,4095,233,172,172,/var/lib/docker,Ubuntu 26.04 LTS,7.0.0-42-generic,29.7.2,systemd v2,enp3s0f0,1000,sim
+larsid13,larsid13,AMD Ryzen 5 PRO 5650G with Radeon Graphics,1,6,12,4465.9731,14820,4095,233,175,175,/var/lib/docker,Ubuntu 26.04 LTS,7.0.0-42-generic,29.7.2,systemd v2,enp3s0f0,1000,sim
+larsid14,larsid14,AMD Ryzen 5 PRO 5650G with Radeon Graphics,1,6,12,4465.9731,14820,4095,233,185,185,/var/lib/docker,Ubuntu 26.04 LTS,7.0.0-42-generic,29.7.2,systemd v2,enp3s0f0,1000,nao
+larsid15,larsid15,AMD Ryzen 5 PRO 5650G with Radeon Graphics,1,6,12,4465.9731,14820,4095,233,194,194,/var/lib/docker,Ubuntu 26.04.1 LTS,7.0.0-44-generic,29.10.1,systemd v2,enp3s0f0,1000,nao
+larsid16,larsid16,AMD Ryzen 5 PRO 5650G with Radeon Graphics,1,6,12,4465.9731,14820,4095,233,192,192,/var/lib/docker,Ubuntu 26.04.1 LTS,7.0.0-44-generic,29.10.1,systemd v2,enp3s0f0,1000,nao
+larsid17,larsid17,Intel(R) Core(TM) i3-8100 CPU @ 3.60GHz,1,4,4,3600.0000,15360,4095,233,196,196,/var/lib/docker,Ubuntu 26.04.1 LTS,7.0.0-30-generic,29.10.1,systemd v2,enp2s0,1000,nao
+larsid18,larsid18,Intel(R) Core(TM) i3-8100 CPU @ 3.60GHz,1,4,4,3600.0000,15360,4095,233,196,196,/var/lib/docker,Ubuntu 26.04.1 LTS,7.0.0-30-generic,29.10.1,systemd v2,enp2s0,1000,nao
+larsid19,larsid19,Intel(R) Core(TM) i3-8100 CPU @ 3.60GHz,1,4,4,3600.0000,15360,4095,233,196,196,/var/lib/docker,Ubuntu 26.04.1 LTS,7.0.0-30-generic,29.10.1,systemd v2,enp2s0,1000,nao
+larsid20,larsid20,Intel(R) Core(TM) i3-8100 CPU @ 3.60GHz,1,4,4,3600.0000,15360,4095,233,195,195,/var/lib/docker,Ubuntu 26.04.1 LTS,7.0.0-30-generic,29.10.1,systemd v2,enp2s0,1000,nao
+larsid21,larsid21,Intel(R) Core(TM) i3-8100 CPU @ 3.60GHz,1,4,4,3600.0000,15360,4095,233,197,197,/var/lib/docker,Ubuntu 26.04.1 LTS,7.0.0-30-generic,29.10.1,systemd v2,enp2s0,1000,nao
+larsid22,larsid22,Intel(R) Core(TM) i3-8100 CPU @ 3.60GHz,1,4,4,3600.0000,15360,4095,233,196,196,/var/lib/docker,Ubuntu 26.04.1 LTS,7.0.0-30-generic,29.10.1,systemd v2,enp2s0,1000,nao

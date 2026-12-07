@@ -1,0 +1,51 @@
+==> Verificando pré-requisitos...
+==> Limpando execução anterior (se houver)...
+==> Criando rede t1-net...
+==> Subindo 4 nó(s) + coordenador (parados, como o Fogbed faz)...
+    t1-node0: 172.20.0.2
+    t1-node1: 172.20.0.3
+    t1-node2: 172.20.0.4
+    t1-node3: 172.20.0.5
+    t1-coo: 172.20.0.6
+==> [setupCoordinator] Gerando a chave do coordenador...
+    chave pública: a62d69b1650a829f00933d300e9e7888b18184992a4f3191ee6914d034838f27
+==> [configureNodes] Gerando config.json de cada container...
+    minPoWScore=100, maxResults=50000, snapshots.depth=500, pruning (maxMilestonesToKeep=5000), coordenador a cada 10s
+==> [setupIdentities] Gerando identidades P2P...
+    t1-node0: 12D3KooWE7XPrLHpBjvUBt1gWRkhHu1uL1cbonQK5SzvksfyPnXE
+    t1-node1: 12D3KooWDQ7EgTgh68ryVupSwa4uM7pJYSVHwDy1vkn2fyRMUzX5
+    t1-node2: 12D3KooWAx2JfVbKmANC8VF1AdxGVcGXHKw9efR21uy8zEF4YzZ2
+    t1-node3: 12D3KooWCEDZ261LU88GA2kXZXpCSMEGa3tBRdzGaez46t66AcHs
+    t1-coo: 12D3KooWPfcu1oGTcWyRvGFH3xwdW14svm7JnzZyjq7YVLvkbzzk
+==> [extractPeerID] Ligando cada nó a todos os outros...
+==> [copySnapshotToNodes] Gerando o snapshot inicial e copiando para todos...
+==> [bootstrapCoordinator] Fazendo o bootstrap do coordenador...
+    Coordenador bootstrapado ✅
+==> [startContainers] Iniciando os nós e o coordenador...
+    t1-node0 iniciado
+    t1-node1 iniciado
+    t1-node2 iniciado
+    t1-node3 iniciado
+    t1-coo iniciado
+==> Aguardando os nós sincronizarem com o coordenador (até ~3 min)...
+    t1-node0: saudável ✅
+    t1-node1: saudável ✅
+    t1-node2: saudável ✅
+    t1-node3: saudável ✅
+
+===========================================================
+Tangle sem Fogbed: 4 nó(s) + coordenador (rede t1-net)
+  t1-node0: 172.20.0.2  (saudável)
+  t1-node1: 172.20.0.3  (saudável)
+  t1-node2: 172.20.0.4  (saudável)
+  t1-node3: 172.20.0.5  (saudável)
+  t1-coo: 172.20.0.6
+
+Use o IP de um nó como HORNET_IP no exec_architecture_local_continuous.py.
+
+Logs:
+  docker exec t1-node0 tail -f t1-node0.log
+  docker exec t1-coo tail -f coo.log
+Para derrubar tudo:
+  /home/pesquisa/estagio_larsid/t1/hornet_sem_fogbed.sh parar
+===========================================================

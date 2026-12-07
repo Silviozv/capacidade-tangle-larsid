@@ -1,0 +1,831 @@
+==> Verificando pré-requisitos...
+==> Limpando execução anterior (se houver)...
+==> Criando rede t1-net...
+==> Subindo 160 nó(s) + coordenador (parados, como o Fogbed faz)...
+    t1-node0: 172.20.0.2
+    t1-node1: 172.20.0.3
+    t1-node2: 172.20.0.4
+    t1-node3: 172.20.0.5
+    t1-node4: 172.20.0.6
+    t1-node5: 172.20.0.7
+    t1-node6: 172.20.0.8
+    t1-node7: 172.20.0.9
+    t1-node8: 172.20.0.10
+    t1-node9: 172.20.0.11
+    t1-node10: 172.20.0.12
+    t1-node11: 172.20.0.13
+    t1-node12: 172.20.0.14
+    t1-node13: 172.20.0.15
+    t1-node14: 172.20.0.16
+    t1-node15: 172.20.0.17
+    t1-node16: 172.20.0.18
+    t1-node17: 172.20.0.19
+    t1-node18: 172.20.0.20
+    t1-node19: 172.20.0.21
+    t1-node20: 172.20.0.22
+    t1-node21: 172.20.0.23
+    t1-node22: 172.20.0.24
+    t1-node23: 172.20.0.25
+    t1-node24: 172.20.0.26
+    t1-node25: 172.20.0.27
+    t1-node26: 172.20.0.28
+    t1-node27: 172.20.0.29
+    t1-node28: 172.20.0.30
+    t1-node29: 172.20.0.31
+    t1-node30: 172.20.0.32
+    t1-node31: 172.20.0.33
+    t1-node32: 172.20.0.34
+    t1-node33: 172.20.0.35
+    t1-node34: 172.20.0.36
+    t1-node35: 172.20.0.37
+    t1-node36: 172.20.0.38
+    t1-node37: 172.20.0.39
+    t1-node38: 172.20.0.40
+    t1-node39: 172.20.0.41
+    t1-node40: 172.20.0.42
+    t1-node41: 172.20.0.43
+    t1-node42: 172.20.0.44
+    t1-node43: 172.20.0.45
+    t1-node44: 172.20.0.46
+    t1-node45: 172.20.0.47
+    t1-node46: 172.20.0.48
+    t1-node47: 172.20.0.49
+    t1-node48: 172.20.0.50
+    t1-node49: 172.20.0.51
+    t1-node50: 172.20.0.52
+    t1-node51: 172.20.0.53
+    t1-node52: 172.20.0.54
+    t1-node53: 172.20.0.55
+    t1-node54: 172.20.0.56
+    t1-node55: 172.20.0.57
+    t1-node56: 172.20.0.58
+    t1-node57: 172.20.0.59
+    t1-node58: 172.20.0.60
+    t1-node59: 172.20.0.61
+    t1-node60: 172.20.0.62
+    t1-node61: 172.20.0.63
+    t1-node62: 172.20.0.64
+    t1-node63: 172.20.0.65
+    t1-node64: 172.20.0.66
+    t1-node65: 172.20.0.67
+    t1-node66: 172.20.0.68
+    t1-node67: 172.20.0.69
+    t1-node68: 172.20.0.70
+    t1-node69: 172.20.0.71
+    t1-node70: 172.20.0.72
+    t1-node71: 172.20.0.73
+    t1-node72: 172.20.0.74
+    t1-node73: 172.20.0.75
+    t1-node74: 172.20.0.76
+    t1-node75: 172.20.0.77
+    t1-node76: 172.20.0.78
+    t1-node77: 172.20.0.79
+    t1-node78: 172.20.0.80
+    t1-node79: 172.20.0.81
+    t1-node80: 172.20.0.82
+    t1-node81: 172.20.0.83
+    t1-node82: 172.20.0.84
+    t1-node83: 172.20.0.85
+    t1-node84: 172.20.0.86
+    t1-node85: 172.20.0.87
+    t1-node86: 172.20.0.88
+    t1-node87: 172.20.0.89
+    t1-node88: 172.20.0.90
+    t1-node89: 172.20.0.91
+    t1-node90: 172.20.0.92
+    t1-node91: 172.20.0.93
+    t1-node92: 172.20.0.94
+    t1-node93: 172.20.0.95
+    t1-node94: 172.20.0.96
+    t1-node95: 172.20.0.97
+    t1-node96: 172.20.0.98
+    t1-node97: 172.20.0.99
+    t1-node98: 172.20.0.100
+    t1-node99: 172.20.0.101
+    t1-node100: 172.20.0.102
+    t1-node101: 172.20.0.103
+    t1-node102: 172.20.0.104
+    t1-node103: 172.20.0.105
+    t1-node104: 172.20.0.106
+    t1-node105: 172.20.0.107
+    t1-node106: 172.20.0.108
+    t1-node107: 172.20.0.109
+    t1-node108: 172.20.0.110
+    t1-node109: 172.20.0.111
+    t1-node110: 172.20.0.112
+    t1-node111: 172.20.0.113
+    t1-node112: 172.20.0.114
+    t1-node113: 172.20.0.115
+    t1-node114: 172.20.0.116
+    t1-node115: 172.20.0.117
+    t1-node116: 172.20.0.118
+    t1-node117: 172.20.0.119
+    t1-node118: 172.20.0.120
+    t1-node119: 172.20.0.121
+    t1-node120: 172.20.0.122
+    t1-node121: 172.20.0.123
+    t1-node122: 172.20.0.124
+    t1-node123: 172.20.0.125
+    t1-node124: 172.20.0.126
+    t1-node125: 172.20.0.127
+    t1-node126: 172.20.0.128
+    t1-node127: 172.20.0.129
+    t1-node128: 172.20.0.130
+    t1-node129: 172.20.0.131
+    t1-node130: 172.20.0.132
+    t1-node131: 172.20.0.133
+    t1-node132: 172.20.0.134
+    t1-node133: 172.20.0.135
+    t1-node134: 172.20.0.136
+    t1-node135: 172.20.0.137
+    t1-node136: 172.20.0.138
+    t1-node137: 172.20.0.139
+    t1-node138: 172.20.0.140
+    t1-node139: 172.20.0.141
+    t1-node140: 172.20.0.142
+    t1-node141: 172.20.0.143
+    t1-node142: 172.20.0.144
+    t1-node143: 172.20.0.145
+    t1-node144: 172.20.0.146
+    t1-node145: 172.20.0.147
+    t1-node146: 172.20.0.148
+    t1-node147: 172.20.0.149
+    t1-node148: 172.20.0.150
+    t1-node149: 172.20.0.151
+    t1-node150: 172.20.0.152
+    t1-node151: 172.20.0.153
+    t1-node152: 172.20.0.154
+    t1-node153: 172.20.0.155
+    t1-node154: 172.20.0.156
+    t1-node155: 172.20.0.157
+    t1-node156: 172.20.0.158
+    t1-node157: 172.20.0.159
+    t1-node158: 172.20.0.160
+    t1-node159: 172.20.0.161
+    t1-coo: 172.20.0.162
+==> [setupCoordinator] Gerando a chave do coordenador...
+    chave pública: a90b82df064c90235a111222a6e02678fc69385e6cff5516cb96d757150caa7f
+==> [configureNodes] Gerando config.json de cada container...
+    minPoWScore=100, maxResults=50000, snapshots.depth=500, pruning (maxMilestonesToKeep=5000), coordenador a cada 10s
+==> [setupIdentities] Gerando identidades P2P...
+    t1-node0: 12D3KooWKKLiXS2Ktek4usFCuqj7WNf4Na5ghSRp734pKRa9X8AP
+    t1-node1: 12D3KooWSxm91wx9yYYvCG5ynqTEiKTQkYWvp3FYHPf5DNrwsDbP
+    t1-node2: 12D3KooWFtaHuXbBAMSpoP47accLrgoFu6LhjfwbJYNWm3GgwbC3
+    t1-node3: 12D3KooWFjv4qExnVpHpNZ3Bb6UiN97zQHajy2vaaq9cDvRXXcJc
+    t1-node4: 12D3KooWNyT3mdoe8ZvC3qtoXmBEvGAUiMAKMDHWSCxMZabmss3j
+    t1-node5: 12D3KooWG9sfYMgvi69SMCGR27ZXhXvDybJbGQzo7issoQhgnhXp
+    t1-node6: 12D3KooWNxgLUGJuNCh4eqnDV9xKTj9Z29dTbUZ7DLsfvvWvifQd
+    t1-node7: 12D3KooWKWX4KJeC1dZwhuR57RNKXZYFkcPyv7tVz7f8T95rvAka
+    t1-node8: 12D3KooWH74TAEhTFf5XB8gw1HCkh5aaqp4vBPrek4WWn57Fu4uR
+    t1-node9: 12D3KooWNq195WBbPuVQtZ4LEUrBwnEMGeEHzDo9Uu9eN1dGZUvB
+    t1-node10: 12D3KooWEf8vzZF88424uiVMmNqQpbaHP11aZy13WPdi8znw8uhV
+    t1-node11: 12D3KooWDn8HHghUALHHpqGEaYK4ToQkX3gvt78kwxbgChUqhnes
+    t1-node12: 12D3KooWEki6NR1ESxvZB1AQNwcn2VKnakNuhinkvN6wxGngtfGj
+    t1-node13: 12D3KooW9sNeAdFVNnirjAHm75pXcmKKUXCmDFqoddEwxfv2iiMz
+    t1-node14: 12D3KooWEAXsxM6wTFcPi2k1QHeh6dNqZq9e6A6QcuT3GdqvP7U8
+    t1-node15: 12D3KooWHiZRAudrJ8skwEUatKXQpz6J85HdLLuQaftsqUEBgMUV
+    t1-node16: 12D3KooWDHRPc4fDJafacdXapA2A5JQLTSjE2qV4CkmbncXjYwzH
+    t1-node17: 12D3KooWLRhDGGCHNdw8sQiPZfr6gMM2tmVbBSufsCA6xwcGyZgV
+    t1-node18: 12D3KooWHVgZq6BR489bAfHNXkUbPsrANVocdx6RN7kiZbGrJaAj
+    t1-node19: 12D3KooWDU4XofAmr4zCtnncDvdg2UsD34t7xEVGv6xDcG2ZDB8N
+    t1-node20: 12D3KooWCHxrrcgMLQrpQhkM36yXGC9jH32Ss8HvE9yjNLNj6XVU
+    t1-node21: 12D3KooWR31XcbYJwsFiU1ugvU13VmJzrcoNNGuQV7khA5F5jzxu
+    t1-node22: 12D3KooWFmSWuuNVDaAtK7GTyxQqii1ce8LFTM4gm5VjJdg2sVi1
+    t1-node23: 12D3KooWEzi1TUymNg4qFKhRxQanKrf9wjET66ybC2wrJDzHmr1V
+    t1-node24: 12D3KooWQfqLRydQNNZUrm81ArL85sUVvVuubvLQg3aRELrzSrYG
+    t1-node25: 12D3KooWKehzNBbtoTejYNcB5521Qq7cVeBcq9N7rfikt9XQ6BC4
+    t1-node26: 12D3KooWHQi9YoFXcZnf4H4JnYMsFPoiLqmJUFt6wmqXWbUDxMmL
+    t1-node27: 12D3KooWGTF1Ud7zCiqyagVs3CBgqw5ARgjMzg6zAHN2A7qFh11L
+    t1-node28: 12D3KooWNM5KNESMzepMXPtNSGVk5V32wrEkhF1EwLiGzGCNo8cZ
+    t1-node29: 12D3KooWJcGsUvwnfC1pvXNinSEVWyEQo76q5psyVwiC3t44hYnH
+    t1-node30: 12D3KooWRfmQywUvUiRnJtvUnMCfY9LgEmpyg4uzFcqnR9UBpKZ1
+    t1-node31: 12D3KooWFNRs6egEajE9a1hyVE2cCqd4yM22bv4F1eQJjhqaUz2g
+    t1-node32: 12D3KooWCxcq4xgtMaDoADCBoNpnZZnBZZ8bZUDuVvfKJqfpKBWU
+    t1-node33: 12D3KooWG3vyeke5ibtCDvDUGyg3wbv6TtzsV5sqh4gQZFGtFyr8
+    t1-node34: 12D3KooWQdm7aRzFqft8NUX2csgNQRKMJb3uqUXUp4idjZo8k9ci
+    t1-node35: 12D3KooWSEQziDxroESzvjwBwJgjpzHgxyyNS9wZWfmE6sXtpW5E
+    t1-node36: 12D3KooWNzdCjY9CHDrU5mYMj4vTT6n1LydSETqwfEzVAPyJPx9v
+    t1-node37: 12D3KooWFLX1d6yMdMurJHs7GnK8Xr7bvfmDayp7Aki7yqAjQpSv
+    t1-node38: 12D3KooWGTZu8bo6V57QJPDii3kYA4Z9EeVzv94KdemswGV7Jif4
+    t1-node39: 12D3KooWD7Ej5YqrGg1ucqpApJGUgT361q1h3qAk2uhntezpy2r6
+    t1-node40: 12D3KooWHkDBiPMUZ9MuqSjGE2zqz725Q53hBNRFWSJzSYNtDVms
+    t1-node41: 12D3KooWAetc9pCogyhKCMRfCcnAE1SE23tRNKWdfAxSJVDANWZB
+    t1-node42: 12D3KooWGqhbHvVyTC4MHvpR9LpJVSzRh5Esi83CQdNo1c7NCxYj
+    t1-node43: 12D3KooWCpfHbKvNus2M3pRdd2MmQVX1HeoNVFBmyA87Pgi88maK
+    t1-node44: 12D3KooWHM54bUkNJ3wYTkCj87j5YyQ5eSwmio94JYzkkRJHvKuz
+    t1-node45: 12D3KooWDEF4CvuhFPvpVykWvg51vUk1b3CSWppwtFFeAhsRWafY
+    t1-node46: 12D3KooWPjZGf8k6Uyn5BF1KFHarvn8N9u7UNh3JMYiAijVueBnL
+    t1-node47: 12D3KooWCXSwDcHdTzWTp8XXvhFUDVSLBXFEvvLUWvWzEuZmhbvH
+    t1-node48: 12D3KooWMKrAobnGcynPgKFnbjRk4uQR3hdcMdcy3XRkjQmXtCN5
+    t1-node49: 12D3KooWCQxoFxtu9MtmyECg2BEiod4dqxiaqtAbmfVzr9hfQmvi
+    t1-node50: 12D3KooWHb6tvgd2ZH6etwwWJtq14HsCVLjfGGMzqfEjjAEQNjWj
+    t1-node51: 12D3KooWK3KbDYrxUMcj23wQU1q1b2HZzbdy1tTfwDWdQDnqZdyZ
+    t1-node52: 12D3KooWEVdGhKCPkAnmJJ4pgRPM4M3dG87hmBzYYXKBaZz7kzwQ
+    t1-node53: 12D3KooWLdAT49roAT7BbXbMVfQ2RAYyKSLVKZH2tM3UVm1VHTga
+    t1-node54: 12D3KooWKgArJCG2dFQRJyQh5uxHDrmK6fBUVj3XdK5jiDDcN7Lv
+    t1-node55: 12D3KooWL5wSuoPUBQhnCj4oNHDYYfMDezhRrzXT8snsyxFF2L7g
+    t1-node56: 12D3KooWFX1sTp2wWwWWwJEty8Cpkq3CrJ6GQDC4fTn5mHoCsuZp
+    t1-node57: 12D3KooWG59gqpcJocei5FjPzY65LR9sVTTT9ErgJE6pB7BoF2Fi
+    t1-node58: 12D3KooWSPJ6g65HBGkgPSSsVAQSXmks5gj2T9jEvPTNG2UV4BY5
+    t1-node59: 12D3KooWA7TMgh92snGWbZFM6nuiVs7vuvcb4soC8V78unin7cBj
+    t1-node60: 12D3KooWE7qmiQhB67W1fw2b8ZbyPKA7uNBsApnW594JXsWWrCmH
+    t1-node61: 12D3KooWG6wJH6tDNDw6XssF3WAdtJHSpbD1ojewFduDweuFq9AX
+    t1-node62: 12D3KooWFMaqakuV2Soh4Gw2LoyWgH5NQEcJUoZFeFHbZA7chnj7
+    t1-node63: 12D3KooWGigSj6qDKnHszKnqhK6aJ8cA4oWvH6U2MpchEKPJk2gh
+    t1-node64: 12D3KooWFLckLeDMJYigP6b9XkRWKKjjAMS2YK1PfWpeUfyxJxep
+    t1-node65: 12D3KooWJHvDdHnCttEsLAL2eALTxFr5ozzaVcmJfXSC6k9Ndhwh
+    t1-node66: 12D3KooWJmPvACSoNdmzM2x7uG8AiB8g1NfchADNXWPe6Xx4Qnwm
+    t1-node67: 12D3KooWPcCS5THSJKKy62YeLnYRjXaYcnMVvduFBC9jKcDyTH57
+    t1-node68: 12D3KooWAfUXaZU2khDvJv3Uku78cu2G8rqZoQWx8KvLVxfbYZsQ
+    t1-node69: 12D3KooWSQU6t5BrcpjExakZN9tvUzP3QzCh9dveQrjvXZJV7Wap
+    t1-node70: 12D3KooWPsasNkefNFkd2ScsfDWmy92ty7jFcsHWqhjzYJeZ9axP
+    t1-node71: 12D3KooWAtU1LCQCW2Arp32whCPvq1pkbF8TpVsdDFWww7FL78vE
+    t1-node72: 12D3KooWQ47VZkpEtWcxxY7YNgB4EzERCuXKFuQG3i43q8DAz23L
+    t1-node73: 12D3KooWCg1KdP85QaAEXZjN7diiSB27V44kKVDBvPDkNdbARZsQ
+    t1-node74: 12D3KooWBH6BcpPnyiPUwygkkELMwvAujvWNpdbaaHLcXrmi5WrB
+    t1-node75: 12D3KooWF8kRh4RR5P2uLMJmAJ2zjg4iYv17s7WfGut1VGappaRg
+    t1-node76: 12D3KooWKuHvTdkPTx1MbqRJE2qMA7ER4dNtnzrvK9GEZoqEbFiD
+    t1-node77: 12D3KooWRgC1GokcUyDyYQSMLzTXSSGNGAzLDhrX6eW7jLy4peQ2
+    t1-node78: 12D3KooWJvtRRXVG3PSEo1UmnyEcxzyxDJm23PWZbsjNqddrGGXy
+    t1-node79: 12D3KooWMoozN3SDdUeuHdKXA4dgiEH7PDYbovyeif2Wk5a1jsDS
+    t1-node80: 12D3KooWRDGT2cdFdZbndDcb9pHoNTybLDNnFBLcgYhixTAeRAoU
+    t1-node81: 12D3KooWKy4LAWjVVNgB11dXiweSmamGkuSdGvJbecMBJVzXgyXM
+    t1-node82: 12D3KooWAjXPUsRoCjtKj9q6yGs6qH9YJkT6ebYtZzdNpgwJK3aH
+    t1-node83: 12D3KooWPqgiSbjW7haX1qpEqhp8nR14o9JM2SFzV25ZPVeS7T7Z
+    t1-node84: 12D3KooWKUmy99UCHjNDm55oATckF9ipcrCkwY8k2Fp1YPxhGvnU
+    t1-node85: 12D3KooWFgPYV8QenYYDFb4oAG62gddDW5TwYCXY9AFedxXrtYoF
+    t1-node86: 12D3KooWFR2vm7htCrLQostLzbGVsrGSQpKifNVJmHdfD48QGrBq
+    t1-node87: 12D3KooWBCc2RWwJ8sQytsLoXXfRDpGCqXmVPGhZd86irTLgtrsN
+    t1-node88: 12D3KooWPfVcpEjw1sr5VGyHkoXTjyfG2MRUvbAdfeGLtkZ7MRdp
+    t1-node89: 12D3KooWSyMev495sLGvChT4HiRZMC7MeyjqT9pcFQG7swmxTqR5
+    t1-node90: 12D3KooWC48Tj3ZhVJHGEH37bUnZ1UeriJ2NvtEvjnuNWygNQEYS
+    t1-node91: 12D3KooWFULCRdtVZFxxypViajhybFsLtrSn7jRKzJhzncR6rhLr
+    t1-node92: 12D3KooWF7EcrTrCTSTRFovgDFT5CVSCprDHGS8swpqoDSBh1a1R
+    t1-node93: 12D3KooWMjbLve8mzNaUk9Ch3zr2pwuveoJ5sagcRmPAgm74zoAJ
+    t1-node94: 12D3KooWKCMtuwUdKCkoVx2st39Qjc1p2q11D7EKjqcX15zsqqaH
+    t1-node95: 12D3KooWNF2FLWjoLDxvSePTWUADb6UBHx3coGMJyzg6Cpo9Hjma
+    t1-node96: 12D3KooWKHiBGyYD82cPr2nvJj6cGGYpW86hQ5AUJfRTHQNDuoaX
+    t1-node97: 12D3KooWFxzewbS8CWwr8kEMSP3kRLNH9TmfqCVAjHQZume2LU8X
+    t1-node98: 12D3KooWLhNRNTdwo9t4HsWHUW8KYdYBEqby19XsHMCGyP51SNxx
+    t1-node99: 12D3KooWHctx2813KifMHUxzkyMoFAyCQo6NaNr865ynRut925Pg
+    t1-node100: 12D3KooWGrFPbDGpLe4QYH13Awy8DVKf9mGXWzFJiYfxT6pNUZ9g
+    t1-node101: 12D3KooWPT7Uk1S38KxjHYuX61S8yXm255VPwQoz3wJSgE5tf1pi
+    t1-node102: 12D3KooWLfUDPhNYkLEZFiXb8H8Eznn4QdQKoEMzWjYCrEyGMEJR
+    t1-node103: 12D3KooWHXPvvRfjZVpMoN2cvxyW9ivFo6ADFYAzosV5rwJh3oLy
+    t1-node104: 12D3KooWGn2Nzt3sQjMpPLtU4i7w9bUjmDeWTapSi7jwZtsjuyhZ
+    t1-node105: 12D3KooWKhvBndQzs43D9QrQzBkhndpoAgBpZBege9evfxaZAGeZ
+    t1-node106: 12D3KooWGZswGs1rywRsfcQegz5em9TKNECh35oaf87Y7W8Lquvo
+    t1-node107: 12D3KooWFLe5Ev2CR3bi6cbDys6erS8iCDMyuTJQHjTMzSgrgJx3
+    t1-node108: 12D3KooWCwBZ7tXZnJiuAoRw8vR2ix4DLzJz41MPjXTf38BWTWZK
+    t1-node109: 12D3KooWRLiGApuFKFRKQF7jQGYM28AJ3vx9HKZpx96Bf3MyCjv5
+    t1-node110: 12D3KooWDYzmzsXbd491Gjhewk91vMdPPUoJ7UGV6bbnJX6oJjyn
+    t1-node111: 12D3KooWEHB6LGPBf4JiLqiAFyKzSgSYn5ativiySzBBoKbhCixL
+    t1-node112: 12D3KooWHm7zELFfxjUxvv1VNXxJTzr8VTfEVo5WLVJ9CPTayWoz
+    t1-node113: 12D3KooWNViBco4mxPRgxNEtJmnPrhGRxATuu3XmFRRnG4YfX4yG
+    t1-node114: 12D3KooWJAziRY1EYQXia7G487BFkADJpnxM1YA2yHZwvRvu5xqc
+    t1-node115: 12D3KooWEtydzias8aKFcMeyJuHLa5YAWmvUuQTdvDhMmszB1VQK
+    t1-node116: 12D3KooWFmxTEwLh9fxuHbMkqP9B9ZCnNEsgqfAhyPvtpbAfdQ5x
+    t1-node117: 12D3KooWR1HNA9V1T9dpvnhqgfDyWZXQ8ZqeRCASDNJWYjAjgyt7
+    t1-node118: 12D3KooWK5dWsXbCcSDPHyZ7XLUNh961nJSVUtPf4Hwv5ee2zfxN
+    t1-node119: 12D3KooWRpqbdhtqye6pP5ryTn6zBFT8Jk1XnA4jJuYjDWstjRvd
+    t1-node120: 12D3KooWEoTPfbMSjnqgcWB5Jijp5RLc2jyrMzffUJBLL27NZ1mm
+    t1-node121: 12D3KooWLZ1EcjiwFYR4YN4ZA9X8zr6szvBHxEB4DTpjG3zNfaSt
+    t1-node122: 12D3KooWR2D7RKqL52LKYz3vesvk6pXerUK3N3yPMLJgQEQJ9Vv2
+    t1-node123: 12D3KooWJ3hD9kQZTXvojdoz1YfU6KjyAFje6cTeCyvqqEXzF7QE
+    t1-node124: 12D3KooWHAr1cf1Stej5wZ7TM21vqi6fDJm6h32p3urpbVHQNFG8
+    t1-node125: 12D3KooWDfTUMMLWSpQgi3QJUqqvBuymJNcSt2KiZvUTiZcZ3Stw
+    t1-node126: 12D3KooWJY9zdx3mKUxvm4tnaBhB1vzVL4VLWqAvg71r7ueEN37Y
+    t1-node127: 12D3KooWBCTvotARqurpRTga5TTumVNcMupN5ZhJVKACGM2H87yJ
+    t1-node128: 12D3KooWNGf5svCnq8E22k28XEK5idNWWe34Wn6ktMe17imQUFWs
+    t1-node129: 12D3KooW9yhAuzLPJULjKnc6qRWRJPJ1Q8JWhvuXYvg8iXPQ1oK6
+    t1-node130: 12D3KooWNhcMUAb4Dn57FhdrYSPYL4RwNxu4bVef8uVtjGaE5CUB
+    t1-node131: 12D3KooWSyd1jKt1t6z8mfKXtwqWBrBrbzLi8oK3jDCBDTzBGpfS
+    t1-node132: 12D3KooWEsHsQrAG4h2HqXASdGXetVxPNr5TNe75RFWgV7inpARN
+    t1-node133: 12D3KooWMMvq2FdFkyJhWSCd72gdmx6utukzzLtXEBBs9JwvRfCS
+    t1-node134: 12D3KooWNsqx52mGLuSoATpejM9Be8n6MriysivX1g3J7prvkkDz
+    t1-node135: 12D3KooWM8RtLXnskv2ZdCq4CnecCKK9bjGYVY3vQKimWfLLAUZa
+    t1-node136: 12D3KooWKn5M4iKfyvAQ7SyeLMiWowEgGipxVRbZ1k2Xuk9z4byD
+    t1-node137: 12D3KooWFxBQBcJq7cmdgcB1utqt7QWn2gk8UArH4MZK3oVQDb13
+    t1-node138: 12D3KooWDubpyjSzTK7qwS9CoaYrJhTJdWvUwwN4saqiBKPRMiu3
+    t1-node139: 12D3KooWA4XHdNem6bz6dCKivwMCtGRySw8tTLvBxxt2ohjqs9bJ
+    t1-node140: 12D3KooWGHMiYfyqudeVz7jMJFGSoGGVdE5wfWmPRSqcJvaThLXH
+    t1-node141: 12D3KooWKhDTUA4FaupNgcGZYeCvn4cG7QkfRwjPjbLCrkYsGgLW
+    t1-node142: 12D3KooWLAgaAayrf8oASpsTVUNjJxtSFtRukRAMZG8sNG3ob8gX
+    t1-node143: 12D3KooWKxgTdTBwPuRPvsFatJm2rxDE1zzRbp7hFPuqjKFoM9Cd
+    t1-node144: 12D3KooWMSeWd1jGcpeiJNhBcL8MJt2ac2ErHvt2iG4LToUzfSds
+    t1-node145: 12D3KooWLpmdDnnXKXgVhhy3HEC3skBozrD7CJw8As5ekV23cY87
+    t1-node146: 12D3KooWKDV82vHkht9X9SXLZGEXuNxYZ4h3Se7D3g6KNaqRLjoN
+    t1-node147: 12D3KooWFkUCcmryaUza64QsBgAkEQ5MBNEHCG61xbAAgEhUNGhE
+    t1-node148: 12D3KooWMUKyxjmq2LNYuThFw1ariEd4d2xssQawiCTnsDMjtBWt
+    t1-node149: 12D3KooWFki8ChUrjodjfFULzRz96ykqfe3Qvp54UGkygmqSBXQF
+    t1-node150: 12D3KooWEdRXDc5VuPjUEChiUANWqGCNso7QfNSJo2Wk3ddCN6ud
+    t1-node151: 12D3KooWEpuXu2cKVgubzsWu9W4o8SLpy7dyZqwkgQWg2QBo9NkB
+    t1-node152: 12D3KooWKZ12qbSTWgd3jxXDYU5NMu3T1kS5d6UJGf4aT9HNNoH9
+    t1-node153: 12D3KooWAMudNkmmChHPUQdH61KZyfeGbQNpU4oYxuNWKu11nqZk
+    t1-node154: 12D3KooWREwUjAywPVrkrMVZk5SDNsMkCsvSy1KCLFrfjnopJz6q
+    t1-node155: 12D3KooWPm2NUqcRFaUxPd5xrEvVqVPgZaeSpcariAtwAbogMcVM
+    t1-node156: 12D3KooWBv4HVM8CF3CNGEQtLsSy1ZkMw5SD1xSeBNQzXig37HSB
+    t1-node157: 12D3KooWMT41wTZMS62m23cMBngZ1pNLwR67PbrLrJxb6NcY4fDZ
+    t1-node158: 12D3KooWFF6NRfMzkfsz22zPXNttzA4TBGZT7z2ao4n3gSEHwcDw
+    t1-node159: 12D3KooWLjEyJQKn3F9KnLTGcpXbGRV1LLMpFPqv8Dtf5fs1AiZH
+    t1-coo: 12D3KooWPzod3DexcDd1xdn3QNdYVcoDsWcPibUXcst5USwgeny4
+==> [extractPeerID] Ligando cada nó a todos os outros...
+==> [copySnapshotToNodes] Gerando o snapshot inicial e copiando para todos...
+==> [bootstrapCoordinator] Fazendo o bootstrap do coordenador...
+    Coordenador bootstrapado ✅
+==> [startContainers] Iniciando os nós e o coordenador...
+    t1-node0 iniciado
+    t1-node1 iniciado
+    t1-node2 iniciado
+    t1-node3 iniciado
+    t1-node4 iniciado
+    t1-node5 iniciado
+    t1-node6 iniciado
+    t1-node7 iniciado
+    t1-node8 iniciado
+    t1-node9 iniciado
+    t1-node10 iniciado
+    t1-node11 iniciado
+    t1-node12 iniciado
+    t1-node13 iniciado
+    t1-node14 iniciado
+    t1-node15 iniciado
+    t1-node16 iniciado
+    t1-node17 iniciado
+    t1-node18 iniciado
+    t1-node19 iniciado
+    t1-node20 iniciado
+    t1-node21 iniciado
+    t1-node22 iniciado
+    t1-node23 iniciado
+    t1-node24 iniciado
+    t1-node25 iniciado
+    t1-node26 iniciado
+    t1-node27 iniciado
+    t1-node28 iniciado
+    t1-node29 iniciado
+    t1-node30 iniciado
+    t1-node31 iniciado
+    t1-node32 iniciado
+    t1-node33 iniciado
+    t1-node34 iniciado
+    t1-node35 iniciado
+    t1-node36 iniciado
+    t1-node37 iniciado
+    t1-node38 iniciado
+    t1-node39 iniciado
+    t1-node40 iniciado
+    t1-node41 iniciado
+    t1-node42 iniciado
+    t1-node43 iniciado
+    t1-node44 iniciado
+    t1-node45 iniciado
+    t1-node46 iniciado
+    t1-node47 iniciado
+    t1-node48 iniciado
+    t1-node49 iniciado
+    t1-node50 iniciado
+    t1-node51 iniciado
+    t1-node52 iniciado
+    t1-node53 iniciado
+    t1-node54 iniciado
+    t1-node55 iniciado
+    t1-node56 iniciado
+    t1-node57 iniciado
+    t1-node58 iniciado
+    t1-node59 iniciado
+    t1-node60 iniciado
+    t1-node61 iniciado
+    t1-node62 iniciado
+    t1-node63 iniciado
+    t1-node64 iniciado
+    t1-node65 iniciado
+    t1-node66 iniciado
+    t1-node67 iniciado
+    t1-node68 iniciado
+    t1-node69 iniciado
+    t1-node70 iniciado
+    t1-node71 iniciado
+    t1-node72 iniciado
+    t1-node73 iniciado
+    t1-node74 iniciado
+    t1-node75 iniciado
+    t1-node76 iniciado
+    t1-node77 iniciado
+    t1-node78 iniciado
+    t1-node79 iniciado
+    t1-node80 iniciado
+    t1-node81 iniciado
+    t1-node82 iniciado
+    t1-node83 iniciado
+    t1-node84 iniciado
+    t1-node85 iniciado
+    t1-node86 iniciado
+    t1-node87 iniciado
+    t1-node88 iniciado
+    t1-node89 iniciado
+    t1-node90 iniciado
+    t1-node91 iniciado
+    t1-node92 iniciado
+    t1-node93 iniciado
+    t1-node94 iniciado
+    t1-node95 iniciado
+    t1-node96 iniciado
+    t1-node97 iniciado
+    t1-node98 iniciado
+    t1-node99 iniciado
+    t1-node100 iniciado
+    t1-node101 iniciado
+    t1-node102 iniciado
+    t1-node103 iniciado
+    t1-node104 iniciado
+    t1-node105 iniciado
+    t1-node106 iniciado
+    t1-node107 iniciado
+    t1-node108 iniciado
+    t1-node109 iniciado
+    t1-node110 iniciado
+    t1-node111 iniciado
+    t1-node112 iniciado
+    t1-node113 iniciado
+    t1-node114 iniciado
+    t1-node115 iniciado
+    t1-node116 iniciado
+    t1-node117 iniciado
+    t1-node118 iniciado
+    t1-node119 iniciado
+    t1-node120 iniciado
+    t1-node121 iniciado
+    t1-node122 iniciado
+    t1-node123 iniciado
+    t1-node124 iniciado
+    t1-node125 iniciado
+    t1-node126 iniciado
+    t1-node127 iniciado
+    t1-node128 iniciado
+    t1-node129 iniciado
+    t1-node130 iniciado
+    t1-node131 iniciado
+    t1-node132 iniciado
+    t1-node133 iniciado
+    t1-node134 iniciado
+    t1-node135 iniciado
+    t1-node136 iniciado
+    t1-node137 iniciado
+    t1-node138 iniciado
+    t1-node139 iniciado
+    t1-node140 iniciado
+    t1-node141 iniciado
+    t1-node142 iniciado
+    t1-node143 iniciado
+    t1-node144 iniciado
+    t1-node145 iniciado
+    t1-node146 iniciado
+    t1-node147 iniciado
+    t1-node148 iniciado
+    t1-node149 iniciado
+    t1-node150 iniciado
+    t1-node151 iniciado
+    t1-node152 iniciado
+    t1-node153 iniciado
+    t1-node154 iniciado
+    t1-node155 iniciado
+    t1-node156 iniciado
+    t1-node157 iniciado
+    t1-node158 iniciado
+    t1-node159 iniciado
+    t1-coo iniciado
+==> Aguardando os nós sincronizarem com o coordenador (até ~3 min)...
+    t1-node11: saudável ✅
+    t1-node12: saudável ✅
+    t1-node13: saudável ✅
+    t1-node14: saudável ✅
+    t1-node15: saudável ✅
+    t1-node16: saudável ✅
+    t1-node17: saudável ✅
+    t1-node18: saudável ✅
+    t1-node19: saudável ✅
+    t1-node20: saudável ✅
+    t1-node21: saudável ✅
+    t1-node22: saudável ✅
+    t1-node23: saudável ✅
+    t1-node24: saudável ✅
+    t1-node25: saudável ✅
+    t1-node26: saudável ✅
+    t1-node27: saudável ✅
+    t1-node28: saudável ✅
+    t1-node29: saudável ✅
+    t1-node30: saudável ✅
+    t1-node31: saudável ✅
+    t1-node32: saudável ✅
+    t1-node33: saudável ✅
+    t1-node34: saudável ✅
+    t1-node35: saudável ✅
+    t1-node36: saudável ✅
+    t1-node37: saudável ✅
+    t1-node38: saudável ✅
+    t1-node39: saudável ✅
+    t1-node40: saudável ✅
+    t1-node41: saudável ✅
+    t1-node42: saudável ✅
+    t1-node43: saudável ✅
+    t1-node44: saudável ✅
+    t1-node45: saudável ✅
+    t1-node46: saudável ✅
+    t1-node47: saudável ✅
+    t1-node48: saudável ✅
+    t1-node49: saudável ✅
+    t1-node50: saudável ✅
+    t1-node51: saudável ✅
+    t1-node52: saudável ✅
+    t1-node53: saudável ✅
+    t1-node54: saudável ✅
+    t1-node55: saudável ✅
+    t1-node56: saudável ✅
+    t1-node57: saudável ✅
+    t1-node58: saudável ✅
+    t1-node59: saudável ✅
+    t1-node60: saudável ✅
+    t1-node61: saudável ✅
+    t1-node62: saudável ✅
+    t1-node63: saudável ✅
+    t1-node64: saudável ✅
+    t1-node65: saudável ✅
+    t1-node66: saudável ✅
+    t1-node67: saudável ✅
+    t1-node68: saudável ✅
+    t1-node69: saudável ✅
+    t1-node70: saudável ✅
+    t1-node71: saudável ✅
+    t1-node72: saudável ✅
+    t1-node73: saudável ✅
+    t1-node74: saudável ✅
+    t1-node75: saudável ✅
+    t1-node76: saudável ✅
+    t1-node77: saudável ✅
+    t1-node78: saudável ✅
+    t1-node79: saudável ✅
+    t1-node80: saudável ✅
+    t1-node81: saudável ✅
+    t1-node82: saudável ✅
+    t1-node83: saudável ✅
+    t1-node84: saudável ✅
+    t1-node85: saudável ✅
+    t1-node86: saudável ✅
+    t1-node87: saudável ✅
+    t1-node88: saudável ✅
+    t1-node89: saudável ✅
+    t1-node90: saudável ✅
+    t1-node91: saudável ✅
+    t1-node92: saudável ✅
+    t1-node93: saudável ✅
+    t1-node94: saudável ✅
+    t1-node95: saudável ✅
+    t1-node96: saudável ✅
+    t1-node97: saudável ✅
+    t1-node98: saudável ✅
+    t1-node99: saudável ✅
+    t1-node100: saudável ✅
+    t1-node101: saudável ✅
+    t1-node102: saudável ✅
+    t1-node103: saudável ✅
+    t1-node104: saudável ✅
+    t1-node105: saudável ✅
+    t1-node106: saudável ✅
+    t1-node107: saudável ✅
+    t1-node108: saudável ✅
+    t1-node109: saudável ✅
+    t1-node110: saudável ✅
+    t1-node111: saudável ✅
+    t1-node112: saudável ✅
+    t1-node113: saudável ✅
+    t1-node114: saudável ✅
+    t1-node115: saudável ✅
+    t1-node116: saudável ✅
+    t1-node117: saudável ✅
+    t1-node118: saudável ✅
+    t1-node119: saudável ✅
+    t1-node120: saudável ✅
+    t1-node121: saudável ✅
+    t1-node122: saudável ✅
+    t1-node123: saudável ✅
+    t1-node124: saudável ✅
+    t1-node125: saudável ✅
+    t1-node126: saudável ✅
+    t1-node127: saudável ✅
+    t1-node128: saudável ✅
+    t1-node129: saudável ✅
+    t1-node130: saudável ✅
+    t1-node131: saudável ✅
+    t1-node132: saudável ✅
+    t1-node133: saudável ✅
+    t1-node134: saudável ✅
+    t1-node135: saudável ✅
+    t1-node136: saudável ✅
+    t1-node137: saudável ✅
+    t1-node138: saudável ✅
+    t1-node139: saudável ✅
+    t1-node140: saudável ✅
+    t1-node141: saudável ✅
+    t1-node142: saudável ✅
+    t1-node143: saudável ✅
+    t1-node144: saudável ✅
+    t1-node145: saudável ✅
+    t1-node146: saudável ✅
+    t1-node147: saudável ✅
+    t1-node148: saudável ✅
+    t1-node149: saudável ✅
+    t1-node150: saudável ✅
+    t1-node151: saudável ✅
+    t1-node152: saudável ✅
+    t1-node153: saudável ✅
+    t1-node154: saudável ✅
+    t1-node155: saudável ✅
+    t1-node156: saudável ✅
+    t1-node157: saudável ✅
+    t1-node158: saudável ✅
+    t1-node159: saudável ✅
+    t1-node0: saudável ✅
+    t1-node1: saudável ✅
+    t1-node2: saudável ✅
+    t1-node3: saudável ✅
+    t1-node4: saudável ✅
+    t1-node5: saudável ✅
+    t1-node6: saudável ✅
+    t1-node7: saudável ✅
+    t1-node8: saudável ✅
+    t1-node9: saudável ✅
+    t1-node10: saudável ✅
+
+===========================================================
+Tangle sem Fogbed: 160 nó(s) + coordenador (rede t1-net)
+  t1-node0: 172.20.0.2  (saudável)
+  t1-node1: 172.20.0.3  (saudável)
+  t1-node2: 172.20.0.4  (saudável)
+  t1-node3: 172.20.0.5  (saudável)
+  t1-node4: 172.20.0.6  (saudável)
+  t1-node5: 172.20.0.7  (saudável)
+  t1-node6: 172.20.0.8  (saudável)
+  t1-node7: 172.20.0.9  (saudável)
+  t1-node8: 172.20.0.10  (saudável)
+  t1-node9: 172.20.0.11  (saudável)
+  t1-node10: 172.20.0.12  (saudável)
+  t1-node11: 172.20.0.13  (saudável)
+  t1-node12: 172.20.0.14  (saudável)
+  t1-node13: 172.20.0.15  (saudável)
+  t1-node14: 172.20.0.16  (saudável)
+  t1-node15: 172.20.0.17  (saudável)
+  t1-node16: 172.20.0.18  (saudável)
+  t1-node17: 172.20.0.19  (saudável)
+  t1-node18: 172.20.0.20  (saudável)
+  t1-node19: 172.20.0.21  (saudável)
+  t1-node20: 172.20.0.22  (saudável)
+  t1-node21: 172.20.0.23  (saudável)
+  t1-node22: 172.20.0.24  (saudável)
+  t1-node23: 172.20.0.25  (saudável)
+  t1-node24: 172.20.0.26  (saudável)
+  t1-node25: 172.20.0.27  (saudável)
+  t1-node26: 172.20.0.28  (saudável)
+  t1-node27: 172.20.0.29  (saudável)
+  t1-node28: 172.20.0.30  (saudável)
+  t1-node29: 172.20.0.31  (saudável)
+  t1-node30: 172.20.0.32  (saudável)
+  t1-node31: 172.20.0.33  (saudável)
+  t1-node32: 172.20.0.34  (saudável)
+  t1-node33: 172.20.0.35  (saudável)
+  t1-node34: 172.20.0.36  (saudável)
+  t1-node35: 172.20.0.37  (saudável)
+  t1-node36: 172.20.0.38  (saudável)
+  t1-node37: 172.20.0.39  (saudável)
+  t1-node38: 172.20.0.40  (saudável)
+  t1-node39: 172.20.0.41  (saudável)
+  t1-node40: 172.20.0.42  (saudável)
+  t1-node41: 172.20.0.43  (saudável)
+  t1-node42: 172.20.0.44  (saudável)
+  t1-node43: 172.20.0.45  (saudável)
+  t1-node44: 172.20.0.46  (saudável)
+  t1-node45: 172.20.0.47  (saudável)
+  t1-node46: 172.20.0.48  (saudável)
+  t1-node47: 172.20.0.49  (saudável)
+  t1-node48: 172.20.0.50  (saudável)
+  t1-node49: 172.20.0.51  (saudável)
+  t1-node50: 172.20.0.52  (saudável)
+  t1-node51: 172.20.0.53  (saudável)
+  t1-node52: 172.20.0.54  (saudável)
+  t1-node53: 172.20.0.55  (saudável)
+  t1-node54: 172.20.0.56  (saudável)
+  t1-node55: 172.20.0.57  (saudável)
+  t1-node56: 172.20.0.58  (saudável)
+  t1-node57: 172.20.0.59  (saudável)
+  t1-node58: 172.20.0.60  (saudável)
+  t1-node59: 172.20.0.61  (saudável)
+  t1-node60: 172.20.0.62  (saudável)
+  t1-node61: 172.20.0.63  (saudável)
+  t1-node62: 172.20.0.64  (saudável)
+  t1-node63: 172.20.0.65  (saudável)
+  t1-node64: 172.20.0.66  (saudável)
+  t1-node65: 172.20.0.67  (saudável)
+  t1-node66: 172.20.0.68  (saudável)
+  t1-node67: 172.20.0.69  (saudável)
+  t1-node68: 172.20.0.70  (saudável)
+  t1-node69: 172.20.0.71  (saudável)
+  t1-node70: 172.20.0.72  (saudável)
+  t1-node71: 172.20.0.73  (saudável)
+  t1-node72: 172.20.0.74  (saudável)
+  t1-node73: 172.20.0.75  (saudável)
+  t1-node74: 172.20.0.76  (saudável)
+  t1-node75: 172.20.0.77  (saudável)
+  t1-node76: 172.20.0.78  (saudável)
+  t1-node77: 172.20.0.79  (saudável)
+  t1-node78: 172.20.0.80  (saudável)
+  t1-node79: 172.20.0.81  (saudável)
+  t1-node80: 172.20.0.82  (saudável)
+  t1-node81: 172.20.0.83  (saudável)
+  t1-node82: 172.20.0.84  (saudável)
+  t1-node83: 172.20.0.85  (saudável)
+  t1-node84: 172.20.0.86  (saudável)
+  t1-node85: 172.20.0.87  (saudável)
+  t1-node86: 172.20.0.88  (saudável)
+  t1-node87: 172.20.0.89  (saudável)
+  t1-node88: 172.20.0.90  (saudável)
+  t1-node89: 172.20.0.91  (saudável)
+  t1-node90: 172.20.0.92  (saudável)
+  t1-node91: 172.20.0.93  (saudável)
+  t1-node92: 172.20.0.94  (saudável)
+  t1-node93: 172.20.0.95  (saudável)
+  t1-node94: 172.20.0.96  (saudável)
+  t1-node95: 172.20.0.97  (saudável)
+  t1-node96: 172.20.0.98  (saudável)
+  t1-node97: 172.20.0.99  (saudável)
+  t1-node98: 172.20.0.100  (saudável)
+  t1-node99: 172.20.0.101  (saudável)
+  t1-node100: 172.20.0.102  (saudável)
+  t1-node101: 172.20.0.103  (saudável)
+  t1-node102: 172.20.0.104  (saudável)
+  t1-node103: 172.20.0.105  (saudável)
+  t1-node104: 172.20.0.106  (saudável)
+  t1-node105: 172.20.0.107  (saudável)
+  t1-node106: 172.20.0.108  (saudável)
+  t1-node107: 172.20.0.109  (saudável)
+  t1-node108: 172.20.0.110  (saudável)
+  t1-node109: 172.20.0.111  (saudável)
+  t1-node110: 172.20.0.112  (saudável)
+  t1-node111: 172.20.0.113  (saudável)
+  t1-node112: 172.20.0.114  (saudável)
+  t1-node113: 172.20.0.115  (saudável)
+  t1-node114: 172.20.0.116  (saudável)
+  t1-node115: 172.20.0.117  (saudável)
+  t1-node116: 172.20.0.118  (saudável)
+  t1-node117: 172.20.0.119  (saudável)
+  t1-node118: 172.20.0.120  (saudável)
+  t1-node119: 172.20.0.121  (saudável)
+  t1-node120: 172.20.0.122  (saudável)
+  t1-node121: 172.20.0.123  (saudável)
+  t1-node122: 172.20.0.124  (saudável)
+  t1-node123: 172.20.0.125  (saudável)
+  t1-node124: 172.20.0.126  (saudável)
+  t1-node125: 172.20.0.127  (saudável)
+  t1-node126: 172.20.0.128  (saudável)
+  t1-node127: 172.20.0.129  (saudável)
+  t1-node128: 172.20.0.130  (saudável)
+  t1-node129: 172.20.0.131  (saudável)
+  t1-node130: 172.20.0.132  (saudável)
+  t1-node131: 172.20.0.133  (saudável)
+  t1-node132: 172.20.0.134  (saudável)
+  t1-node133: 172.20.0.135  (saudável)
+  t1-node134: 172.20.0.136  (saudável)
+  t1-node135: 172.20.0.137  (saudável)
+  t1-node136: 172.20.0.138  (saudável)
+  t1-node137: 172.20.0.139  (saudável)
+  t1-node138: 172.20.0.140  (saudável)
+  t1-node139: 172.20.0.141  (saudável)
+  t1-node140: 172.20.0.142  (saudável)
+  t1-node141: 172.20.0.143  (saudável)
+  t1-node142: 172.20.0.144  (saudável)
+  t1-node143: 172.20.0.145  (saudável)
+  t1-node144: 172.20.0.146  (saudável)
+  t1-node145: 172.20.0.147  (saudável)
+  t1-node146: 172.20.0.148  (saudável)
+  t1-node147: 172.20.0.149  (saudável)
+  t1-node148: 172.20.0.150  (saudável)
+  t1-node149: 172.20.0.151  (saudável)
+  t1-node150: 172.20.0.152  (saudável)
+  t1-node151: 172.20.0.153  (saudável)
+  t1-node152: 172.20.0.154  (saudável)
+  t1-node153: 172.20.0.155  (saudável)
+  t1-node154: 172.20.0.156  (saudável)
+  t1-node155: 172.20.0.157  (saudável)
+  t1-node156: 172.20.0.158  (saudável)
+  t1-node157: 172.20.0.159  (saudável)
+  t1-node158: 172.20.0.160  (saudável)
+  t1-node159: 172.20.0.161  (saudável)
+  t1-coo: 172.20.0.162
+
+Use o IP de um nó como HORNET_IP no exec_architecture_local_continuous.py.
+
+Logs:
+  docker exec t1-node0 tail -f t1-node0.log
+  docker exec t1-coo tail -f coo.log
+Para derrubar tudo:
+  /home/pesquisa/estagio_larsid/t1/hornet_sem_fogbed.sh parar
+===========================================================

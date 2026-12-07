@@ -1,0 +1,218 @@
+[03/12 20:23:04] T1 iniciado em larsid01 | N = [64, 80, 96, 128, 160] | resultados em /home/pesquisa/estagio_larsid/t1/resultados/t1_extensao
+[03/12 20:23:16] Linha de base: CPU 0.1% | mem usada 1891.8 MB | swap 380 MB | containers externos 0
+[03/12 20:23:16] === Patamar N=64: subindo 64 nó(s) + coordenador ===
+[03/12 20:27:11]   Tangle no ar em 235 s. Monitorando por 10.0 min...
+[03/12 20:27:14]   N=64 t=235s CPU 3.9% | mem disp 9984 MB | load 0.53 | API ok 64/64 | confirmado 2..2
+[03/12 20:27:29]   N=64 t=250s CPU 6.2% | mem disp 9653 MB | load 1.53 | API ok 64/64 | confirmado 3..3
+[03/12 20:27:44]   N=64 t=265s CPU 6.6% | mem disp 9589 MB | load 1.19 | API ok 64/64 | confirmado 5..5
+[03/12 20:27:59]   N=64 t=280s CPU 5.8% | mem disp 9524 MB | load 1.0 | API ok 64/64 | confirmado 6..6
+[03/12 20:28:14]   N=64 t=295s CPU 6.6% | mem disp 9445 MB | load 0.78 | API ok 64/64 | confirmado 8..8
+[03/12 20:28:29]   N=64 t=310s CPU 5.8% | mem disp 9435 MB | load 0.6 | API ok 64/64 | confirmado 9..9
+[03/12 20:28:44]   N=64 t=325s CPU 6.5% | mem disp 9431 MB | load 0.47 | API ok 64/64 | confirmado 11..11
+[03/12 20:28:59]   N=64 t=340s CPU 5.8% | mem disp 9429 MB | load 0.67 | API ok 64/64 | confirmado 12..12
+[03/12 20:29:14]   N=64 t=355s CPU 6.5% | mem disp 9425 MB | load 0.75 | API ok 64/64 | confirmado 14..14
+[03/12 20:29:29]   N=64 t=370s CPU 5.8% | mem disp 9414 MB | load 0.58 | API ok 64/64 | confirmado 15..15
+[03/12 20:29:44]   N=64 t=385s CPU 6.5% | mem disp 9416 MB | load 0.52 | API ok 64/64 | confirmado 17..17
+[03/12 20:29:59]   N=64 t=400s CPU 5.9% | mem disp 9410 MB | load 0.61 | API ok 64/64 | confirmado 18..18
+[03/12 20:30:14]   N=64 t=415s CPU 6.6% | mem disp 9415 MB | load 0.55 | API ok 64/64 | confirmado 20..20
+[03/12 20:30:29]   N=64 t=430s CPU 5.8% | mem disp 9408 MB | load 0.5 | API ok 64/64 | confirmado 21..21
+[03/12 20:30:44]   N=64 t=445s CPU 6.6% | mem disp 9406 MB | load 0.39 | API ok 64/64 | confirmado 23..23
+[03/12 20:30:59]   N=64 t=460s CPU 5.9% | mem disp 9408 MB | load 0.38 | API ok 64/64 | confirmado 24..24
+[03/12 20:31:14]   N=64 t=475s CPU 6.6% | mem disp 9406 MB | load 0.29 | API ok 64/64 | confirmado 26..26
+[03/12 20:31:29]   N=64 t=490s CPU 6.0% | mem disp 9399 MB | load 0.23 | API ok 64/64 | confirmado 27..27
+[03/12 20:31:44]   N=64 t=505s CPU 6.7% | mem disp 9403 MB | load 0.18 | API ok 64/64 | confirmado 29..29
+[03/12 20:31:59]   N=64 t=520s CPU 5.9% | mem disp 9399 MB | load 0.14 | API ok 64/64 | confirmado 30..30
+[03/12 20:32:14]   N=64 t=535s CPU 6.6% | mem disp 9398 MB | load 0.18 | API ok 64/64 | confirmado 32..32
+[03/12 20:32:29]   N=64 t=550s CPU 5.8% | mem disp 9399 MB | load 0.21 | API ok 64/64 | confirmado 33..33
+[03/12 20:32:44]   N=64 t=565s CPU 6.6% | mem disp 9399 MB | load 0.16 | API ok 64/64 | confirmado 35..35
+[03/12 20:32:59]   N=64 t=580s CPU 6.0% | mem disp 9399 MB | load 0.12 | API ok 64/64 | confirmado 36..36
+[03/12 20:33:14]   N=64 t=595s CPU 6.7% | mem disp 9393 MB | load 0.1 | API ok 64/64 | confirmado 38..38
+[03/12 20:33:29]   N=64 t=610s CPU 5.8% | mem disp 9388 MB | load 0.15 | API ok 64/64 | confirmado 39..39
+[03/12 20:33:44]   N=64 t=625s CPU 6.5% | mem disp 9388 MB | load 0.11 | API ok 64/64 | confirmado 41..41
+[03/12 20:33:59]   N=64 t=640s CPU 5.8% | mem disp 9386 MB | load 0.09 | API ok 64/64 | confirmado 42..42
+[03/12 20:34:14]   N=64 t=655s CPU 6.5% | mem disp 9385 MB | load 0.2 | API ok 64/64 | confirmado 44..44
+[03/12 20:34:29]   N=64 t=670s CPU 5.8% | mem disp 9383 MB | load 0.23 | API ok 64/64 | confirmado 45..45
+[03/12 20:34:44]   N=64 t=685s CPU 6.4% | mem disp 9395 MB | load 0.25 | API ok 64/64 | confirmado 47..47
+[03/12 20:34:59]   N=64 t=700s CPU 5.7% | mem disp 9385 MB | load 0.19 | API ok 64/64 | confirmado 48..48
+[03/12 20:35:14]   N=64 t=715s CPU 6.7% | mem disp 9380 MB | load 0.15 | API ok 64/64 | confirmado 50..50
+[03/12 20:35:29]   N=64 t=730s CPU 5.8% | mem disp 9388 MB | load 0.12 | API ok 64/64 | confirmado 51..51
+[03/12 20:35:44]   N=64 t=745s CPU 6.6% | mem disp 9385 MB | load 0.16 | API ok 64/64 | confirmado 53..53
+[03/12 20:35:59]   N=64 t=760s CPU 5.8% | mem disp 9387 MB | load 0.21 | API ok 64/64 | confirmado 54..54
+[03/12 20:36:14]   N=64 t=775s CPU 6.4% | mem disp 9387 MB | load 0.16 | API ok 64/64 | confirmado 56..56
+[03/12 20:36:29]   N=64 t=790s CPU 5.8% | mem disp 9381 MB | load 0.2 | API ok 64/64 | confirmado 57..57
+[03/12 20:36:44]   N=64 t=805s CPU 6.4% | mem disp 9387 MB | load 0.38 | API ok 64/64 | confirmado 59..59
+[03/12 20:36:59]   N=64 t=820s CPU 5.8% | mem disp 9381 MB | load 0.3 | API ok 64/64 | confirmado 60..60
+[03/12 20:37:15]   Patamar N=64: ESTAVEL  | mem Tangle 3134.4 MB (48.2 MB/container) | CPU máquina média 6.2%
+[03/12 20:37:45] === Patamar N=80: subindo 80 nó(s) + coordenador ===
+[03/12 20:42:35]   Tangle no ar em 290 s. Monitorando por 10.0 min...
+[03/12 20:42:38]   N=80 t=290s CPU 4.7% | mem disp 8858 MB | load 0.92 | API ok 80/80 | confirmado 2..2
+[03/12 20:42:52]   N=80 t=305s CPU 8.4% | mem disp 8468 MB | load 0.95 | API ok 80/80 | confirmado 3..3
+[03/12 20:43:07]   N=80 t=320s CPU 9.6% | mem disp 8411 MB | load 0.74 | API ok 80/80 | confirmado 5..5
+[03/12 20:43:22]   N=80 t=335s CPU 8.3% | mem disp 8220 MB | load 0.58 | API ok 80/80 | confirmado 6..6
+[03/12 20:43:37]   N=80 t=350s CPU 9.3% | mem disp 8217 MB | load 0.45 | API ok 80/80 | confirmado 8..8
+[03/12 20:43:52]   N=80 t=365s CPU 8.0% | mem disp 8211 MB | load 0.43 | API ok 80/80 | confirmado 9..9
+[03/12 20:44:07]   N=80 t=380s CPU 9.3% | mem disp 8190 MB | load 0.41 | API ok 80/80 | confirmado 11..11
+[03/12 20:44:22]   N=80 t=395s CPU 8.3% | mem disp 8309 MB | load 0.39 | API ok 80/80 | confirmado 12..12
+[03/12 20:44:37]   N=80 t=410s CPU 9.3% | mem disp 8312 MB | load 0.45 | API ok 80/80 | confirmado 14..14
+[03/12 20:44:52]   N=80 t=425s CPU 8.1% | mem disp 8314 MB | load 0.42 | API ok 80/80 | confirmado 15..15
+[03/12 20:45:07]   N=80 t=440s CPU 9.2% | mem disp 8317 MB | load 0.41 | API ok 80/80 | confirmado 17..17
+[03/12 20:45:22]   N=80 t=455s CPU 8.1% | mem disp 8311 MB | load 0.32 | API ok 80/80 | confirmado 18..18
+[03/12 20:45:37]   N=80 t=470s CPU 9.2% | mem disp 8312 MB | load 0.25 | API ok 80/80 | confirmado 20..20
+[03/12 20:45:52]   N=80 t=485s CPU 8.0% | mem disp 8308 MB | load 0.19 | API ok 80/80 | confirmado 21..21
+[03/12 20:46:07]   N=80 t=500s CPU 9.3% | mem disp 8309 MB | load 0.15 | API ok 80/80 | confirmado 23..23
+[03/12 20:46:22]   N=80 t=515s CPU 8.1% | mem disp 8308 MB | load 0.11 | API ok 80/80 | confirmado 24..24
+[03/12 20:46:37]   N=80 t=530s CPU 9.3% | mem disp 8302 MB | load 0.09 | API ok 80/80 | confirmado 26..26
+[03/12 20:46:52]   N=80 t=545s CPU 7.9% | mem disp 8306 MB | load 0.14 | API ok 80/80 | confirmado 27..27
+[03/12 20:47:07]   N=80 t=560s CPU 9.4% | mem disp 8296 MB | load 0.19 | API ok 80/80 | confirmado 29..29
+[03/12 20:47:22]   N=80 t=575s CPU 8.1% | mem disp 8296 MB | load 0.46 | API ok 80/80 | confirmado 30..30
+[03/12 20:47:37]   N=80 t=590s CPU 9.4% | mem disp 8297 MB | load 0.44 | API ok 80/80 | confirmado 32..32
+[03/12 20:47:52]   N=80 t=605s CPU 8.1% | mem disp 8293 MB | load 0.49 | API ok 80/80 | confirmado 33..33
+[03/12 20:48:07]   N=80 t=620s CPU 9.7% | mem disp 8286 MB | load 0.45 | API ok 80/80 | confirmado 35..35
+[03/12 20:48:22]   N=80 t=635s CPU 8.0% | mem disp 8289 MB | load 0.35 | API ok 80/80 | confirmado 36..36
+[03/12 20:48:37]   N=80 t=650s CPU 9.2% | mem disp 8285 MB | load 0.27 | API ok 80/80 | confirmado 38..38
+[03/12 20:48:52]   N=80 t=665s CPU 7.9% | mem disp 8279 MB | load 0.37 | API ok 80/80 | confirmado 39..39
+[03/12 20:49:07]   N=80 t=680s CPU 9.3% | mem disp 8283 MB | load 0.29 | API ok 80/80 | confirmado 41..41
+[03/12 20:49:22]   N=80 t=695s CPU 8.1% | mem disp 8278 MB | load 0.38 | API ok 80/80 | confirmado 42..42
+[03/12 20:49:37]   N=80 t=710s CPU 9.2% | mem disp 8284 MB | load 0.3 | API ok 80/80 | confirmado 44..44
+[03/12 20:49:52]   N=80 t=725s CPU 8.1% | mem disp 8269 MB | load 0.39 | API ok 80/80 | confirmado 45..45
+[03/12 20:50:07]   N=80 t=740s CPU 9.1% | mem disp 8272 MB | load 0.3 | API ok 80/80 | confirmado 47..47
+[03/12 20:50:22]   N=80 t=755s CPU 8.1% | mem disp 8275 MB | load 0.23 | API ok 80/80 | confirmado 48..48
+[03/12 20:50:37]   N=80 t=770s CPU 9.2% | mem disp 8276 MB | load 0.18 | API ok 80/80 | confirmado 50..50
+[03/12 20:50:52]   N=80 t=785s CPU 8.0% | mem disp 8275 MB | load 0.29 | API ok 80/80 | confirmado 51..51
+[03/12 20:51:07]   N=80 t=800s CPU 9.1% | mem disp 8277 MB | load 0.23 | API ok 80/80 | confirmado 53..53
+[03/12 20:51:22]   N=80 t=815s CPU 8.0% | mem disp 8270 MB | load 0.18 | API ok 80/80 | confirmado 54..54
+[03/12 20:51:37]   N=80 t=830s CPU 9.1% | mem disp 8263 MB | load 0.55 | API ok 80/80 | confirmado 56..56
+[03/12 20:51:52]   N=80 t=845s CPU 8.2% | mem disp 8271 MB | load 0.83 | API ok 80/80 | confirmado 57..57
+[03/12 20:52:07]   N=80 t=860s CPU 9.1% | mem disp 8269 MB | load 0.72 | API ok 80/80 | confirmado 59..59
+[03/12 20:52:22]   N=80 t=875s CPU 8.0% | mem disp 8270 MB | load 0.56 | API ok 80/80 | confirmado 60..60
+[03/12 20:52:39]   Patamar N=80: ESTAVEL  | mem Tangle 4234.4 MB (52.3 MB/container) | CPU máquina média 8.7%
+[03/12 20:53:09] === Patamar N=96: subindo 96 nó(s) + coordenador ===
+[03/12 20:59:04]   Tangle no ar em 355 s. Monitorando por 10.0 min...
+[03/12 20:59:07]   N=96 t=355s CPU 5.8% | mem disp 7458 MB | load 1.07 | API ok 96/96 | confirmado 3..3
+[03/12 20:59:22]   N=96 t=370s CPU 11.0% | mem disp 7340 MB | load 1.85 | API ok 96/96 | confirmado 4..4
+[03/12 20:59:37]   N=96 t=385s CPU 12.7% | mem disp 7241 MB | load 1.44 | API ok 96/96 | confirmado 6..6
+[03/12 20:59:52]   N=96 t=400s CPU 10.8% | mem disp 7241 MB | load 1.26 | API ok 96/96 | confirmado 7..7
+[03/12 21:00:07]   N=96 t=415s CPU 12.5% | mem disp 7221 MB | load 1.05 | API ok 96/96 | confirmado 9..9
+[03/12 21:00:22]   N=96 t=430s CPU 12.2% | mem disp 7149 MB | load 0.89 | API ok 96/96 | confirmado 10..10
+[03/12 21:00:37]   N=96 t=445s CPU 12.3% | mem disp 7149 MB | load 0.91 | API ok 96/96 | confirmado 12..12
+[03/12 21:00:52]   N=96 t=460s CPU 10.8% | mem disp 7149 MB | load 0.87 | API ok 96/96 | confirmado 13..13
+[03/12 21:01:07]   N=96 t=475s CPU 12.1% | mem disp 7157 MB | load 0.67 | API ok 96/96 | confirmado 15..15
+[03/12 21:01:22]   N=96 t=490s CPU 10.9% | mem disp 7150 MB | load 0.52 | API ok 96/96 | confirmado 16..16
+[03/12 21:01:37]   N=96 t=505s CPU 12.4% | mem disp 7151 MB | load 1.37 | API ok 96/96 | confirmado 18..18
+[03/12 21:01:52]   N=96 t=520s CPU 10.7% | mem disp 7146 MB | load 1.15 | API ok 96/96 | confirmado 19..19
+[03/12 21:02:07]   N=96 t=535s CPU 12.5% | mem disp 7140 MB | load 1.78 | API ok 96/96 | confirmado 21..21
+[03/12 21:02:22]   N=96 t=550s CPU 10.8% | mem disp 7134 MB | load 1.69 | API ok 96/96 | confirmado 22..22
+[03/12 21:02:37]   N=96 t=565s CPU 12.5% | mem disp 7114 MB | load 1.4 | API ok 96/96 | confirmado 24..24
+[03/12 21:02:52]   N=96 t=580s CPU 10.7% | mem disp 7095 MB | load 1.09 | API ok 96/96 | confirmado 25..25
+[03/12 21:03:07]   N=96 t=595s CPU 12.4% | mem disp 7097 MB | load 1.64 | API ok 96/96 | confirmado 27..27
+[03/12 21:03:22]   N=96 t=610s CPU 10.8% | mem disp 7093 MB | load 1.36 | API ok 96/96 | confirmado 28..28
+[03/12 21:03:37]   N=96 t=625s CPU 12.6% | mem disp 7099 MB | load 1.13 | API ok 96/96 | confirmado 30..30
+[03/12 21:03:52]   N=96 t=640s CPU 10.9% | mem disp 7091 MB | load 0.96 | API ok 96/96 | confirmado 31..31
+[03/12 21:04:07]   N=96 t=655s CPU 12.4% | mem disp 7092 MB | load 0.75 | API ok 96/96 | confirmado 33..33
+[03/12 21:04:22]   N=96 t=670s CPU 10.7% | mem disp 7086 MB | load 0.65 | API ok 96/96 | confirmado 34..34
+[03/12 21:04:37]   N=96 t=685s CPU 12.3% | mem disp 7068 MB | load 0.74 | API ok 96/96 | confirmado 36..36
+[03/12 21:04:52]   N=96 t=700s CPU 10.7% | mem disp 7090 MB | load 0.88 | API ok 96/96 | confirmado 37..37
+[03/12 21:05:07]   N=96 t=715s CPU 12.4% | mem disp 7098 MB | load 0.83 | API ok 96/96 | confirmado 39..39
+[03/12 21:05:22]   N=96 t=730s CPU 10.8% | mem disp 7086 MB | load 0.64 | API ok 96/96 | confirmado 40..40
+[03/12 21:05:37]   N=96 t=745s CPU 12.1% | mem disp 7098 MB | load 0.79 | API ok 96/96 | confirmado 42..42
+[03/12 21:05:52]   N=96 t=760s CPU 10.8% | mem disp 7089 MB | load 0.88 | API ok 96/96 | confirmado 43..43
+[03/12 21:06:07]   N=96 t=775s CPU 12.5% | mem disp 7091 MB | load 2.26 | API ok 96/96 | confirmado 45..45
+[03/12 21:06:22]   N=96 t=790s CPU 10.7% | mem disp 7081 MB | load 1.76 | API ok 96/96 | confirmado 46..46
+[03/12 21:06:37]   N=96 t=805s CPU 12.4% | mem disp 7080 MB | load 1.77 | API ok 96/96 | confirmado 48..48
+[03/12 21:06:52]   N=96 t=820s CPU 10.8% | mem disp 7086 MB | load 1.44 | API ok 96/96 | confirmado 49..49
+[03/12 21:07:07]   N=96 t=835s CPU 12.6% | mem disp 7083 MB | load 1.34 | API ok 96/96 | confirmado 51..51
+[03/12 21:07:22]   N=96 t=850s CPU 10.8% | mem disp 7077 MB | load 1.11 | API ok 96/96 | confirmado 52..52
+[03/12 21:07:37]   N=96 t=865s CPU 12.5% | mem disp 7074 MB | load 0.87 | API ok 96/96 | confirmado 54..54
+[03/12 21:07:52]   N=96 t=880s CPU 10.8% | mem disp 7058 MB | load 0.67 | API ok 96/96 | confirmado 55..55
+[03/12 21:08:07]   N=96 t=895s CPU 12.4% | mem disp 7038 MB | load 0.52 | API ok 96/96 | confirmado 57..57
+[03/12 21:08:22]   N=96 t=910s CPU 10.8% | mem disp 7047 MB | load 0.49 | API ok 96/96 | confirmado 58..58
+[03/12 21:08:37]   N=96 t=925s CPU 12.3% | mem disp 7051 MB | load 0.38 | API ok 96/96 | confirmado 60..60
+[03/12 21:08:52]   N=96 t=940s CPU 10.6% | mem disp 7051 MB | load 0.43 | API ok 96/96 | confirmado 61..61
+[03/12 21:09:09]   Patamar N=96: ESTAVEL  | mem Tangle 5367.1 MB (55.3 MB/container) | CPU máquina média 11.6%
+[03/12 21:09:39] === Patamar N=128: subindo 128 nó(s) + coordenador ===
+[03/12 21:17:25]   Tangle no ar em 466 s. Monitorando por 10.0 min...
+[03/12 21:17:29]   N=128 t=466s CPU 7.9% | mem disp 4938 MB | load 2.64 | API ok 128/128 | confirmado 3..3
+[03/12 21:17:44]   N=128 t=481s CPU 17.4% | mem disp 4745 MB | load 2.75 | API ok 128/128 | confirmado 5..5
+[03/12 21:17:59]   N=128 t=496s CPU 20.5% | mem disp 4657 MB | load 4.25 | API ok 128/128 | confirmado 6..6
+[03/12 21:18:14]   N=128 t=511s CPU 17.3% | mem disp 4596 MB | load 4.62 | API ok 128/128 | confirmado 8..8
+[03/12 21:18:28]   N=128 t=526s CPU 20.4% | mem disp 4587 MB | load 6.77 | API ok 128/128 | confirmado 9..9
+[03/12 21:18:44]   N=128 t=541s CPU 17.4% | mem disp 4597 MB | load 5.92 | API ok 128/128 | confirmado 11..11
+[03/12 21:18:58]   N=128 t=556s CPU 20.5% | mem disp 4594 MB | load 5.18 | API ok 128/128 | confirmado 12..12
+[03/12 21:19:14]   N=128 t=571s CPU 17.3% | mem disp 4576 MB | load 4.34 | API ok 128/128 | confirmado 14..14
+[03/12 21:19:28]   N=128 t=586s CPU 20.3% | mem disp 4585 MB | load 4.6 | API ok 128/128 | confirmado 15..15
+[03/12 21:19:44]   N=128 t=601s CPU 17.0% | mem disp 4567 MB | load 5.47 | API ok 128/128 | confirmado 17..17
+[03/12 21:19:58]   N=128 t=616s CPU 20.4% | mem disp 4556 MB | load 5.15 | API ok 128/128 | confirmado 18..18
+[03/12 21:20:14]   N=128 t=631s CPU 17.2% | mem disp 4556 MB | load 4.45 | API ok 128/128 | confirmado 20..20
+[03/12 21:20:28]   N=128 t=646s CPU 20.3% | mem disp 4547 MB | load 3.75 | API ok 128/128 | confirmado 21..21
+[03/12 21:20:44]   N=128 t=661s CPU 17.3% | mem disp 4547 MB | load 4.02 | API ok 128/128 | confirmado 23..23
+[03/12 21:20:58]   N=128 t=676s CPU 20.2% | mem disp 4541 MB | load 4.72 | API ok 128/128 | confirmado 24..24
+[03/12 21:21:14]   N=128 t=691s CPU 17.4% | mem disp 4538 MB | load 5.37 | API ok 128/128 | confirmado 26..26
+[03/12 21:21:28]   N=128 t=706s CPU 20.5% | mem disp 4537 MB | load 4.8 | API ok 128/128 | confirmado 27..27
+[03/12 21:21:44]   N=128 t=721s CPU 17.3% | mem disp 4529 MB | load 4.55 | API ok 128/128 | confirmado 29..29
+[03/12 21:21:58]   N=128 t=736s CPU 20.4% | mem disp 4539 MB | load 4.23 | API ok 128/128 | confirmado 30..30
+[03/12 21:22:14]   N=128 t=751s CPU 17.1% | mem disp 4537 MB | load 3.66 | API ok 128/128 | confirmado 32..32
+[03/12 21:22:28]   N=128 t=766s CPU 20.5% | mem disp 4526 MB | load 3.21 | API ok 128/128 | confirmado 33..33
+[03/12 21:22:44]   N=128 t=781s CPU 17.0% | mem disp 4521 MB | load 3.23 | API ok 128/128 | confirmado 35..35
+[03/12 21:22:58]   N=128 t=796s CPU 20.3% | mem disp 4505 MB | load 3.16 | API ok 128/128 | confirmado 36..36
+[03/12 21:23:14]   N=128 t=811s CPU 17.3% | mem disp 4496 MB | load 2.67 | API ok 128/128 | confirmado 38..38
+[03/12 21:23:28]   N=128 t=826s CPU 20.6% | mem disp 4514 MB | load 2.45 | API ok 128/128 | confirmado 39..39
+[03/12 21:23:44]   N=128 t=841s CPU 17.1% | mem disp 4512 MB | load 3.31 | API ok 128/128 | confirmado 41..41
+[03/12 21:23:58]   N=128 t=856s CPU 20.1% | mem disp 4512 MB | load 2.57 | API ok 128/128 | confirmado 42..42
+[03/12 21:24:14]   N=128 t=871s CPU 17.2% | mem disp 4510 MB | load 2.85 | API ok 128/128 | confirmado 44..44
+[03/12 21:24:28]   N=128 t=886s CPU 20.2% | mem disp 4501 MB | load 2.36 | API ok 128/128 | confirmado 45..45
+[03/12 21:24:44]   N=128 t=901s CPU 17.2% | mem disp 4509 MB | load 2.82 | API ok 128/128 | confirmado 47..47
+[03/12 21:24:58]   N=128 t=916s CPU 20.3% | mem disp 4508 MB | load 2.44 | API ok 128/128 | confirmado 48..48
+[03/12 21:25:14]   N=128 t=931s CPU 17.4% | mem disp 4504 MB | load 2.27 | API ok 128/128 | confirmado 50..50
+[03/12 21:25:28]   N=128 t=946s CPU 20.4% | mem disp 4490 MB | load 2.33 | API ok 128/128 | confirmado 51..51
+[03/12 21:25:44]   N=128 t=961s CPU 17.2% | mem disp 4471 MB | load 2.26 | API ok 128/128 | confirmado 53..53
+[03/12 21:25:58]   N=128 t=976s CPU 20.7% | mem disp 4480 MB | load 2.06 | API ok 128/128 | confirmado 54..54
+[03/12 21:26:14]   N=128 t=991s CPU 17.1% | mem disp 4485 MB | load 1.9 | API ok 128/128 | confirmado 56..56
+[03/12 21:26:28]   N=128 t=1006s CPU 19.9% | mem disp 4486 MB | load 1.77 | API ok 128/128 | confirmado 57..57
+[03/12 21:26:44]   N=128 t=1021s CPU 17.1% | mem disp 4479 MB | load 1.68 | API ok 128/128 | confirmado 59..59
+[03/12 21:26:58]   N=128 t=1036s CPU 20.1% | mem disp 4471 MB | load 2.9 | API ok 128/128 | confirmado 60..60
+[03/12 21:27:14]   N=128 t=1051s CPU 17.1% | mem disp 4478 MB | load 2.33 | API ok 128/128 | confirmado 62..62
+[03/12 21:27:33]   Patamar N=128: ESTAVEL  | mem Tangle 7836.7 MB (60.7 MB/container) | CPU máquina média 18.8%
+[03/12 21:28:03] === Patamar N=160: subindo 160 nó(s) + coordenador ===
+[03/12 21:37:39]   Tangle no ar em 576 s. Monitorando por 10.0 min...
+[03/12 21:37:43]   N=160 t=576s CPU 10.9% | mem disp 1920 MB | load 2.23 | API ok 160/160 | confirmado 3..3 | PROBLEMAS: swap
+[03/12 21:37:58]   N=160 t=591s CPU 27.3% | mem disp 1674 MB | load 2.06 | API ok 160/160 | confirmado 5..5 | PROBLEMAS: swap
+[03/12 21:38:13]   N=160 t=606s CPU 31.9% | mem disp 1793 MB | load 1.67 | API ok 160/160 | confirmado 6..6 | PROBLEMAS: swap
+[03/12 21:38:28]   N=160 t=621s CPU 26.8% | mem disp 1815 MB | load 1.38 | API ok 160/160 | confirmado 8..8 | PROBLEMAS: swap
+[03/12 21:38:43]   N=160 t=636s CPU 31.4% | mem disp 1812 MB | load 1.14 | API ok 160/160 | confirmado 9..9 | PROBLEMAS: swap
+[03/12 21:38:58]   N=160 t=651s CPU 25.9% | mem disp 1820 MB | load 1.48 | API ok 160/160 | confirmado 11..11 | PROBLEMAS: swap
+[03/12 21:39:13]   N=160 t=666s CPU 31.4% | mem disp 1807 MB | load 1.44 | API ok 160/160 | confirmado 12..12 | PROBLEMAS: swap
+[03/12 21:39:28]   N=160 t=681s CPU 26.0% | mem disp 1808 MB | load 1.2 | API ok 160/160 | confirmado 14..14 | PROBLEMAS: swap
+[03/12 21:39:43]   N=160 t=696s CPU 31.4% | mem disp 1808 MB | load 1.89 | API ok 160/160 | confirmado 15..15 | PROBLEMAS: swap
+[03/12 21:39:58]   N=160 t=711s CPU 25.8% | mem disp 1825 MB | load 1.47 | API ok 160/160 | confirmado 17..17 | PROBLEMAS: swap
+[03/12 21:40:13]   N=160 t=726s CPU 30.9% | mem disp 1810 MB | load 1.22 | API ok 160/160 | confirmado 18..18 | PROBLEMAS: swap
+[03/12 21:40:28]   N=160 t=741s CPU 26.3% | mem disp 1790 MB | load 1.02 | API ok 160/160 | confirmado 20..20 | PROBLEMAS: swap
+[03/12 21:40:43]   N=160 t=756s CPU 31.1% | mem disp 1801 MB | load 1.0 | API ok 160/160 | confirmado 21..21 | PROBLEMAS: swap
+[03/12 21:40:58]   N=160 t=771s CPU 26.0% | mem disp 1809 MB | load 2.62 | API ok 160/160 | confirmado 23..23 | PROBLEMAS: swap
+[03/12 21:41:13]   N=160 t=786s CPU 31.8% | mem disp 1813 MB | load 2.18 | API ok 160/160 | confirmado 24..24 | PROBLEMAS: swap
+[03/12 21:41:28]   N=160 t=801s CPU 25.9% | mem disp 1804 MB | load 1.84 | API ok 160/160 | confirmado 26..26 | PROBLEMAS: swap
+[03/12 21:41:43]   N=160 t=816s CPU 31.0% | mem disp 1806 MB | load 1.43 | API ok 160/160 | confirmado 27..27 | PROBLEMAS: swap
+[03/12 21:41:58]   N=160 t=831s CPU 25.7% | mem disp 1797 MB | load 1.26 | API ok 160/160 | confirmado 29..29 | PROBLEMAS: swap
+[03/12 21:42:13]   N=160 t=846s CPU 31.5% | mem disp 1815 MB | load 1.93 | API ok 160/160 | confirmado 30..30 | PROBLEMAS: swap
+[03/12 21:42:28]   N=160 t=861s CPU 25.7% | mem disp 1794 MB | load 1.59 | API ok 160/160 | confirmado 32..32 | PROBLEMAS: swap
+[03/12 21:42:43]   N=160 t=876s CPU 31.6% | mem disp 1789 MB | load 1.23 | API ok 160/160 | confirmado 33..33 | PROBLEMAS: swap
+[03/12 21:42:58]   N=160 t=891s CPU 25.6% | mem disp 1769 MB | load 1.03 | API ok 160/160 | confirmado 35..35 | PROBLEMAS: swap
+[03/12 21:43:13]   N=160 t=906s CPU 30.9% | mem disp 1779 MB | load 0.95 | API ok 160/160 | confirmado 36..36 | PROBLEMAS: swap
+[03/12 21:43:28]   N=160 t=921s CPU 26.1% | mem disp 1785 MB | load 0.81 | API ok 160/160 | confirmado 38..38 | PROBLEMAS: swap
+[03/12 21:43:43]   N=160 t=936s CPU 31.8% | mem disp 1792 MB | load 2.47 | API ok 160/160 | confirmado 39..39 | PROBLEMAS: swap
+[03/12 21:43:58]   N=160 t=951s CPU 25.9% | mem disp 1774 MB | load 2.06 | API ok 160/160 | confirmado 41..41 | PROBLEMAS: swap
+[03/12 21:44:13]   N=160 t=966s CPU 31.6% | mem disp 1780 MB | load 1.6 | API ok 160/160 | confirmado 42..42 | PROBLEMAS: swap
+[03/12 21:44:28]   N=160 t=981s CPU 25.9% | mem disp 1779 MB | load 1.56 | API ok 160/160 | confirmado 44..44 | PROBLEMAS: swap
+[03/12 21:44:43]   N=160 t=996s CPU 31.6% | mem disp 1772 MB | load 1.21 | API ok 160/160 | confirmado 45..45 | PROBLEMAS: swap
+[03/12 21:44:58]   N=160 t=1011s CPU 26.1% | mem disp 1784 MB | load 1.1 | API ok 160/160 | confirmado 47..47 | PROBLEMAS: swap
+[03/12 21:45:13]   N=160 t=1026s CPU 31.3% | mem disp 1781 MB | load 1.15 | API ok 160/160 | confirmado 48..48 | PROBLEMAS: swap
+[03/12 21:45:28]   N=160 t=1041s CPU 25.9% | mem disp 1780 MB | load 0.96 | API ok 160/160 | confirmado 50..50 | PROBLEMAS: swap
+[03/12 21:45:43]   N=160 t=1056s CPU 31.1% | mem disp 1766 MB | load 0.83 | API ok 160/160 | confirmado 51..51 | PROBLEMAS: swap
+[03/12 21:45:58]   N=160 t=1071s CPU 25.9% | mem disp 1773 MB | load 0.96 | API ok 160/160 | confirmado 53..53 | PROBLEMAS: swap
+[03/12 21:46:13]   N=160 t=1086s CPU 31.6% | mem disp 1762 MB | load 0.82 | API ok 160/160 | confirmado 54..54 | PROBLEMAS: swap
+[03/12 21:46:28]   N=160 t=1101s CPU 26.7% | mem disp 1776 MB | load 0.78 | API ok 160/160 | confirmado 56..56 | PROBLEMAS: swap
+[03/12 21:46:43]   N=160 t=1116s CPU 31.4% | mem disp 1767 MB | load 0.82 | API ok 160/160 | confirmado 57..57 | PROBLEMAS: swap
+[03/12 21:46:58]   N=160 t=1131s CPU 25.6% | mem disp 1777 MB | load 0.64 | API ok 160/160 | confirmado 59..59 | PROBLEMAS: swap
+[03/12 21:47:13]   N=160 t=1146s CPU 31.8% | mem disp 1746 MB | load 0.5 | API ok 160/160 | confirmado 60..60 | PROBLEMAS: swap
+[03/12 21:47:28]   N=160 t=1161s CPU 25.8% | mem disp 1752 MB | load 0.39 | API ok 160/160 | confirmado 62..62 | PROBLEMAS: swap
+[03/12 21:47:50]   Patamar N=160: INSTAVEL (0.0% sincronia, 100.0% hardware) | mem Tangle 10764.0 MB (66.9 MB/container) | CPU máquina média 28.7%
+[03/12 21:47:50] T1 concluido. Maior N estável: 128. Resultados: /home/pesquisa/estagio_larsid/t1/resultados/t1_extensao
