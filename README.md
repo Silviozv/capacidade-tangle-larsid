@@ -142,7 +142,7 @@ A base dos testes de capacidade é a partir do monitoramento dos limites de recu
 | Carga (testes T2 e T3) | Mensagens enviadas e aceitas, erros, tempo de resposta do envio, tempo até a confirmação | Gerador de carga |
 
 Para todo início de teste, antes do primeiro cenário, a máquina é medida sem nenhuma Tangle
-(linha de base). Essa medida serve de referência para o critério de swap: o swap é a área do
+(linha de base). Essa medida serve de referência para o critério de swap. O swap é a área do
 disco que o Linux usa quando a memória RAM acaba. Um aumento do swap em relação à linha de base
 indica que a Tangle passou a precisar de mais memória do que a máquina tem livre.
 
@@ -220,7 +220,7 @@ Tabela completa: [`resultados/resumo.md`](resultados/resumo.md).
 
 Todos os cenários até 128 nós foram estáveis. Com 160 nós, a Tangle ocupou 10,5 GB, a memória
 disponível caiu para cerca de 1,7 GB e o swap cresceu 801 MB, gerando alerta de hardware em todas
-as amostras. Os nós continuaram sincronizados em todos os cenários: nenhum problema de sincronia
+as amostras. Nenhum problema de sincronia
 foi registrado.
 
 ![Memória usada pela Tangle](graficos/t1_memoria.png)
@@ -281,14 +281,14 @@ p95: 95 % dos envios levaram até esse tempo.
 
 Tabela completa: [`resultados/resumo.md`](resultados/resumo.md).
 
-Todas as taxas até 100 msg/s foram estáveis: os nós aceitaram todas as mensagens enviadas, sem
+Todas as taxas até 100 msg/s foram estáveis. Os nós aceitaram todas as mensagens enviadas, sem
 erros. A 200 msg/s, os nós aceitaram apenas 122 msg/s, e as demais ficaram acumuladas na fila do
 gerador.
 
 ![Vazão com 8 nós](graficos/t2_vazao.png)
 
 A CPU da máquina cresce com a taxa, cerca de 0,6 % por mensagem por segundo, e chegou a 100 % a
-200 msg/s. A memória não foi limite: a memória usada pela máquina ficou abaixo de 3,1 GB em todas
+200 msg/s. A memória não foi a limitação, já que ficou abaixo de 3,1 GB em todas
 as taxas.
 
 ![CPU com carga](graficos/t2_cpu.png)
@@ -299,8 +299,7 @@ O tempo de resposta do envio ficou estável (mediana de 34 a 43 ms) até 100 msg
 ![Tempo de resposta do envio](graficos/t2_latencia_post.png)
 
 O tempo até a confirmação ficou entre 6,2 e 7,9 s na mediana até 100 msg/s, coerente com o
-intervalo de 10 s entre milestones, e subiu para 12 s a 200 msg/s. Os nós continuaram
-sincronizados em todas as taxas: nenhum problema de sincronia foi registrado.
+intervalo de 10 s entre milestones, e subiu para 12 s a 200 msg/s. Nenhum problema de sincronia foi registrado.
 
 ### 6.3 Conclusão
 
@@ -314,7 +313,7 @@ estável; o limite está entre 100 e 200 msg/s, com vazão máxima medida de 122
 
 ### 7.1 O que foi feito
 
-O teste combina os dois anteriores: repete a carga crescente do T2 com diferentes números de nós,
+O teste combina os dois testes anteriores. Repete a carga crescente do T2 com diferentes números de nós,
 para medir como a capacidade de carga muda com o tamanho da rede. Foram usadas Tangles com 4, 16,
 48 e 96 nós e taxas de 5, 20, 50, 80, 100, 120, 150 e 200 mensagens por segundo. Para cada N, a
 Tangle sobe uma vez e passa pelas taxas em ordem, até a primeira taxa saturada; então o teste
@@ -362,7 +361,7 @@ fica lento com muitos containers e a CPU estava em 100 %. Por isso o cenário de
 
 ### 7.3 Conclusão
 
-O número de nós e a taxa de mensagens disputam a mesma CPU: quanto mais nós, menor a carga que a
+O número de nós e a taxa de mensagens disputam a mesma CPU. Quanto mais nós, menor a carga que a
 máquina suporta. Uma máquina do perfil A que mantém 128 nós sem carga mantém apenas 5 msg/s com
 96 nós.
 
@@ -396,7 +395,7 @@ Antes de executar um experimento, três verificações indicam se ele cabe numa 
 O exemplo usado nas três é um experimento com **30 nós** e **10 sensores**, cada um enviando
 1 mensagem a cada 2 s.
 
-#### 1. Memória: a Tangle cabe na RAM?
+#### 1. Memória: 
 
 Cada container usa uma quantidade fixa de memória mais uma parte que cresce com o tamanho da
 rede, porque na malha completa cada nó mantém uma conexão com cada um dos outros:
@@ -416,7 +415,7 @@ A Tangle tem N + 1 containers (os nós e o coordenador), então a memória total
 Os demais programas do experimento que rodarem na mesma máquina também usam memória e devem ser
 somados à Tangle.
 
-#### 2. Carga: a CPU aguenta as mensagens?
+#### 2. Carga: 
 
 A carga é o total de mensagens por segundo que todos os programas do experimento (sensores,
 gateways, aplicações) enviam para a Tangle, somados.
@@ -439,7 +438,7 @@ Os limites valem para mensagens de dados de 256 bytes, enviadas aos nós por
 `POST /api/v1/messages`, com o PoW calculado pelo nó. Mensagens maiores, transações
 com tokens ou PoW feito pelo cliente podem ter limites diferentes.
 
-#### 3. Tempo: quanto esperar?
+#### 3. Tempo: 
 
 Dois tempos devem entrar no planejamento:
 
