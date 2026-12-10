@@ -1,14 +1,14 @@
 # Capacidade das máquinas do LARSID para redes IOTA Tangle
 
-## 1. Introdução
-
 Documentação técnica com os limites operacionais das máquinas do Laboratório de Redes e
 Sistemas Distribuídos (LARSID) da Universidade Estadual de Feira de Santana (UEFS) ao executar nós da IOTA Tangle (Hornet). O objetivo é
 ajudar pesquisadores e alunos na execução dos seus experimentos com a análise de quantos nós cabem numa máquina e quanta carga de mensagens ela sustenta sem perder a sincronia do banco de dados dos nós. 
 
-## 2. Ambiente
+## 1. Ambiente
 
-### 2.1 Máquinas
+Os testes rodaram nas máquinas do laboratório, com uma Tangle configurada da mesma forma em todos os cenários.
+
+### 1.1 Máquinas
 
 O laboratório tem 22 máquinas (larsid01 a larsid22). Para saber os dados base de hardware das máquinas, foi executada uma análise por SSH, com o script
 [`inventario_maquinas.py`](scripts/inventario_maquinas.py). O script lê CPU, memória, disco, rede
@@ -26,10 +26,9 @@ Todas usam Ubuntu 26.04 e Docker 29, com rede de 1 Gbps. A exceção é a larsid
 
 Os testes foram feitos em uma máquina do perfil A, assim, os resultados vão ser os mesmos para as máquinas semelhantes. As máquinas do perfil B não foram testadas.
 
-
 Dados completos: [`resultados/inventario/`](resultados/inventario/).
 
-### 2.2 Tangle
+### 1.2 Tangle
 
 | Item | Configuração |
 |---|---|
@@ -41,14 +40,12 @@ Dados completos: [`resultados/inventario/`](resultados/inventario/).
 | Prova de trabalho (PoW) | `minPoWScore = 100`, calculada pelo nó que recebe a mensagem, com 1 thread |
 | Mensagens | Somente dados com estrutura indexada e carga útil de 256 bytes |
 
-
-## 3. Montagem da Tangle
+## 2. Montagem da Tangle
 
 Cada teste sobe uma Tangle nova com o script [`subir_tangle.sh`](scripts/subir_tangle.sh), a partir do Docker. O script recebe o número de nós N e cria N nós Hornet e um coordenador na
 mesma máquina.
 
-
-### 3.1 Etapas
+### 2.1 Etapas
 
 | # | Etapa | O que é feito |
 |---|---|---|
@@ -62,7 +59,7 @@ mesma máquina.
 | 8 | Início | Inicia o Hornet nos nós, um a cada 3 s, e por último o coordenador. O sistema só inicia com o primeiro envio de milestone do coordenador |
 | 9 | Verificação | Consulta `/api/v1/info` de cada nó até todos responderem `isHealthy: true` |
 
-### 3.2 Ajustes na configuração
+### 2.2 Ajustes na configuração
 
 Os modelos de configuração recebem os seguintes ajustes, iguais em todos os nós:
 
@@ -76,7 +73,7 @@ Os modelos de configuração recebem os seguintes ajustes, iguais em todos os n�
 | `restAPI.limits.maxResults` | 50.000 | Consultas maiores pela API |
 | `coordinator.interval` | 10 s (nos testes) | Intervalo entre milestones |
 
-### 3.3 Tempo de subida
+### 2.3 Tempo de subida
 
 Abaixo está o tempo medido do início do script até o momento que o sistema começa a executar, para o perfil A.
 
@@ -89,17 +86,13 @@ O tempo cresce cerca de 3,6 s por nó, dos quais 3 s são o intervalo entre o in
 
 ![Tempo de subida](graficos/t1_subida.png)
 
+## 3. Execução e medição
 
+Os testes são controlados a partir de uma máquina local e executados nas máquinas do laboratório. Esta seção descreve como isso é feito, o que é medido e como cada cenário é avaliado.
 
-
-
-## 4. Execução e medição
-
-### 4.1 Execução
+### 3.1 Execução
 
 A partir da comunicação por SSH, a máquina de teste foi acessada e instruida a executar os testes, para, posteriormente, fazer a coleta dos resultados de forma remota. Abaixo estão os arquivos utilizados para acesso remoto e os que são executados nas máquinas do laboratório. Existem dois arquivos para a máquina remota, divididos pelos testes que executam.
-
-
 
 | Arquivo executado na máquina de fora do laboratório| Teste | Arquivo executado na máquina do laboratório |
 |---|---|---|
@@ -125,12 +118,11 @@ python3 teste_carga.py         <comando> --senha --maquina larsid01   # T2 e T3
 `--maquina`: indica a máquina do laboratório (padrão:
 larsid01).
 
-
 Cada **cenário** é uma combinação de parâmetros (número de nós e taxa de
 mensagens) e começa com uma Tangle nova. O teste termina, ou passa para o próximo
 número de nós, no primeiro cenário saturado.
 
-### 4.2 Medições
+### 3.2 Medições
 
 A base dos testes de capacidade é a partir do monitoramento dos limites de recursos das máquinas. Assim, a cada 15 s são registrados:
 
@@ -146,7 +138,7 @@ Para todo início de teste, antes do primeiro cenário, a máquina é medida sem
 disco que o Linux usa quando a memória RAM acaba. Um aumento do swap em relação à linha de base
 indica que a Tangle passou a precisar de mais memória do que a máquina tem livre.
 
-### 4.3 Geração de carga
+### 3.3 Geração de carga
 
 Foi preciso implementar uma entidade que fizesse o papel do cliente e gerasse carga para serem registradas nos nós. O gerador roda na mesma máquina que os nós e envia mensagens de dados indexadas e com carga útil de 256 bytes. O registro é feito
 por `POST /api/v1/messages`, alternando entre os nós. O nó que recebe a mensagem escolhe os
@@ -155,7 +147,7 @@ por `POST /api/v1/messages`, alternando entre os nós. O nó que recebe a mensag
 O envio segue uma taxa fixa (mensagens por segundo), sem esperar a resposta de uma mensagem para
 enviar a próxima. 
 
-### 4.4 Critérios
+### 3.4 Critérios
 
 Cada amostra coletada nos testes é verificada com base nos seguintes critérios:
 
@@ -173,7 +165,7 @@ A partir dos critérios é feito o veredito do cenário, podendo ser:
 | Instável | Alguma amostra com problema de sincronia ou de carga, ou ≥ 25 % das amostras com alerta de hardware |
 | Estável | Nenhum dos anteriores |
 
-### 4.5 Resultados gravados
+### 3.5 Resultados gravados
 
 Cada execução gera uma pasta em `resultados/`:
 
@@ -185,10 +177,7 @@ Cada execução gera uma pasta em `resultados/`:
 | `meta.json` | Parâmetros, critérios, hardware e resumo de cada cenário |
 | `*.log` | Saída do teste e da subida de cada Tangle |
 
-
-## 5. Teste 1: nós sem carga
-
-### 5.1 O que foi feito
+## 4. Teste 1: nós sem carga
 
 O teste mede quantos nós uma máquina suporta ao mesmo tempo, sem envio de mensagens. A Tangle
 fica ativa apenas com o coordenador emitindo milestones. Cada cenário sobe uma Tangle nova com
@@ -202,9 +191,7 @@ python3 teste_escalonamento.py iniciar --senha --nos 1 2 4 6 8 12 16 20 24 32 40
 python3 teste_escalonamento.py iniciar --senha --nos 64 80 96 128 160 --nome extensao
 ```
 
-### 5.2 Resultados
-
-Perfil A:
+Resultados no perfil A:
 
 | Nós | Veredito | Memória da Tangle | Memória por container | CPU da máquina | Resposta da API |
 |---:|---|---:|---:|---:|---:|
@@ -242,15 +229,10 @@ A CPU da máquina sem carga cresce mais rápido que o número de nós (4,2 % com
 
 ![CPU sem carga](graficos/t1_cpu.png)
 
-### 5.3 Conclusão
-
-Sem carga, o limite da máquina é a memória. O perfil A suporta até 128 nós de forma estável; com
+**Conclusão:** sem carga, o limite da máquina é a memória. O perfil A suporta até 128 nós de forma estável; com
 160 a rede ainda funciona, mas a máquina passa a usar swap.
 
-
-## 6. Teste 2: carga com 8 nós
-
-### 6.1 O que foi feito
+## 5. Teste 2: carga com 8 nós
 
 O teste mede quantas mensagens por segundo a Tangle suporta com um número fixo de nós. Foi
 usada uma Tangle com 8 nós, e o gerador de carga enviou mensagens em taxas
@@ -261,9 +243,7 @@ crescentes: 1, 2, 5, 10, 20, 50, 100 e 200 mensagens por segundo. Cada taxa é u
 python3 teste_carga.py iniciar --senha --nos 8 --taxas 1 2 5 10 20 50 100 200
 ```
 
-### 6.2 Resultados
-
-Perfil A:
+Resultados no perfil A:
 
 | Taxa pedida | Veredito | Mensagens aceitas | Resposta do envio (mediana) | Resposta do envio (p95) | Confirmação (mediana) | CPU da máquina |
 |---:|---|---:|---:|---:|---:|---:|
@@ -277,7 +257,6 @@ Perfil A:
 Mediana: metade dos envios levou até esse tempo. 
 
 p95: 95 % dos envios levaram até esse tempo.
-
 
 Tabela completa: [`resultados/resumo.md`](resultados/resumo.md).
 
@@ -301,17 +280,10 @@ O tempo de resposta do envio ficou estável (mediana de 34 a 43 ms) até 100 msg
 O tempo até a confirmação ficou entre 6,2 e 7,9 s na mediana até 100 msg/s, coerente com o
 intervalo de 10 s entre milestones, e subiu para 12 s a 200 msg/s. Nenhum problema de sincronia foi registrado.
 
-### 6.3 Conclusão
-
-Com carga, o limite da máquina é a CPU. Com 8 nós, o perfil A suporta até 100 msg/s de forma
+**Conclusão:** com carga, o limite da máquina é a CPU. Com 8 nós, o perfil A suporta até 100 msg/s de forma
 estável; o limite está entre 100 e 200 msg/s, com vazão máxima medida de 122 msg/s.
 
-
-
-
-## 7. Teste 3: nós e carga
-
-### 7.1 O que foi feito
+## 6. Teste 3: nós e carga
 
 O teste combina os dois testes anteriores. Repete a carga crescente do T2 com diferentes números de nós,
 para medir como a capacidade de carga muda com o tamanho da rede. Foram usadas Tangles com 4, 16,
@@ -324,9 +296,7 @@ python3 teste_carga.py iniciar --senha --nos 4 16 48 96 \
         --taxas 5 20 50 80 100 120 150 200 --nome t3
 ```
 
-### 7.2 Resultados
-
-Perfil A:
+Resultados no perfil A:
 
 | Nós | Maior taxa estável | Primeira taxa não estável | Vazão máxima medida | CPU na maior taxa estável |
 |---:|---:|---|---:|---:|
@@ -359,20 +329,15 @@ Com 96 nós, cada rodada de medição levou cerca de 25 s em vez de 15 s, porque
 fica lento com muitos containers e a CPU estava em 100 %. Por isso o cenário de 96 nós a
 20 msg/s teve 9 amostras avaliadas em vez de 16.
 
-### 7.3 Conclusão
-
-O número de nós e a taxa de mensagens disputam a mesma CPU. Quanto mais nós, menor a carga que a
+**Conclusão:** o número de nós e a taxa de mensagens disputam a mesma CPU. Quanto mais nós, menor a carga que a
 máquina suporta. Uma máquina do perfil A que mantém 128 nós sem carga mantém apenas 5 msg/s com
 96 nós.
 
+## 7. Regras para definir quantidade de nós
 
+Valores medidos numa máquina do perfil A, com a configuração da seção 1.
 
-
-## 8. Regras para definir quantidade de nós
-
-Valores medidos numa máquina do perfil A, com a configuração da seção 2.
-
-### 8.1 Resumo
+### 7.1 Resumo
 
 | Situação | Limite estável medido | Limite que causa |
 |---|---|---|
@@ -389,15 +354,13 @@ Valores medidos numa máquina do perfil A, com a configuração da seção 2.
 | Tempo até a confirmação | 6 a 8 s na mediana, com milestone a cada 10 s |
 | Tempo de subida da Tangle | cerca de 3,6 s por nó (8 min com 128 nós) |
 
-### 8.2 Como dimensionar um experimento
+### 7.2 Como dimensionar um experimento
 
 Antes de executar um experimento, três verificações indicam se ele cabe numa máquina do perfil A.
 O exemplo usado nas três é um experimento com **30 nós** e **10 sensores**, cada um enviando
 1 mensagem a cada 2 s.
 
-#### 1. Memória: 
-
-Cada container usa uma quantidade fixa de memória mais uma parte que cresce com o tamanho da
+**Memória.** Cada container usa uma quantidade fixa de memória mais uma parte que cresce com o tamanho da
 rede, porque na malha completa cada nó mantém uma conexão com cada um dos outros:
 
 > memória por container ≈ 35 MB + 0,2 MB × N
@@ -415,14 +378,12 @@ A Tangle tem N + 1 containers (os nós e o coordenador), então a memória total
 Os demais programas do experimento que rodarem na mesma máquina também usam memória e devem ser
 somados à Tangle.
 
-#### 2. Carga: 
-
-A carga é o total de mensagens por segundo que todos os programas do experimento (sensores,
+**Carga.** A carga é o total de mensagens por segundo que todos os programas do experimento (sensores,
 gateways, aplicações) enviam para a Tangle, somados.
 
 1. **Calcular a taxa total.** Somar as mensagens por segundo de cada programa. Exemplo:
    10 sensores × 0,5 msg/s = **5 msg/s**.
-2. **Escolher a linha da tabela 8.1.** Usar o número de nós testado igual ao do experimento ou,
+2. **Escolher a linha da tabela 7.1.** Usar o número de nós testado igual ao do experimento ou,
    se ele não foi testado, o **imediatamente acima**. Exemplo: 30 nós → linha de 48 nós →
    limite de **20 msg/s**. A linha de cima é usada porque a capacidade de carga cai quando o
    número de nós aumenta: o limite de 48 nós vale com segurança para 30, enquanto o de 16 nós
@@ -438,9 +399,7 @@ Os limites valem para mensagens de dados de 256 bytes, enviadas aos nós por
 `POST /api/v1/messages`, com o PoW calculado pelo nó. Mensagens maiores, transações
 com tokens ou PoW feito pelo cliente podem ter limites diferentes.
 
-#### 3. Tempo: 
-
-Dois tempos devem entrar no planejamento:
+**Tempo.** Dois tempos devem entrar no planejamento:
 
 1. **Subida da Tangle.** A Tangle leva cerca de 3,6 s por nó para ficar pronta, com todos os
    nós sincronizados. O experimento só deve começar depois disso. Exemplo:
@@ -454,7 +413,7 @@ Dois tempos devem entrar no planejamento:
 Acima do limite de carga, a confirmação também fica mais lenta: chegou a 12 s na mediana
 nos cenários saturados.
 
-#### Resultado do exemplo
+Resumo do exemplo:
 
 | Verificação | Cálculo | Limite | Resultado |
 |---|---|---|---|
@@ -466,11 +425,7 @@ Se o experimento precisa de muitos nós e de carga alta ao mesmo tempo, os dois 
 numa máquina: é preciso reduzir o número de nós, a taxa de mensagens, ou dividir a Tangle entre
 máquinas.
 
-
-
-
-## 9. Limitações das análises
-
+## 8. Limitações das análises
 
 - **Uma execução por cenário.** Cada cenário foi executado uma vez. Não há repetições para medir
   a variação entre execuções.
@@ -486,19 +441,18 @@ máquinas.
 - **Taxas discretas.** Nos testes de carga, o limite real de cada número de nós fica entre a
   maior taxa estável e a taxa seguinte testada.
 
+## 9. Reprodução e estrutura do repositório
 
+Os scripts e comandos abaixo permitem repetir os testes em qualquer máquina do laboratório.
 
-
-## 10. Reprodução e estrutura do repositório
-
-### 10.1 Requisitos
+### 9.1 Requisitos
 
 | Onde | Requisitos |
 |---|---|
 | Máquina local (controle) | Python 3.12 ou superior, `ssh`, acesso às máquinas do laboratório (senha ou chave); `matplotlib` e `pandas` para os gráficos |
 | Máquinas do laboratório | Docker e Python 3; a imagem do Hornet é baixada automaticamente se não existir |
 
-### 10.2 Execução dos testes
+### 9.2 Execução dos testes
 
 Todos os comandos são executados na máquina local, a partir da pasta `scripts/`. As máquinas são
 compartilhadas: antes de iniciar um teste, é preciso verificar se a máquina está livre.
@@ -545,7 +499,7 @@ montagem pode ser usado diretamente numa máquina com Docker:
 ./subir_tangle.sh parar    # remove a Tangle
 ```
 
-### 10.3 Estrutura do repositório
+### 9.3 Estrutura do repositório
 
 ```
 scripts/
@@ -572,4 +526,3 @@ resultados/
   resumo.md                  tabelas completas de todos os testes
 graficos/                    gráficos usados neste documento
 ```
-
